@@ -1,4 +1,4 @@
-# What Tools Are We Using and Why.
+# Tools Used By the Project
 
 ### Dependency Managers:
 
@@ -32,3 +32,21 @@ Typings is simple tool for managing TypeScript typing files. Typings makes retri
 Refer to link below for an overview of typings commands.
 
 More information about Typings can be found here: [Typings](https://github.com/typings/typings)
+
+### Build and Workflow Tools
+
+#### Lite-Server
+
+Lite-Server NodeJS development server that wraps around BrowserSync. It has some excellent features like live reloading of modified files, and support for single-page applications.
+
+Lite-Server has been configured to run with the command npm start in the package.json file, but it can also be run with the command lite-server.
+
+More information about lite-server: [Lite-Server](https://github.com/johnpapa/lite-server)
+
+#### The TypeScript Compiler (aka tsc)
+
+The TypeScript compiler is what compiles TypeScript files into JavaScript files that browsers can execute. The compiler is configured by the tsconfig.json file in the main directory of the project. There are several important settings in the file, including "noImplicitAny". This setting is currently set to true in our configuration file, meaning that the TypeScript compiler will throw errors when it encounters typeless variables. This is a controversial setting in the community, but it does enforce better coding standards. The TypeScript compiler also produces .js.map files. These files hold information about JavaScript files that can be used to un-minify and un-build them.
+
+To run the TypeScript compiler over the whole project: (From the main directory) tsc
+
+More information about the TypeScript Compiler: [tsc](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
