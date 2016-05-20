@@ -33,5 +33,3 @@ First make sure that you are in the base directory of the project. Then:
 npm start
 
 (This will start up the lite-server **and** compile the TypeScript files. The lite-server will fail to start if there are any compilation errors. Additionally, this will start a watch on all typescript files that triggers recompilation if any changes are found. This lets you edit typescript files without having to manually recompile and restart the server.)
-
-Note that at the moment there is an issue where you have to manually change your URL to {{baseURL}}/app/index.html to access the application. Additionally, live-reload may force to do this whenever you make changes to files. Currently trying to fix this.
