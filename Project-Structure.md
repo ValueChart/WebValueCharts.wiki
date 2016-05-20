@@ -42,7 +42,7 @@
 #### Configuration Files
 
 - package.json configures npm, which manages our NodeJS dependencies (and in this odd case, Angular 2.0).
-- bower.json configures bower, which manages oru front-end only dependencies (d3, boostrap, jquery)
+- bower.json configures bower, which manages our front-end only dependencies (d3, boostrap, jquery)
 - systemjs.config.js contains the SystemJS configuration and component mapping code. This code could have been placed in index.html, but it is cleaner to have it in it's own file. SystemJS is the module loader that Angular 2.0 is preconfigured to work with.
 - tsconfig.json is the configuration file for the TypeScript compiler. It allows us to set compilation tags, avoid compiling certain folders, and compile the whole project at once using 'tsc'.
 - typings.json configures Typings, which is the TypeScript typing file manager we are using during development.
