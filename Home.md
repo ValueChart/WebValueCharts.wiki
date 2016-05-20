@@ -1,6 +1,11 @@
-#Web ValueCharts
+# Welcome
 
-### Project Structure:
+This is the Web ValueCharts wiki. This wiki contains information about how the project is organized, an introduction to building and running the project, and should soon grow to contain other details as well.
 
+#### Project Structure:
 
-### Building and Running the Project
+https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure
+
+#### Building and Running the Project
+
+https://github.com/ValueChart/WebValueCharts/wiki/Building-and-Running-the-Project
