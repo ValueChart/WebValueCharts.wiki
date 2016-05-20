@@ -1,6 +1,6 @@
 # A Short Guide to Building and Running the Project.
 
-Before anything else, make sure that you have the NodeJS runtime installed. If not, grab it here: (NodeJs)[https://nodejs.org/en/]
+Before anything else, make sure that you have the NodeJS runtime installed. If not, grab it here: [NodeJs](https://nodejs.org/en/)
 
 ### Initial Project Setup:
 
