@@ -50,5 +50,4 @@
 - .bowerrc to configure the default folder that bower installs dependencies to. This is app/vendors/.
 
 
-### Tools the Project is Using
 
