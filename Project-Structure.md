@@ -46,8 +46,8 @@
 - systemjs.config.js contains the SystemJS configuration and component mapping code. This code could have been placed in index.html, but it is cleaner to have it in it's own file. SystemJS is the module loader that Angular 2.0 is preconfigured to work with.
 - tsconfig.json is the configuration file for the TypeScript compiler. It allows us to set compilation tags, avoid compiling certain folders, and compile the whole project at once using 'tsc'.
 - typings.json configures Typings, which is the TypeScript typing file manager we are using during development.
-- .gitignore configures git to ignore files and folders are automatically so that they are not accidentally added to the repository (and so they aren't annoying).
+- .gitignore configures git to ignore files and folders are automatically so that they are not accidentally added to the repository (and so they aren't annoyingly displayed by every git status, or included by every git add -A).
 - .bowerrc to configure the default folder that bower installs dependencies to. This is app/vendors/.
-
+- bs-config.js is a configuration file for lite-server. It is needed to fix an issue where lite-server does not correctly identify app/index.html as the index file of the application.
 
 
