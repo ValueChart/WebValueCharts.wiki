@@ -33,3 +33,6 @@ First make sure that you are in the base directory of the project. Then:
 npm start
 
 (This will start up the lite-server **and** compile the TypeScript files. The lite-server will fail to start if there are any compilation errors. Additionally, this will start a watch on all typescript files that triggers recompilation if any changes are found. This lets you edit typescript files without having to manually recompile and restart the server.)
+
+**Important**: Compilation warnings and errors will not be displayed once lite-server is running. You should always compile using 'tsc' before committing to insure that there are no errors or warnings.
+
