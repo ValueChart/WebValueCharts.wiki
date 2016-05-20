@@ -2,6 +2,12 @@
 
 Before anything else, make sure that you have the NodeJS runtime installed. If not, grab it here: [NodeJs](https://nodejs.org/en/)
 
+You will also require bower, which can be installed via npm:
+
+npm install bower -g
+
+
+
 ### Initial Project Setup:
 
 First, make sure that you are in the base directory of the project. Then:
