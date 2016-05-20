@@ -17,7 +17,7 @@ More information about bower can be found here: [Bower](http://bower.io/)
 
 npm is very similar to Bower, but is more powerful and larger. npm is a utility that comes with NodeJS, and is Node's package manager. We are using npm to manage our development dependencies (like our lightweight development server, lite-server), and the TypeScript compiler (tsc). We are also using npm to manage dependencies like Angular 2.0, which are both development and production dependencies. npm will also be used to manage our server dependencies in the form of node modules if we decide to use NodeJS for our back-end. Dependencies managed by npm are stored in the node_modules/ folder.
 
-Common bower commands: 
+Common npm commands: 
 - npm install (dependency package name) --save (save as standard dependency) or --save-dev (save as dev dependency) or -g (install globally, usually in your user directory somewhere)
 - npm update 
 - npm start (refer to building and running the project)
@@ -37,7 +37,7 @@ More information about Typings can be found here: [Typings](https://github.com/t
 
 #### Lite-Server
 
-Lite-Server NodeJS development server that wraps around BrowserSync. It has some excellent features like live reloading of modified files, and support for single-page applications.
+Lite-Server NodeJS development server that wraps around BrowserSync. It has some excellent features like live reloading of modified files, and support for single-page applications. The bs-config.js file contains configuration information for lite-server (mostly to allow it to find app/index.html).
 
 Lite-Server has been configured to run with the command npm start in the package.json file, but it can also be run with the command lite-server.
 
