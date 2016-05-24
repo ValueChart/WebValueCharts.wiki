@@ -66,6 +66,7 @@ More information about Karma: [Karma](https://karma-runner.github.io/0.13/index.
 
 WebPack is a module bundler that we use to combine our TypeScript modules into a single static asset that we can test. TypeScript makes uses of CommonJS style modules. Modules are created using "export" statements and imported using "import" statements. Since modules are a part of the ECMA 6 standard that has not yet been completely implemented by the major browsers, import and export statements are not something that can be understood by browsers. WebPack allows us to remove these statements and combine our TypeScript assets together for testing without losing the organization that modules bring. Note that this is not necessary in our application code because we are using SystemJS to load modules dynamically in the browser. The file webpack.config.js configures WebPack in our application.
 
+More information about WebPack: [WebPack](https://webpack.github.io/)
 
 ### Testing Frameworks:
 
