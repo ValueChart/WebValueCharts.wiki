@@ -30,6 +30,12 @@
   3. jquery: One of the most important libraries in web development, JQuery provides selectors and functions to navigating and manipulating the DOM. Used by ~60% of websites today.
 
 
+#### test/
+
+- The test directory is intended to contain all testing code for the application. This includes unit tests, and end-to-end tests. 
+- test/model/ contains the unit tests for the model classes in app/resources/model. These tests are to insure that the data model is implemented properly and should be very thorough. 
+
+
 #### node_modules/ and typings/
 
  - node_modules/ contains two types of dependencies: development dependencies and regular dependencies. 
@@ -49,5 +55,5 @@
 - .gitignore configures git to ignore files and folders are automatically so that they are not accidentally added to the repository (and so they aren't annoyingly displayed by every git status, or included by every git add -A).
 - .bowerrc to configure the default folder that bower installs dependencies to. This is app/vendors/.
 - bs-config.js is a configuration file for lite-server. It is needed to fix an issue where lite-server does not correctly identify app/index.html as the index file of the application.
-
-
+- karma.conf.js configures Karma, which is the test runner that the application is using. kara.conf.js specifies the locations of the test files that are to be run, and lists the frameworks this tests should be run with, the pre-processors we are using, and any extra tools we might want (like code coverage, etc).
+- webpack.config.js configures WebPack. The configuration in this file is unlikely to change as it simply specifies the types of files that should be packaged (.js, .ts, etc), and how to package them ([ts-loader](https://github.com/TypeStrong/ts-loader)).
