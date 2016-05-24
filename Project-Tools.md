@@ -50,3 +50,16 @@ The TypeScript compiler is what compiles TypeScript files into JavaScript files 
 To run the TypeScript compiler over the whole project: (From the main directory) tsc
 
 More information about the TypeScript Compiler: [tsc](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
+
+
+### Testing Tools
+
+#### Karma
+
+Karma is a test launcher that allows our test suite to be executed in deployment environments (such as Chrome), and provides features like live-reloading of changed code, and automatic execution of tests. Karma is a platform for testing, not a testing framework in of itself, and it is compatible with many popular testing frameworks. Since Karma is developed by the Angular team, it has excellent integration with Angular 2.0, which is one of the reasons we are using it. The other is that it massively simplifies web testing (once the configuration is over with). The karma.conf.js file in the base directory configures Karma. It is useful to note here that Karma is composed of a central dependency and many smaller plugins. We have karma, karma-mocha, karma-chai, karma-chrome-launcher, karma-typescript-preprocessor-2 and karma-webpack as plugins so that we may use these frameworks/libraries along with Karma. These plugins require that the project be co-dependent on their full versions as well, which is why package.json also lists Mocha, Chai, and WebPack as dev-dependencies.
+
+Please refer to [Testing the Project for information about how to run Karma](https://github.com/ValueChart/WebValueCharts/wiki/Testing-the-Project)
+
+More information about Karma: [Karma](https://karma-runner.github.io/0.13/index.html)
+
+#### Mocha
