@@ -7,3 +7,5 @@ This is the Web ValueCharts wiki. This wiki contains information about how the p
 #### [Project Tools](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
 #### [Building and Running the Project](https://github.com/ValueChart/WebValueCharts/wiki/Building-and-Running-the-Project)
+
+#### [Testing the Project](https://github.com/ValueChart/WebValueCharts/wiki/Testing-the-Project)
