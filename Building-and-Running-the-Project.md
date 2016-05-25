@@ -28,7 +28,7 @@ tsc
 
 ### Running the Project:
 
-First make sure that you are in the base directory of the project. Then:
+First make sure that you are in the base directory of the project, **and** that you have built the project. Then:
 
 npm start
 
