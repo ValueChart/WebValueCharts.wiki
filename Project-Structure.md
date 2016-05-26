@@ -42,7 +42,7 @@
   1. Development dependencies are packages that we are relying on **during** development only. Production builds will not contain these dependencies. Examples of these dependencies are: lite-server, typescript, and typings.
   2. Regular dependencies that we will rely on both in development and production. A good example is Angular 2.0's various packages that are in node_modules/ (mainly because bower does not have a registry for Angular 2.0), and will be needed for any production builds.
 
- - typings/ contains TypeScript typing files (.d.ts extensions) that are required for the TypeScript compiler to properly compile our project and it's dependencies. Only typing files for JavaScript libraries that we depend on which **do not** have typing files provided with their distribution are kept in typings. Angular 2.0 provides all of the necessary typing files with their distribution, so there are no angular typing files in typings/
+ - typings/ contains TypeScript typing files (.d.ts extensions) that are required for the TypeScript compiler to properly compile our project and it's dependencies. Typing files should be thought of as TypeScript declarations for JavaScript packages that are required for the compiler to not through type checking and variable declaration warnings. Only typing files for JavaScript libraries that we depend on which **do not** have typing files provided with their distribution are kept in typings. Angular 2.0 provides all of the necessary typing files with their distribution, so there are no angular typing files in typings/
 
 
 #### Configuration Files
