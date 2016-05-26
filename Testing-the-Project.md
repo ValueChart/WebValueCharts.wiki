@@ -6,13 +6,19 @@ JavaScript and TypeScript are difficult languages to test because they are execu
 
 #### Writing Tests: 
 
-The project tests are written TypeScript. We must write our tests in TypeScript because our code is written in TypeScript, and testing the JavaScript compiled from this code would be a nasty and unintuitive task. It would also do little to give us confidence in our TypeScript code.
+The project tests are written TypeScript. We have to write our tests in TypeScript because our code is written in TypeScript, and testing the JavaScript compiled from this code would be a nasty and unintuitive task. It would also do little to give us confidence in our TypeScript code.
 Our tests use two libraries: Mocha, a testing framework, and Chai, an assertion library. This may be expanded later to include a mocking/spying library called Sinon. Mocha and Chai integrate very well together, have the same syntax, and in our case, follow the same Behavior Driven Development style. While two separate libraries may seem like needless complexity, Mocha and Chai are simply better than the other available options (Jasmine, QUnit), and their similarities lead to little additional complexity. The same goes for Sinon. It integrates into Mocha seamlessly, and is for the most part better than the other available options. See [Project Tools](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools) for more information about Mocha, Chai, and Sinon. 
 You can manually compile the project tests in JavaScript using tsc, but the testing workflow does this as part of running the tests.
 
 ## Running the Tests and the Testing Workflow:
 
 #### Running Tests:
+
+Before you run the tests, you should install Karma's command line interface using:
+
+npm install -g karma-cli
+
+This will globally install the package, meaning it should be placed in your Path.
 
 Running the project's tests is a two step process: 
 
