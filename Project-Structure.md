@@ -1,5 +1,13 @@
 
 ### Project Structure
+
+#### The ValueChart and GroupValueChart Data Models:
+
+The UML diagrams of the data models can be seen in the shared Google Photos Album [here](https://goo.gl/photos/xxMhyS8w9uvZ5QVm6).
+
+Please see the in-progress Google document [here](https://docs.google.com/document/d/1xjCO1DEtAFv3aOU-BXmaz-w-SRU_BzMqsIfsw4yOrOk/edit) for more information about the data models and their design. This document also contains up-to-date UML diagrams of the models.
+
+
 #### The App Directory and It's Contents:
 
     app
