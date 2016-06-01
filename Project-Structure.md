@@ -18,6 +18,7 @@ Please see the in-progress Google document [here](https://docs.google.com/docume
          |--data/
          |--images/
          |--model/
+         |--services/
          |--styles/
      |--vendors/
          |--bootstrap/
@@ -30,6 +31,7 @@ Please see the in-progress Google document [here](https://docs.google.com/docume
 - app/resources/data/ is the directory for holding whatever data files we may generate or need.
 - app/resources/images/ is the directory for holding any image files the front-end might depend on. 
 - app/resources/model/ is the directory for holding the TypeScript implementations of our model. It is a good idea to keep this separate from the Angular 2.0 components as they serve very different purposes.
+- app/resources/services/ is the directory for holding Angular 2.0 services. Angular services are TypeScript classes generally treated as singletons and dependency injected wherever they are needed. The are generally used either for storing state that must be maintained across multiple Angular components or for holding utility classes that could be needed across the application.
 - app/resources/styles/ is the directory for holding any global (non-component) stylesheets we may need.
 - app/vendor/ is the directory for front-end dependencies (libraries, plugins, etc). These dependencies are managed by Bower (see below).
 - app/vender/ currently contains three hard dependencies: 
@@ -42,6 +44,7 @@ Please see the in-progress Google document [here](https://docs.google.com/docume
 
 - The test directory is intended to contain all testing code for the application. This includes unit tests, and end-to-end tests. 
 - test/model/ contains the unit tests for the model classes in app/resources/model. These tests are to insure that the data model is implemented properly and should be very thorough. 
+- test/services/ contains the unit tests for the Angular services in app/resources/services. 
 
 
 #### node_modules/ and typings/
