@@ -19,6 +19,7 @@ Please see the in-progress Google document [here](https://docs.google.com/docume
          |--directives/
          |--images/
          |--model/
+         |--renderers/
          |--services/
          |--styles/
      |--vendors/
@@ -30,9 +31,10 @@ Please see the in-progress Google document [here](https://docs.google.com/docume
 - app/resources/ is the directory for the resources we create (be it code, data, anything)
 - app/resources/components/ is the directory for holding Angular 2.0 components. Components are main pieces used to construct web applications in Angular 2.0. The consist of a HTML template linked to a TypeScript class, and optionally a stylesheet as well. 
 - app/resources/data/ is the directory for holding whatever data files we may generate or need.
-- app/resources/directives/ is the directory for holding Angular 2.0 directives. Directives are special html elements or attributes that affect the DOM in some prescribed way. We use a directive to generate the svg graphics for ValueCharts.
+- app/resources/directives/ is the directory for holding Angular 2.0 directives. Directives are special html elements or attributes that affect the DOM in some prescribed way. We use directives to organize and manage our renderers, which contain create the SVG graphics we use.
 - app/resources/images/ is the directory for holding any image files the front-end might depend on. 
 - app/resources/model/ is the directory for holding the TypeScript implementations of our model. It is a good idea to keep this separate from the Angular 2.0 components as they serve very different purposes.
+- app/resources/renderers/ is the directory for holding renderers. Renderers are TypeScript files that contain a single class with the d3 logic needed to create and render a specific plot or graphic. For example, the objective summary chart of a ValueChart is rendered by SummaryChartRenderer in SummaryChart.renderer.ts.
 - app/resources/services/ is the directory for holding Angular 2.0 services. Angular services are TypeScript classes generally treated as singletons and dependency injected wherever they are needed. The are generally used either for storing state that must be maintained across multiple Angular components or for holding utility classes that could be needed across the application.
 - app/resources/styles/ is the directory for holding any global (non-component) stylesheets we may need.
 - app/vendor/ is the directory for front-end dependencies (libraries, plugins, etc). These dependencies are managed by Bower (see below).
