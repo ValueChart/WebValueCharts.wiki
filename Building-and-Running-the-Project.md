@@ -5,7 +5,9 @@ Before anything else, make sure that you have the NodeJS runtime installed. If n
 You will also require bower, Typings, and Typescript compiler, which can be installed via npm:
 
 npm install bower -g
+
 npm install typings --global
+
 npm install -g typescript
 
 ### Initial Project Setup:
