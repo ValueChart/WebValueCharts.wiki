@@ -2,11 +2,11 @@
 
 Before anything else, make sure that you have the NodeJS runtime installed. If not, grab it here: [NodeJs](https://nodejs.org/en/)
 
-You will also require bower, which can be installed via npm:
+You will also require bower, Typings, and Typescript compiler, which can be installed via npm:
 
 npm install bower -g
-
-
+npm install typings --global
+npm install -g typescript
 
 ### Initial Project Setup:
 
