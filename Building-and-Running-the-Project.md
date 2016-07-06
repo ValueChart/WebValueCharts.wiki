@@ -20,6 +20,8 @@ This should install the required typing files as well (via Typings), but double 
 
 typings install
 
+Finally:
+
 bower install
 
 **Note**: You may seen errors in the console when running npm install and bower install. Don't worry about these too much. The install almost always recovers from errors, especially unimportant ones like deprecated packages, etc.
