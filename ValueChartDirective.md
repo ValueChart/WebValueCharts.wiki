@@ -15,7 +15,9 @@ The ValueChartDirective uses instances of the ValueChartService and ValueChartVi
 
 ## Usage
 
-Similar to other Angular directives, the ValueChartDirective's selector, "ValueChart", is embedded as an element in an HTML document to create a ValueChart. As usual, the component that controls the template ValueChartDirective is embedded in must list the class in its directives providers. The element has the follow attributes, which are used as inputs to the directive:
+Similar to other Angular directives, the ValueChartDirective's selector, "ValueChart", is embedded as an element in an HTML document to create a ValueChart. As usual, the component that controls the template ValueChartDirective is embedded in must list the class in its directives providers. The element has the follow attributes, which are used as inputs to the directive.
+
+### Directive Attributes
 
 #### Data
 - 'data': The data to be rendered. Must be an instance of the ValueChart class.
