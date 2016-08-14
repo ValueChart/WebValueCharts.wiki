@@ -33,7 +33,7 @@
 ### ScoreFunctionRenderer
 ### DiscreteScoreFunctionRenderer
 ### ContinuousScoreFunctionRenderer
-### ScoreDistributionRenderer
+### ScoreDistributionRenderer (To be renamed)
 
 
 ## Interactions
@@ -41,7 +41,7 @@
 ### ReorderObjectivesInteraction
 ### ResizeWeightsInteraction
 ### SortAlternativesInteraction
-### SetColorsInteraction
+### SetColorsInteraction (To be renamed)
 ### ExpandScoreFunctionInteraction
 
 
@@ -50,8 +50,8 @@
 ### RenderConfigService
 ### ChangeDetectionService
 ### ChartUndoRedoService
-### ValueChartService
-### ValueChartViewerService
+### ValueChartService (to be renamed)
+### ValueChartViewerService (to be renamed)
 ### CurrentUserService
 ### CreationStepService
 ### RenderEventsService
