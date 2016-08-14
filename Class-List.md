@@ -1,5 +1,6 @@
 # Model Classes
 
+
 ### ValueChart
 
 ### Alternative
@@ -34,21 +35,28 @@
 # Application Classes
 
 
+
 ## Directives
 
-### ValueChartDirective
+### [ValueChartDirective](https://github.com/ValueChart/WebValueCharts/wiki/ValueChartDirective)
+
+
 
 
 ## Renderers
 
 
+
 ## Interactions
+
 
 
 ## Components
 
 
+
 ## Utilities
+
 
 
 ## HTTP Services
