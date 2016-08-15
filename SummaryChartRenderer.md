@@ -2,7 +2,7 @@
 
 ## Description
 
-This class renders a ValueChart's Alternatives into a stacked bar chart that summarizes the utility of each Alternative based on objective weights, and the user determined scores assigned to the alternative' consequences. Each Alternative's value for each PrimitiveObjective is rendered into a rectangle whose height (or width depending on the orientation) is proportional to its (weight * userScore). The rectangles for each Alternative are aligned vertically (or horizontally, depending on the ValueChart's orientation) so that they form a stacked bar chart.
+This class renders a ValueChart's Alternatives into a stacked bar chart that summarizes the utilities users assign to each Alternative based on their objective weights, and the user determined scores assigned to the alternative' consequences. For each user, each Alternative's value for each PrimitiveObjective is rendered into a rectangle whose height (or width depending on the orientation) is proportional to its (weight * userScore). The rectangles for each Alternative are aligned vertically (or horizontally, depending on the ValueChart's orientation) so that they form a stacked bar chart. Different users' stacked bars for the same Alternatives are grouped together into columns (or rows).
 
 The SummaryChartRenderer relies heavily on d3 for the creation, positioning, and styling of the SVG elements used to create the summary chart. It uses a coherent naming system for summary chart element classes so that they can be easily selected using d3. The class names for summary chart SVG elements are saved in the SummaryChartDefinitions class.
 
