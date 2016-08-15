@@ -10,7 +10,7 @@ Its methods are split into three categories: creation methods, and rendering met
 
 ### Creation Methods
 
-Creation methods create the SG element structure that makes up the objecive chart. They also add and delete elements in order to keep the objective chart synched with the underlying ValueChart data. Creation methods do NOT position any of these elements, or style them. Creation methods should only be called when first creating an objective chart, or when updating its structure to accommodate changes in the number of users, objectives, or alternatives. See the inline comments for more details about these creation methods.
+Creation methods create the SVG element structure that makes up the objective chart. They also add and delete elements in order to keep the objective chart synched with the underlying ValueChart data. Creation methods do NOT position any of these elements, or style them. Creation methods should only be called when first creating an objective chart, or when updating its structure to accommodate changes in the number of users, objectives, or alternatives. See the inline comments for more details about these creation methods.
 
 ### Rendering Methods
 
