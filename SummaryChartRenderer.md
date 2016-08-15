@@ -8,11 +8,19 @@ The SummaryChartRenderer relies heavily on d3 for the creation, positioning, and
 
 ## Usage
 
-Its methods are split into two categories: Creation methods, and rendering methods. 
+Its methods are split into three categories: creation methods, and rendering methods, and toggle methods.
 
-Creation methods create the SG element structure that makes up the summary chart. They also add and delete elements in order to keep the summary chart synched with the underlying ValueChart data. Creation methods do NOT position any of these elements, or style them. Creation methods should only be called when first creating a summary chart, or when updating its structure to accommodate changes in the number of users, objectives, or alternatives. 
+### Creation Methods
 
-Rendering methods are responsible for positioning and styling elements. These methods can be called whenever the display of the summary chart needs to updated, or rendered for the first time. Specifically, the **updateSummaryChart** method should be called whenever user weights or scores have changed, and the summary chart needs to be updated to reflect this. This method will reassign the data behind the summary chart, and re-render it. The **renderSummaryChart** method should be called whenever the summary chart needs to be displayed for the first time, or when its orientation should be changed. See the inline comments for more details about these two methods.
+Creation methods create the SG element structure that makes up the summary chart. They also add and delete elements in order to keep the summary chart synched with the underlying ValueChart data. Creation methods do NOT position any of these elements, or style them. Creation methods should only be called when first creating a summary chart, or when updating its structure to accommodate changes in the number of users, objectives, or alternatives. See the inline comments for more details about these creation methods.
+
+### Rendering Methods
+
+Rendering methods are responsible for positioning and styling elements. These methods can be called whenever the display of the summary chart needs to updated, or rendered for the first time. Specifically, the **updateSummaryChart** method should be called whenever user assigned weights or scores have changed, and the summary chart needs to be updated to reflect this. This method will reassign the data behind the summary chart, and then re-render it. The **renderSummaryChart** method should be called whenever the summary chart needs to be displayed for the first time, or when its orientation should be changed. This method will position the summary chart, and do important first time configuration. See the inline comments for more details about these two methods.
+
+### Toggle Methods
+
+Toggle methods are used to show and hide parts of the summary chart depending on the values of the ValueChartDirective's attributes. The two toggle methods in the summaryChartRenderer are **toggleUtilityAxis**, and **toggleScoreTotals**. These methods are responsible for changing the visibility of the summary charts utility axis, and score total labels respectively. 
 
 ## Methods
 
