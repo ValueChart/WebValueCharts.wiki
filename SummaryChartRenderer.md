@@ -22,6 +22,13 @@ Rendering methods are responsible for positioning and styling elements. These me
 
 Toggle methods are used to show and hide parts of the summary chart depending on the values of the ValueChartDirective's attributes. The two toggle methods in the summaryChartRenderer are **toggleUtilityAxis**, and **toggleScoreTotals**. These methods are responsible for changing the visibility of the summary charts utility axis, and score total labels respectively. 
 
+
+### Notes
+
+The height of each component of each bar in the summary chart's stacked bar charts is determined by a linear function that maps weighted user scores to pixels. 
+
+The SummaryChartRenderer relies on the offset attribute of the UserScoreData type to determine where each component of each bar in its stacked bar charts should be rendered. The offsets for each bar component depends is the sum of the weighted scores of the bar components that come before it in the stacked bar. These offsets must be updated manually when user scores or weights are changed before the summary chart is rendered. This can be done using the **updateStackedBarOffsets** method in ValueChartViewerService.
+
 ## Methods
 
 See inline comments for methods and method descriptions.
