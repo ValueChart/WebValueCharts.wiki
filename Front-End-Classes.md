@@ -27,13 +27,13 @@
 
 ## Renderers
 
-### SummaryChartRenderer
-### ObjectiveChartRenderer
-### LabelRenderer
-### ScoreFunctionRenderer
-### DiscreteScoreFunctionRenderer
-### ContinuousScoreFunctionRenderer
-### ScoreDistributionRenderer (To be renamed)
+### [SummaryChartRenderer](https://github.com/ValueChart/WebValueCharts/wiki/SummaryChartRenderer)
+### [ObjectiveChartRenderer](https://github.com/ValueChart/WebValueCharts/wiki/ObjectiveChartRenderer)
+### [LabelRenderer](https://github.com/ValueChart/WebValueCharts/wiki/LabelRenderer)
+### [ScoreFunctionRenderer](https://github.com/ValueChart/WebValueCharts/wiki/ScoreFunctionRenderer)
+### [DiscreteScoreFunctionRenderer](https://github.com/ValueChart/WebValueCharts/wiki/DiscreteScoreFunctionRenderer)
+### [ContinuousScoreFunctionRenderer](https://github.com/ValueChart/WebValueCharts/wiki/ContinuousScoreFunctionRenderer)
+### [ScoreDistributionRenderer](https://github.com/ValueChart/WebValueCharts/wiki/ScoreDistributionRenderer) (To be renamed)
 
 
 ## Interactions
