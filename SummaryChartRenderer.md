@@ -22,9 +22,13 @@ Description: Creates the base containers and all elements for the Alternative Su
 #### createSummaryChartRows(rowsContainer: d3.Selection<any>, boxesContainer: d3.Selection<any>, scoreTotalsContainer: d3.Selection<any>, rows: RowData[]): void {
 
 Parameters:
+
 rowsContainer - The 'g' element that contains/will contain the rows of the summary chart.
+
 boxesContainer - The 'g' element that contains/will contain the alternatives boxes (these are transparent boxes above each alternative used to implement dragging, etc).
+
 scoreTotalsContainer - The 'g' element that contains/will contain the score total sub-containers.
+
 rows - The data to be used when constructing/updating the rows.
 
 Returns: void
@@ -35,6 +39,7 @@ Description: This function creates the individual row (and cell) elements that m
 #### createSummaryChartCells(stackedBarRows: d3.Selection<any>): void {
 
 Parameters:
+
 stackedBarRows - The collection of summary chart rows. Each one is a 'g' element that contains, or will contain, row cells.
 
 Returns: void
@@ -45,9 +50,13 @@ Description: Creates or updates the cells that compose each row of the summary c
 #### renderSummaryChart(width: number, height: number, rows: RowData[], viewOrientation: string): void {
 
 Parameters:
+
 width - The width the summary chart should be rendered in. Together with height this parameter determines the size of the summary chart.
+
 height - The height the summary chart should be rendered in. Together with width this parameter determines the size of the summary chart. 
+
 rows - The data that the summary chart is intended to display.
+
 viewOrientation - The orientation the summary chart should be rendered with. Either 'vertical', or 'horizontal'.
 
 Returns: void
@@ -58,6 +67,7 @@ Description: Positions and gives widths + heights to the elements created by the
 #### renderUtilityAxis(viewOrientation: string): void {
 
 Parameters:
+
 viewOrientation - The orientation the summary chart should be rendered with. Either 'vertical', or 'horizontal'.
 
 Returns: void
@@ -68,10 +78,15 @@ Description: Renders the utility axis of the summary chart. Note that this will 
 #### renderSummaryChartRows(alternativeBoxes: d3.Selection<any>, scoreTotals: d3.Selection<any>, cells: d3.Selection<any>, userScores: d3.Selection<any>, viewOrientation: string): void {
 
 Parameters:
+
 alternativeBoxes -  The selection of alternatives boxes to be rendered.
+
 alternativeBoxes -  The selection of score totals to be rendered.
+
 cells - The selection of summary chart cells to be rendered. Each cell should have one user score per user.
+
 userScores - The selection of user scores to be rendered. There should be one user score per alternative per user.
+
 viewOrientation - The orientation the summary chart should be rendered with. Either 'vertical', or 'horizontal'.
 
 Returns: void
@@ -82,7 +97,9 @@ Description: Positions and gives widths + heights to the elements created by cre
 #### renderScoreTotalLabels(scoreTotals: d3.Selection<any>, viewOrientation: string): void {
 
 Parameters: 
+
 scoreTotals - The selection of text elements being used as score totals. There should be one text element per user per alternative.
+
 viewOrientation - The orientation the summary chart should be rendered with. Either 'vertical', or 'horizontal'.
 
 Returns: void
@@ -102,8 +119,11 @@ Description: Changes the color of the score total label for the best alternative
 #### renderSummaryChartCells(cells: d3.Selection<any>, userScores: d3.Selection<any>, viewOrientation: string): void {
 
 Parameters:
+
 cells - The selection of cells that are to be rendered. Each cell should have one user score per user.
+
 userScores - The selection of userScores that are to be rendered. There should be one user score per alternative per user.
+
 viewOrientation - The orientation the summary chart should be rendered with. Either 'vertical', or 'horizontal'.
 
 Returns: void
