@@ -4,9 +4,9 @@
 
 The ValueChartDirective class is an angular directive that encapsulates all of the logic required to create and display a ValueChart in a HTML document.
 
-It uses the LabelRenderer, SummaryChartRenderer, ObjectiveChartRenderer, ScoreFunctionRenderer, ContinuousScoreFunctionRenderer, and DiscreteScoreFunctionRenderer classes to create, position and style the SVG elements that compose a ValueChart. Settings for these renderers are stored by the ValueChartDirective in an instance of the RenderConfigServiceClass.
+It uses the LabelRenderer, SummaryChartRenderer, ObjectiveChartRenderer, ScoreFunctionRenderer, ContinuousScoreFunctionRenderer, and DiscreteScoreFunctionRenderer classes to create, position and style the SVG elements that compose a ValueChart. Settings for these renderers are stored by the ValueChartDirective in an instance of the RenderConfigService class.
 
-It has change detection (which supported by the ChangeDetectionService class), and handling, and undo-redo functionality is provided via an instance of the ChartUndoRedoService class. 
+It has change detection for its inputs (which supported by the ChangeDetectionService class), and handling, and undo-redo functionality is provided via an instance of the ChartUndoRedoService class. 
 
 The classes SetColorsInteraction, ResizeWeightsInteraction, SortAlternativesInteraction, ReorderObjectivesInteraction, and ExpandScoreFunctionInteraction are used by ValueChartDirective to provide functionality for user interactions with a ValueChart. 
 
