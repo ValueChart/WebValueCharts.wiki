@@ -1,5 +1,3 @@
-# SummaryChartRenderer
-
 ## Description
 
 This class renders a ValueChart's Alternatives into a stacked bar chart that summarizes the utilities users assign to each Alternative based on their objective weights, and the user determined scores assigned to the alternative' consequences. For each user, each Alternative's value for each PrimitiveObjective is rendered into a rectangle whose height (or width depending on the orientation) is proportional to its (weight * userScore). The rectangles for each Alternative are aligned vertically (or horizontally, depending on the ValueChart's orientation) so that they form a stacked bar chart. Different users' stacked bars for the same Alternatives are grouped together into columns (or rows).
