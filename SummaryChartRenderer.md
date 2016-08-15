@@ -8,7 +8,7 @@ This class renders a ValueChart's Alternatives into a stacked bar chart that sum
 
 ## Methods
 
-#### createSummaryChart(el: d3.Selection<any>, rows: RowData[]): void {
+#### createSummaryChart(el: d3.Selection<any>, rows: RowData[]): void 
 
 Parameters:
 el - The element that is will be used as the parent of the summary chart.
@@ -19,7 +19,7 @@ Returns: void
 Description: Creates the base containers and all elements for the Alternative Summary Chart of a ValueChart. It should be called when creating a summary chart for the first time, but not when updating as the basic framework of the chart never needs to be constructed again.
 
 
-#### createSummaryChartRows(rowsContainer: d3.Selection<any>, boxesContainer: d3.Selection<any>, scoreTotalsContainer: d3.Selection<any>, rows: RowData[]): void {
+#### createSummaryChartRows(rowsContainer: d3.Selection<any>, boxesContainer: d3.Selection<any>, scoreTotalsContainer: d3.Selection<any>, rows: RowData[]): void 
 
 Parameters:
 
@@ -36,7 +36,7 @@ Returns: void
 Description: This function creates the individual row (and cell) elements that make up the summary chart. There is one row for each primitive objective in the ValueChart, with the rows stacked on each other in order to create a stacked bar chart. It can create all of the summary chart rows for the first time, as well as update the summary chart rows by removing and adding rows to conform to the structure of the rows parameter. It also updates summary chart cells by adding or removing cells to conform to the rows parameter through a call to createSummaryChartCells.
 
 
-#### createSummaryChartCells(stackedBarRows: d3.Selection<any>): void {
+#### createSummaryChartCells(stackedBarRows: d3.Selection<any>): void 
 
 Parameters:
 
@@ -47,7 +47,7 @@ Returns: void
 Description: Creates or updates the cells that compose each row of the summary chart, and the bars for each user score in that cell (ie, in that intersection of Alternative and PrimitiveObjective).It updates existing cells by adding and removing cells to conform to the data assigned to each row. It updates user scores by adding and remove user scores to conform to the number of users assigned to each cell in the row data. Row data cannot be assigned in this method, which is why cells and user scores should ALWAYS be updated by calling createSummaryChartRows, rather than this method.
 
 
-#### renderSummaryChart(width: number, height: number, rows: RowData[], viewOrientation: string): void {
+#### renderSummaryChart(width: number, height: number, rows: RowData[], viewOrientation: string): void 
 
 Parameters:
 
@@ -64,7 +64,7 @@ Returns: void
 Description: Positions and gives widths + heights to the elements created by the createSummaryChart method. It should be used to display the summary chart for the first time after creation, and to change the orientation of the summary chart. It does NOT update the data underlying the ValueChart, and as such should not be used in response to changes to the underlying row data. 
 
 
-#### renderUtilityAxis(viewOrientation: string): void {
+#### renderUtilityAxis(viewOrientation: string): void 
 
 Parameters:
 
@@ -75,7 +75,7 @@ Returns: void
 Description: Renders the utility axis of the summary chart. Note that this will not override toggleUtilityAxis, which should be used to change the visibility of the utility axis.
 
 
-#### renderSummaryChartRows(alternativeBoxes: d3.Selection<any>, scoreTotals: d3.Selection<any>, cells: d3.Selection<any>, userScores: d3.Selection<any>, viewOrientation: string): void {
+#### renderSummaryChartRows(alternativeBoxes: d3.Selection<any>, scoreTotals: d3.Selection<any>, cells: d3.Selection<any>, userScores: d3.Selection<any>, viewOrientation: string): void 
 
 Parameters:
 
@@ -94,7 +94,7 @@ Returns: void
 Description: Positions and gives widths + heights to the elements created by createSummaryChartRows. Note that it does not position the row containers because the positions of the scores (and therefore row containers) is not absolute, but depends on the heights of other user scores.
 
 
-#### renderScoreTotalLabels(scoreTotals: d3.Selection<any>, viewOrientation: string): void {
+#### renderScoreTotalLabels(scoreTotals: d3.Selection<any>, viewOrientation: string): void 
 
 Parameters: 
 
@@ -107,7 +107,7 @@ Returns: void
 Description: Positions and assigns the proper text to the summary chart's score labels that are displayed above each user's stacked bar for each alternative.
 
 
-#### highlightBestUserScores() {
+#### highlightBestUserScores() 
 
 Parameters: None
 
@@ -116,7 +116,7 @@ Returns: void
 Description: Changes the color of the score total label for the best alternative for each user to be yellow. There should be exactly one highlighted score total label per user.
 
 
-#### renderSummaryChartCells(cells: d3.Selection<any>, userScores: d3.Selection<any>, viewOrientation: string): void {
+#### renderSummaryChartCells(cells: d3.Selection<any>, userScores: d3.Selection<any>, viewOrientation: string): void 
 
 Parameters:
 
@@ -131,7 +131,7 @@ Returns: void
 Description: This function positions and gives widths + heights to the elements created by createSummaryChartCells.
 
 
-#### toggleUtilityAxis(): void {
+#### toggleUtilityAxis(): void 
 
 Parameters: None
 
@@ -140,7 +140,7 @@ Returns: void
 Description: Display or hide the utility axis depending on the value of the displayScales attribute on the ValueChartDirective.
 
 
-#### toggleScoreTotals(): void {
+#### toggleScoreTotals(): void 
 
 Parameters: None
 
