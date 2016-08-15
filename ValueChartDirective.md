@@ -42,4 +42,4 @@ Similar to other Angular directives, the ValueChartDirective's selector, "ValueC
 
 ## Method List
 
-See inline comments for methods and descriptions.
+See inline comments for methods and method descriptions.
