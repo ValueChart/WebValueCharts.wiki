@@ -1,5 +1,3 @@
-# ValueChartDirective
-
 ## Description
 
 The ValueChartDirective class is an angular directive that encapsulates all of the logic required to create and display a ValueChart in a HTML document.
