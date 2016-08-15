@@ -1,5 +1,3 @@
-# ObjectiveChartRenderer
-
 ## Description
 
 This class renders a ValueChart's Alternatives into a series of bar charts, one for each primitive objective in the ValueChart. These bar charts display the utilities for each Alternative's consequences for each user in the ValueChart. This utility is based on the weights given to objectives, and the user determined scores assigned to points in the consequence space. Each Alternative's value for each PrimitiveObjective is rendered into a rectangle whose height (or width depending on the orientation) is proportional to its (weight * userScore). The rectangles for each Alternative are aligned vertically (or horizontally) so that when placed next to each other they form a of series bar charts, with one chart for each objective. The rectangles for different users utilities for the same alternatives are grouped together into columns if the ValueChart is a group ValueChart.
