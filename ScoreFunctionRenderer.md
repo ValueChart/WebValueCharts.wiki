@@ -25,6 +25,10 @@ The **renderScoreFunction** method renders the basic structure of score function
 
 Also unlike other renderer classes, **renderScoreFunction** acts as the data update method for score function plot elements. However, it does not actually update the data behind the elements. This is not required. The ScoreFunction objects that are used as the data behind the score function plot are references and therefore do not need to be updated.
 
+### Toggles
+
+ScoreFunctionRenderer has not toggles that it directly implements. It has the abstract method **toggleValueLabels** which must be implemented by any of its subclasses. 
+
 
 ## Methods
 
