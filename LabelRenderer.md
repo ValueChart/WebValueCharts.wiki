@@ -4,6 +4,7 @@ The LabelRenderer class renders a ValueChart's hierarchical objective structure 
 
 The LabelRenderer class has a different structure than the other renderer classes because of the hierarchical nature of objectives. It cannot simply assign all of the objective data to SVG elements and then position/style them like the other renderers. Instead, it uses a recursive strategy to create the label space; first it creates a label for the root objective, and then the root objectives children, then their children, and so on. This way the arbitrary depth of the objective hierarchy can be converted into a set of adjacent rectangles that further subdivide the label space without messy loops.
 
+The class names for label space SVG elements are saved in the LabelDefinitions class.
 
 ## Usage
 
