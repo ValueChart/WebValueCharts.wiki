@@ -31,6 +31,7 @@
     - Database
 
 
+
 ## Development Guide
 
 - ### Installation and Setup
@@ -72,6 +73,8 @@
 - ### Common Mistakes and Bugs
 
 - ### Issue Tracking and Project Management
+
+
 
 
 ## Expanding and Improving the Project
