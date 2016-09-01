@@ -38,39 +38,39 @@
 
 - ### [Installation and Setup] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
 
- - #### [Cloning the Repository] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#Cloning-the-Repository)
+ - #### [Cloning the Repository] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#cloning-the-repository)
  
- - #### [Installing Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#Installing-Dependencies)
+ - #### [Installing Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#nstalling-dependencies)
 
 - ### Running the Project
 
  - #### [Compilation] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation)
 
-    - [Typings] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#Typings)
+    - [Typings] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings)
 
-    - [Package Resolution] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#Package-Resolution)
+    - [Package Resolution] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#package-resolution)
 
-    - [TypeScript Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#TypeScript-Configuration)
+    - [TypeScript Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typeScript-configuration)
 
-    - [SystemJS Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/SystemJS-Configuration)
+    - [SystemJS Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/systemjs-configuration)
 
  - #### [Locally Hosting the Application] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
 
-    - [Hosting the Client] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#Hosting-the-CLient)
+    - [Hosting the Client] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client)
 
-    - [Hosting the Client and the Server] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#Hosting-the-Client-and-the-Server)
+    - [Hosting the Client and the Server] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client-and-the-server)
 
  - #### [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing)
 
-    - [Running the Test Suite] (https://github.com/ValueChart/WebValueCharts/wiki/Testing#Running-the-Test-Suite)
+    - [Running the Test Suite] (https://github.com/ValueChart/WebValueCharts/wiki/Testing#running-the-test-suite)
 
-    - [Writing Tests] (https://github.com/ValueChart/WebValueCharts/wiki/Testing#Writing-Tests)
+    - [Writing Tests] (https://github.com/ValueChart/WebValueCharts/wiki/Testing#writing-tests)
 
 - ### [Deploying Updates] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates)
 
- - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#Versioning)
+ - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#versioning)
 
- - #### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#The-Production-Server)
+ - #### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#the-production-server)
 
 - ### [Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes)
 
