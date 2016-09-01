@@ -1,36 +1,36 @@
 ## Project Description
 
-- ### Background
+- ### [Background] (https://github.com/ValueChart/WebValueCharts/wiki/Background)
 
- - #### Theory and Definition of Terms
+ - #### [Theory and Definition of Terms](https://github.com/ValueChart/WebValueCharts/wiki/Background#theory-and-definition-of-terms)
 
- - #### Previous ValueCharts Applications
+ - #### [Previous ValueCharts Applications] (https://github.com/ValueChart/WebValueCharts/wiki/Background#previous-valuecharts-applications)
 
-- ### Application
+- ### [Application] (https://github.com/ValueChart/WebValueCharts/wiki/Application)
 
- - #### Project Structure
+ - #### [Project Structure] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure)
 
  - #### Client
 
-    - Dependencies
+    - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
 
-    - Architecture
+    - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
 
-    - Model
+    - [Model Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
 
-    - Application Classes
+    - [Application Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Application-Classes)
 
  - #### Server
 
-    - Dependencies
+    - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
 
-    - Architecture
+    - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
 
-    - Authentication
+    - [Authentication] (https://github.com/ValueChart/WebValueCharts/wiki/Authentication)
 
-    - Routes and Resources
+    - [Routes and Resources] (https://github.com/ValueChart/WebValueCharts/wiki/Routes-and-Resources)
  
-    - Database
+    - [Database] (https://github.com/ValueChart/WebValueCharts/wiki/Database)
 
 
 
