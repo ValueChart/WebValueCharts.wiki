@@ -32,7 +32,7 @@
  
     - [Database] (https://github.com/ValueChart/WebValueCharts/wiki/Database)
 
-
+ - #### [XML Formats] (https://github.com/ValueChart/WebValueCharts/wiki/XML-Formats)
 
 ## Development Guide
 
