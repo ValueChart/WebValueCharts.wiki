@@ -50,9 +50,9 @@
 
     - [Package Resolution] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#package-resolution)
 
-    - [TypeScript Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typeScript-configuration)
+    - [TypeScript Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typescript-configuration)
 
-    - [SystemJS Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/systemjs-configuration)
+    - [SystemJS Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#systemjs-configuration)
 
  - #### [Locally Hosting the Application] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
 
