@@ -43,19 +43,19 @@
 
  - #### Compilation
 
-   - Typings
+    - Typings
 
-   - Package Resolution
+    - Package Resolution
 
-   - TypeScript Configuration
+    - TypeScript Configuration
 
-   - SystemJS Configuration 
+    - SystemJS Configuration 
 
  - #### Hosting Locally
 
-   - Hosting the Client
+    - Hosting the Client
 
-   - Hosting the Client and Server
+    - Hosting the Client and Server
 
  - #### Testing
 
@@ -76,3 +76,6 @@
 
 ## Expanding and Improving the Project
 
+- ### Existing Issues
+
+- ### Request Features List
