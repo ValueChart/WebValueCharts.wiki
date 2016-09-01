@@ -8,6 +8,8 @@
 
 - ### Application
 
+ - #### Project Structure
+
  - #### Client
 
     - Dependencies
