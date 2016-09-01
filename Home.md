@@ -1,13 +1,54 @@
-# Welcome
+## Project Description
 
-This is the Web ValueCharts wiki. This wiki contains information about how the project is organized, an introduction to building and running the project, and should soon grow to contain other details as well.
+- ### Background
 
-#### [Project Structure](https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure)
+ - #### Theory and Definition of Terms
 
-#### [Front-End Classes](https://github.com/ValueChart/WebValueCharts/wiki/Front-End-Classes)
+ - #### Previous ValueCharts Applications
 
-#### [Project Tools](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
+- ### Application
 
-#### [Building and Running the Project](https://github.com/ValueChart/WebValueCharts/wiki/Building-and-Running-the-Project)
+ - #### Client
 
-#### [Testing the Project](https://github.com/ValueChart/WebValueCharts/wiki/Testing-the-Project)
+    - Dependencies
+
+    - Architecture
+
+    - Model
+
+    - Application Classes
+
+ - #### Server
+
+    - Dependencies
+
+    - Architecture
+
+    - Authentication
+
+    - Routes and Resources
+ 
+    - Database
+
+
+## Development Guide
+
+- ### Installation and Setup
+
+ - #### Cloning the Repository
+ 
+ - #### Installing Dependencies
+
+- ### Running the Project
+
+ - #### Compilation
+
+   - Typings
+
+   - Package Resolution
+
+   - TypeScript Configuration
+
+   - SystemJS Configuration 
+
+ - #### Locally Hosting 
