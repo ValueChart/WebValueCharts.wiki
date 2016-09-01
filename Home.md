@@ -51,4 +51,28 @@
 
    - SystemJS Configuration 
 
- - #### Locally Hosting 
+ - #### Hosting Locally
+
+   - Hosting the Client
+
+   - Hosting the Client and Server
+
+ - #### Testing
+
+    - Running the Test Suite
+
+    - Writing Tests
+
+- ### Deploying Updates to Production
+
+ - #### Versioning
+
+ - #### The Production Server
+
+- ### Common Mistakes and Bugs
+
+- ### Issue Tracking and Project Management
+
+
+## Expanding and Improving the Project
+
