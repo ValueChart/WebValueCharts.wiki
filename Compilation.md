@@ -45,13 +45,22 @@ TypeScript uses ES6 style modules to help organize code more effectively. ES6 st
 
 ### TypeScript Package Resolution
 
-TypeScript package resolution is based on 
+TypeScript package resolution is done at compile time and is based on file paths and global modules. It does not actually do any importing or exporting of packages; it only checks to see if the packages or file exists, and if all export and import statements match. TypeScript package resolution is useful because it can catch errors that will occur during resolution in the browser. However, error free compilation does not preclude errors at runtime.
+
+Import statements for WVC source files always use relative file paths for simplicity, and are resolved by the TypeScript compiler by looking up the file and checking its exports. Resolution is successful if the export statements match the import statements, and fails if they do not. Failed resolutions for source files are expressed as errors in the terminal when compilation ends. 
+
+Import statements for other TypeScript packages and JavaScript packages are based on global modules. Global modules are modules, or module definitions that are "globally" declared so that the TypeScript compiler is aware of them during compilation. Most TypeScript packages are released with global module declarations (Angular 2), while JavaScript packages are not. Typings files installed using the **Typings** tool are global module definitions, and installing typings files for a JavaScript package is what allows the TypeScript compiler to resolve import statements for that package. It is very important to realize that package resolution by the compiler depends on the existence of a global module declaration, and not on whether the package actually exists. Typings files must always be installed for a JavaScript package (usually immediately after the package is retrieved using NPM or Bower) in order for it to be correctly found at compilation time. 
 
 
 ### SystemJS Package Resolution
 
+As mentioned earlier, SystemJS is the library WVC uses to resolve packages in browser. SystemJS loads modules as needed at runtime, and is compatible with multiple JavaScript import syntaxes, including ES6, and NodeJS. SystemJS uses the "systemjs.config.js" file for configuration and package registration, and is initialized in the project's "index.html" file.
 
+SystemJS automatically handles WVC's source file imports by resolving the relative paths and requesting the proper files from the server. No effort is required for SystemJS to properly handle relative file path based import statements. Additionally, the TypeScript compiler will often catch any resolution issues for source files before they occur in the browser because it also uses on file paths for this (see above).
 
+Resolving libraries and other packages using SystemJS is more complicated and requires that they be registered in the "systemjs.config.js" file. Registration associates a package name, which must be the same as the module name used by TypeScript, with a file path and optionally an index file. This registration must be done for SystemJS to correctly import the package at runtime. This is the main different between TypeScript and SystemJS' package resolution methods. The TypeScript compiler can find a package when a global module definition exists while SystemJS requires that the actual source files exist and that they have been registered.
+
+Errors finding packages that occur in the browser always indicate issues with SystemJS. Please see the [Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes) page for more information about errors that are caused by SystemJS failing to resolve libraries or files.  
 
 ## TypeScript Configuration
 
