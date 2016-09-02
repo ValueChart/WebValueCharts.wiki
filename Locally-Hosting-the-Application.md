@@ -16,7 +16,7 @@ Serving only the client does have significant advantages despite losing access W
 
 This will start up **lite-server** and compile the WVC TypeScript source files at the same time. **lite-server** will fail to start if there are any compilation errors. As mentioned above, the command also starts a watch on all typescript files. and triggers recompilation if any changes are found. Typescript files can then be be edited and recompiled without manually using the "tsc" command. **lite-server** detects when recompilation finishes by watching the compiled JavaScript files for changes. It will inject the new JavaScript files into the server and trigger a web page reload when this happens.
 
-It is important to realize that compilation warnings and errors are only shown during the very first compilation as **lite-server** is being started. They will not be displayed once lite-server is running.
+It is important to realize that compilation warnings and errors are only shown during the very first compilation that occurs while **lite-server** is being started. They will not be displayed once lite-server is running.
 
 Please see this [page] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#lite-server) for more information about **lite-server**.
 
