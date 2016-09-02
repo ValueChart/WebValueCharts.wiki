@@ -42,7 +42,7 @@
 
  - #### [Cloning the Repository] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#cloning-the-repository)
  
- - #### [Installing Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#nstalling-dependencies)
+ - #### [Installing Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#installing-dependencies)
 
 - ### Running the Project
 
