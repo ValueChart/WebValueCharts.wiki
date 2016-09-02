@@ -1,4 +1,5 @@
-Setting up the Web ValueCharts (WVC) project for development is a two stage process. First, the source code must be retrieved from the repository where it is stored. Second, the project's dependencies must be installed. This second step is required because the source code does not contain the project's dependencies; it only contains two manifests that list the dependencies.
+Setting up the Web ValueCharts (WVC) project for development is a two stage process. First, the source code must be retrieved from the repository where it is stored by cloning it using **Git**. Second, the project's dependencies must be obtained. This second step is required because the source code does not contain the project's dependencies; instead it contains two manifests that list these dependencies. This reduces the size of the central repository, keeps the project code cleaner, and allows for more effective change tracking since dependencies are often large and confusing to interpret in the commit log. Under no circumstance should any dependencies be committed to the WVC repository. Keeping track of dependencies using manifest files is possible because of the excellent dependency management tools available for web development like **NPM** and **Bower**, which are discussed below.
+
 
 ## Cloning the Repository
 
@@ -14,10 +15,13 @@ Git must be installed before it can be used. It is available for download [here]
 
 The WVC repository can be cloned once Git is installed using the following commands:
 
-cd [parent_directory]
-git clone https://github.com/ValueChart/WebValueCharts.git
+    cd {parent_directory}
+    git clone https://github.com/ValueChart/WebValueCharts.git
 
+where {parent_directory} is the system path the directory that is to be the parent of the local repository.
+
+Executing these commands will cause Git to automatically create a new directory called WebValueCharts to hold the local repository, and then copy all of WVC's source files into this directory. The WebValueCharts directory name can be changed once cloning is complete to no effect. 
 
 ## Installing Dependencies
 
-TODO
+As noted above, 
