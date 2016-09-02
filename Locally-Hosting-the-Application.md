@@ -18,6 +18,7 @@ This will start up **lite-server** and compile the WVC TypeScript source files a
 
 It is important to realize that compilation warnings and errors are only shown during the very first compilation as **lite-server** is being started. They will not be displayed once lite-server is running.
 
+Please see this [page] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#lite-server) for more information about **lite-server**.
 
 ## Hosting the Client and the Server
 
@@ -26,5 +27,5 @@ It best to host the entire WVC application in most development situations. This 
     tsc
     npm start
 
-This command will locally host the entire WVC application using its custom server implementation and gives access to all of WVC's features. However, it does not start the TypeScript compiler in watch mode and it will not provide auto-injection of compiled changes. Changes to the application, especially the server, will need to be loaded by killing the server process and re-running the above commands. The time required to stop the old server instance, compile the TypeScript source files, and then start a new server instance can be significant and slows down development work. Avoiding such delays is the main advantage of locally hosting just the application's client.
+This command will locally host the entire WVC application using its custom server implementation and gives access to all of WVC's features. The server implementation is started and run using the NodeJS environment. However, it does not start the TypeScript compiler in watch mode and it will not provide auto-injection of compiled changes. Changes to the application, especially the server, will need to be loaded by killing the server process and re-running the above commands. The time required to stop the old server instance, compile the TypeScript source files, and then start a new server instance can be significant and slows down development work. Avoiding such delays is the main advantage of locally hosting just the application's client.
 
