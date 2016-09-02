@@ -54,7 +54,7 @@ Import statements for other TypeScript packages and JavaScript packages are base
 
 ### SystemJS Package Resolution
 
-As mentioned earlier, SystemJS is the library WVC uses to resolve packages in browser. SystemJS loads modules as needed at runtime, and is compatible with multiple JavaScript import syntaxes, including ES6, and NodeJS. SystemJS uses the "systemjs.config.js" file for configuration and package registration, and is initialized in the project's "index.html" file.
+As mentioned earlier, SystemJS is the library WVC uses to resolve packages in browser. SystemJS loads modules as needed at runtime, and is compatible with multiple JavaScript import syntaxes, including ES6, and NodeJS. SystemJS uses the "systemjs.config.js" file for configuration and package registration, and is initialized in the project's "index.html" file. SystemJS only handles resolution for the client. Resolution of server dependencies at runtime is done by NodeJS.
 
 SystemJS automatically handles WVC's source file imports by resolving the relative paths and requesting the proper files from the server. No effort is required for SystemJS to properly handle relative file path based import statements. Additionally, the TypeScript compiler will often catch any resolution issues for source files before they occur in the browser because it also uses on file paths for this (see above).
 
@@ -62,14 +62,19 @@ Resolving libraries and other packages using SystemJS is more complicated and re
 
 Errors finding packages that occur in the browser always indicate issues with SystemJS. Please see the [Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes) page for more information about errors that are caused by SystemJS failing to resolve libraries or files.  
 
-## TypeScript Configuration
-
-TODO
-
-## SystemJS Configuration
-
-TODO
 
 ## Compiling the Project
 
-TODO
+Compiling all of WVC's TypeScript files can be done using the single command:
+
+    tsc
+
+This will produce two new types of files in the project: .js and .js.map files. .js files are the JavaScript files produced by compiling the TypeScript files and are what will be executed by the browser or NodeJS. .js.map files are mappings between the .ts files and the .js files they are compiled into. Browsers use these files to display TypeScript source files in their consoles instead of JavaScript files produced by the compiler.
+
+The TypeScript compiler will compile all files even if it encounters errors. This is because some errors, especially those related to type checking and library resolution, will not have an effect on the project when it is run. It is important to resolve these issues regardless.
+
+### TypeScript Compiler Configuration
+
+The WVC project has a tsconfig.json file that defines the TypeScript compiler's settings. It sets which of the project directories are to be compiled and which are to be left alone, defines what level of error checking the compiler should do, and defines how to convert certain TypeScript language features into JavaScript. An important setting in this file is "noImplicitAny". "noImplicitAny" causes the TypeScript compiler to throw errors when it encounters typeless variables if it is enabled. This is a controversial setting in the community, but it does enforce better coding standards and is currently enabled by WVC.
+
+See the [TypeScript Compiler Documentation] (http://www.typescriptlang.org/docs/handbook/tsconfig-json.html) for more information about configuring the TypeScript compiler.
