@@ -29,7 +29,7 @@ As noted above, the Github WVC repository does not contain any of the project's 
 
 ### NPM
 
-**NPM** is the dependency manager used by WVC for development dependencies, server/back-end dependencies, and the Angular 2 framework. NPM is the package manager for NodeJS and comes bundled with most NodeJS installs. NPM managed dependencies are place in the node_modules directory by default. WVC uses preserves this because it is a recognized standard for web development that could be confusing if changed. 
+**NPM** is the dependency manager used by WVC for development dependencies, server/back-end dependencies, and the Angular 2 framework. NPM is the package manager for NodeJS and comes bundled with most NodeJS installs. NPM managed dependencies are place in the "node_modules" directory by default. WVC uses preserves this because it is a recognized standard for web development that could be confusing if changed. 
 
 Please see this [page](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#npm) for more information about NPM
 
@@ -47,14 +47,26 @@ Dependencies managed by NPM can be downloaded once NodeJS is installed using the
     npm install typings -g
     npm install
 
+This will automatically create the "node_modules" directory under the project's root directory if it does not exist.
+
 The "npm install typings -g" command only has to be executed during first-time setup. Running after this will simply re-install the typings package. It must be executed before "npm install" because the WVC package.json file is configured to run the command "typings install" after "npm install" finishes. The typings tool is outside of the scope of installation and setup. More information about it can be found in [Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#typings) and [Compilation] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings).
 
 ### Bower
 
+**Bower** is a dependency manager specifically intended for building web clients. WVC uses Bower to manager client side dependencies only. Bower installs dependencies to the "bower_components" directory by default, but this is overridden by the .bowerrc config file to use the "client/vendors" directory instead. Unfortunately, the Angular 2 framework, although a client dependency, is currently not available via Bower because it is still in development. It is the only client dependency managed by NPM.
+
+Please see this [page] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#bower) for more information about Bower.
+
 #### Getting Bower
 
+Bower can be installed as a global package using NPM. This is done with the command:
+
+    npm install bower -g
+
+NPM should automatically place bower in the PATH variable when it is installed globally.
 
 #### Installing Bower Dependencies
 
-See this [page](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#bower) for more information about Bower
+Bower dependencies can be installed using the command:
 
+    bower install
