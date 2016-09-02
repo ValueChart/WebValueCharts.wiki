@@ -37,11 +37,20 @@ where {package_name} is the name of JavaScript package. This command will return
 
 where {repository_name} is the name of repository the typings file is stored in, and {typings_name} is the name of the typings file.
 
-## Packages and Package Resolution
+## Modules and Package Resolution
 
-TypeScript uses ES6 style modules. Es6 style modules allow TypeScript files to export and import class and interface definitions, objects, and primitives.
+### Modules
 
-Package resolution is a two stage process for TypeScript projects. First, the TypeScript compiler attempts to resolve the TypeScript style import
+TypeScript uses ES6 style modules to help organize code more effectively. ES6 style modules enable TypeScript files to export and import class and interface definitions, objects, and primitives. This encourages source code to be organized into multiple files without requiring their contents to be injected into the global namespace using HTML <script> tags. However, ES6 modules are only a recommendation and have not yet been implemented by the major browsers. So, while module imports and exports appear to work at compilation time, a special package loader is required for them to actually function in the browser. This package loader is the SystemJS library. An important takeaway from this is that package resolution is a two stage process for TypeScript projects. The TypeScript compiler attempts to resolve the import and export statements with the TypeScript modules/packages it is aware of, and then SystemJS actually resolves packages and fulfills statements in the browser at runtime.
+
+### TypeScript Package Resolution
+
+TypeScript package resolution is based on 
+
+
+### SystemJS Package Resolution
+
+
 
 
 ## TypeScript Configuration
