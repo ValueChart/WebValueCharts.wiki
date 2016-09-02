@@ -21,4 +21,10 @@ It is important to realize that compilation warnings and errors are only shown d
 
 ## Hosting the Client and the Server
 
-TODO
+It best to host the entire WVC application in most development situations. This can be done using the commands:
+
+    tsc
+    npm start
+
+This command will locally host the entire WVC application using its custom server implementation and gives access to all of WVC's features. However, it does not start the TypeScript compiler in watch mode and it will not provide auto-injection of compiled changes. Changes to the application, especially the server, will need to be loaded by killing the server process and re-running the above commands. The time required to stop the old server instance, compile the TypeScript source files, and then start a new server instance can be significant and slows down development work. Avoiding such delays is the main advantage of locally hosting just the application's client.
+
