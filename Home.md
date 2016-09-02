@@ -48,13 +48,11 @@
 
  - #### [Compilation] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation)
 
-    - [Typings] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings)
+    - [Typings Files] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings-files)
 
-    - [Package Resolution] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#package-resolution)
+    - [Modules and Package Resolution] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#modules-and-package-resolution)
 
-    - [TypeScript Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typescript-configuration)
-
-    - [SystemJS Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#systemjs-configuration)
+    - [Compiling the Project] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#compiling-the-project)
 
  - #### [Locally Hosting the Application] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
 
