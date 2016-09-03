@@ -33,9 +33,11 @@ Please see the [supertest documentation] (https://github.com/visionmedia/superte
 
 ### Using BDD Style
 
+WVC's tests are written in the Behavior Driven Development style. BDD prescribes that tests be written to test expected behavior only. This means that good BDD style tests are implementation independent. Implementation independence is important as it allows tests to be written once and work forever, unless the expected behaviour of code changes. However, if expected behavior changes, tests would need to be updated regardless of their style. Using BDD also means that the tests can be read and used as a description of how code should behave. This is extremely useful, especially when applied to complicated, high level classes.
 
+Both **Mocha** and **Chai** support BDD style tests. **Mocha's** usage of specific blocks to describe, and give context to tests is very well suited to BDD because it allows for tests natively contain extensive explanations that are printed to the console during execution. **Chai** has a specific testing style referred to as ""expect/should"" that is specifically intended for writing BDD assertions. Note that WVC always uses expect rather should.  
 
-### Testing config File
+Please see the [expect/should documentation] (http://chaijs.com/api/bdd/) for more information about using **Chai** in this style. 
 
 ### 
 
