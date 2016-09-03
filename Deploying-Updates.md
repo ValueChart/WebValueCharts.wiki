@@ -36,7 +36,7 @@ It is important to understand how the production configuration of WVC before upd
 
 ### Production Configuration
 
-The configuration of the production version of WVC is fairly simply and involves two separate servers. It uses a NGINX reverse proxy server listening on port 80, the public port used by HTTP requests from web clients, to the private port 3000. Port 3000 what the actual WVC application is configured to listen to. 
+The configuration of the production instance of WVC is fairly simply and involves two separate servers. It uses a NGINX reverse proxy server listening on port 80, the public port used by web clients for HTTP requests, to the private port 3000. Port 3000 is where the actual WVC application is configured to listen to. 
 
 
 ### Update Procedure
