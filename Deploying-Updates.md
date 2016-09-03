@@ -17,16 +17,58 @@ Please see this [page] (http://semver.org/) for more information about semantic 
 
 A new version of WVC should be created according to the semantic version scheme laid out above every time WVC changes are pushed the production server. Additionally, the production server copy of WVC should always be updates to the most recent version of the project. This greatly facilitates recording what and when changes are made to the public face of the project and also allows for easy identification of what commit the production copy is running, since version numbers are matched to commits. Such information is very useful when trying to locate and solve bugs found by WVC users.
 
-Creating a new version of WVC is easy to do using Github.
+Creating a new version of WVC is can be done using the following proceadure:
 
  1. Navigate to the releases page of the WVC project by following this [link] (https://github.com/ValueChart/WebValueCharts/releases) or by:
-  - Navigating the WVC github page.
-  - Clicking the releases button on the home page.
- 2. Clicking the "Create a New Release" button.
- 3. Entering the new version number in the "tag version" input. It should be correctly incremented from the most recent version using the scheme from above and should have the prefix "v".
- 4. Entering a suitable title and description for the new version. 
- - The title should explain main differences from the last version.
- - The description 
+  - Navigate the WVC github page.
+  - Click the releases button on the home page.
+ 2. Click the "Draft a New Release" button.
+ 3. Enter the new version number in the "tag version" input. It should be correctly incremented from the previous version using the scheme from above and should have the prefix "v".
+ 4. Enter a suitable title and description for the new version. 
+  - The title should explain main differences from the last version.
+  - The description should explain in detail the differences from the last version.
+ 5. Click the "Publish Release" button.
 
 
 ## The Production Server
+
+It is important to understand how the production configuration of WVC before updating it to a new version. 
+
+### Production Configuration
+
+
+
+
+### Update Procedure
+
+1. SSH into the production server. 
+
+2. Change directories from the your user directory to the application directory using:
+
+    cd ../public/WebValueCharts
+
+3. Stop the previous WebValueCharts process using:
+
+   pm2 stop WebValueCharts
+
+4. Stash the production settings using:
+
+    git stash
+
+5. Pull the most recent commit using:
+
+    git checkout tags/{version_number}
+
+ where {version_number} is the number of the new version. Don't forget the "v" prefix.
+
+6. Apply the production settings on top of the new commits using:
+
+    git stash apply
+
+7. Compile the new version using:
+
+    tsc
+
+8. Restart the WebValueCharts process using:
+
+    pm2 start WebValueCharts.js
