@@ -8,19 +8,32 @@ The WVC server must be started locally prior to running the test suite for the s
 
     npm start
 
-Then, the test suite can be run with mocha using the following command:
+Then, the test suite can be run with **Mocha** using the following command:
 
     npm test
 
-This will first compile WVC source and test files, and then execute the tests. The test results are displayed in the terminal window where they are executed.
+This will first compile WVC source and test files, and then execute the tests. The test results are displayed in the terminal window when testing is complete.
 
 
 ## Writing Tests
 
-WVC's tests are written TypeScript. The test absolute must be written in TypeScript because the source code is written in TypeScript, and testing the JavaScript compiled from this code would be a nasty and unintuitive task. It would also do little to give us confidence in our TypeScript code. Our tests use two libraries: Mocha, a testing framework, and Chai, an assertion library. This may be expanded later to include a mocking/spying library called Sinon. Mocha and Chai integrate very well together, have the same syntax, and in our case, follow the same Behavior Driven Development style. While two separate libraries may seem like needless complexity, Mocha and Chai are simply better than the other available options (Jasmine, QUnit), and their similarities lead to little additional complexity. The same goes for Sinon. It integrates into Mocha seamlessly, and is for the most part better than the other available options. See Project Tools for more information about Mocha, Chai, and Sinon. You can manually compile the project tests in JavaScript using tsc, but the testing workflow does this as part of running the tests.
+All of WVC's tests are written in TypeScript. The tests are written using two libraries: **Chai** and **supertest**. 
 
+### Chai
+
+**Chai** is an assertion library that integrates well with **Mocha**. **Chai** and **Mocha** have similar syntax, and can written with the same Behavior Driven Development (BDD) style. While the separation of testing framework and assertion libraries may seem like needless complexity, Mocha and Chai are simply better than options that combine them like Jasmine, and QUnit. 
+
+Please see the [Chai Documentation] (http://chaijs.com/) for more information, and the "CategoricalDomain.test.ts" file for a well commented example of how to use **Chai** with **Mocha**.
+
+### supertest
+
+**supertest** is a high level library for testing NodeJS http servers. The project uses it for testing the WVC server endpoints because it is simple, and because both the Angular 2 HTTP request methods and the standard Web API for making HTTP requests are unavailable when testing in the NodeJS environment. **supertest** also integrates fluently with **Chai's** assertions and with **Mocha's** promise system for asynchronous tests.
+
+Please see the [supertest documentation] (https://github.com/visionmedia/supertest) for more information, and the Users.test.ts file for a commented example of how to use **supertest with **Chai** and **Mocha**
 
 ### Using BDD Style
+
+
 
 ### Testing config File
 
