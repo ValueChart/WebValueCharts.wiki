@@ -17,7 +17,7 @@ Please see this [page] (http://semver.org/) for more information about semantic 
 
 A new version of WVC should be created according to the semantic version scheme laid out above every time WVC changes are pushed the production server. Additionally, the production server copy of WVC should always be updates to the most recent version of the project. This greatly facilitates recording what and when changes are made to the public face of the project and also allows for easy identification of what commit the production copy is running, since version numbers are matched to commits. Such information is very useful when trying to locate and solve bugs found by WVC users.
 
-Creating a new version of WVC is can be done using the following proceadure:
+Creating a new version of WVC is can be done using the following procedure:
 
  1. Navigate to the releases page of the WVC project by following this [link] (https://github.com/ValueChart/WebValueCharts/releases) or by:
   - Navigate the WVC github page.
@@ -36,7 +36,7 @@ It is important to understand how the production configuration of WVC before upd
 
 ### Production Configuration
 
-
+The configuration of the production version of WVC is fairly simply and involves two separate servers. It uses a NGINX reverse proxy server listening on port 80, the public port used by HTTP requests from web clients, to the private port 3000. Port 3000 what the actual WVC application is configured to listen to. 
 
 
 ### Update Procedure
@@ -55,7 +55,7 @@ It is important to understand how the production configuration of WVC before upd
 
     git stash
 
-5. Pull the most recent commit using:
+5. Retrieve the new version using:
 
     git checkout tags/{version_number}
 
