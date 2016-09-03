@@ -39,8 +39,8 @@ Both **Mocha** and **Chai** support BDD style tests. **Mocha's** usage of specif
 
 Please see the [expect/should documentation] (http://chaijs.com/api/bdd/) for more information about using **Chai** in this style. 
 
-### 
 
 ### Writing End-to-End Tests
 
+WVC currently has no end-to-end tests. End-to-end tests insure that a web application works as expected **in** the browser by simulating user inputs. Common user interactions with WVC like logging in, creating a ValueChart, joining a ValueChart, and deleting an existing ValueChart can be tested in this manner. Writing a large body of end-to-end tests that cover the most common and important usages of WVC would provide developers with the ability to regression test before committing and deploying new version of the application, reducing the accidental creation of bugs/breakin issues. Unfortunately, native Angular 2 support for end-to-end testing is forthcoming, but not yet released. An important future task for the WVC project will be to write a comprehensive end-to-end test suite when the Angular 2's native testing tools are completed.
 
