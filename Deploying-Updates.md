@@ -111,20 +111,28 @@ Both of the above changes must always be made before WVC will work in the produc
 
      ``git stash``
 
-5. Retrieve the new version using:
+5. Checkout the master branch using:
+
+     ``git checkout master``
+
+6. Retrieve the updates to the WVC repository using:
+
+     ``git push``
+
+7. Set the application to be at the new version using:
 
     ``git checkout tags/{version_number}``
 
  where {version_number} is the number of the new version. Don't forget the "v" prefix.
 
-6. Apply the production changes on top of the new version using:
+8. Apply the production changes on top of the new version using:
 
      ``git stash apply``
 
-7. Compile the new version using:
+9. Compile the new version using:
 
      ``tsc``
 
-8. Restart the WebValueCharts process using:
+10. Restart the WebValueCharts process using:
 
     ``pm2 start WebValueCharts.js``
