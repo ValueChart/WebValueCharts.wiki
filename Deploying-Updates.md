@@ -36,7 +36,63 @@ It is important to understand how the production configuration of WVC before upd
 
 ### Production Configuration
 
-The configuration of the production instance of WVC is fairly simply and involves two separate servers. It uses a NGINX reverse proxy server listening on port 80, the public port used by web clients for HTTP requests, to the private port 3000. Port 3000 is where the actual WVC application is configured to listen to. 
+The configuration of the production WVC involves two separate servers. A NGINX reverse proxy server listening on port 80 is used to direct HTTP requests from web clients to the private port 3000. The actual WVC server listens to port 3000 and handles the requests. Responses from the WVC server are returned to NGINX, which then redirects them to the web clients.
+
+#### NGINX
+
+Using NGINX has the key advantages of allowing for control of how external requests to the server are handled. For example, requests to different domains can be directed to different servers listening on internal ports. This kind of flexibility would not be possible if the WVC' custom server was set to listen on port 80 as it would then be responsible for handling all HTTP requests. Additionally, NGINX is extremely fast because it uses an event-drive architecture similar to NodeJS. The result is that the production application remains fast and is much more flexible than otherwise possible.
+
+NGINX is configured by the file location at the "/etc/nginx/sites-available/default" system path. Editing the "default" configuration is what allows requests to specific URLs to be directed to different internal ports. NGINX also has a great deal of functionality that goes far beyond what we use it for and much of it can be implemented by changing the configuration settings. 
+
+The NGINX reverse proxy should always be running on the development server. If it crashes, or the development environment is restarted, the reverse proxy can be restarted using the command:
+
+    sudo service nginx restart
+
+
+#### PM2
+
+The WVC custom server created in the "WebValueCharts.js" file and can be run using NodeJS. However, this will run the server in the current terminal window rather than as a service. It could be run in the background using the "&" suffix, but this difficult to manage and restart. Instead, the production server uses **PM2**. **PM2** is a process manager for NodeJS processes that makes it easy to daemonize (turn into a service) NodeJS processes. It makes allows daemonized processes to be managed without difficulty and without sorting through the set of active processes. 
+
+**PM2** processes can be started using:
+
+   pm2 start {file_name}
+
+stopped using:
+
+   pm2 stop {file_name}
+
+and active processes can be viewed using:
+
+   pm2 status
+
+
+#### Changes to Source Code Necessary for the Production Server:
+
+There are two aspects of the development source code of WVC that must be changed in order for the application to work properly on the production server. These changes are:
+
+1. The base tag in the "index.html file" must be changed from
+
+``<base href="http://localhost:3000">``
+
+to 
+
+``<base href="http://valuecharts.cs.ubc.ca">``
+
+The reason behind this change is simple. The href attribute of the base tag in the "index.html" must always be the base URL that the application is accessed from for Angular 2's routing to work properly. During development, when WVC is only being hosted locally, the base URL that the application is accessed from is always "http://localhost:3000". However, this base URL changes to "http://valuecharts.cs.ubc.ca" in the production evironment. Therefore, the href attribute of the base tag must be updated to the production URL so that client-side routing will work on the production instance.
+
+2. The line of code in the "WebValueCharts.ts" file that actually starts the server must be changed from
+
+``webValueCharts.listen(3000);``
+
+to
+
+``webValueCharts.listen(3000, '192.168.2.100');``
+
+
+This change simply sets to the application to listen to port 3000 of the internal IP address of the production server, which is necessary for requests redirected by NGINX to reach the WVC server.
+
+
+Both of the above changes must always be made before WVC will work in the production environment.
 
 
 ### Update Procedure
@@ -51,7 +107,7 @@ The configuration of the production instance of WVC is fairly simply and involve
 
    pm2 stop WebValueCharts
 
-4. Stash the production settings using:
+4. Stash the production changes (see above) using:
 
     git stash
 
@@ -61,7 +117,7 @@ The configuration of the production instance of WVC is fairly simply and involve
 
  where {version_number} is the number of the new version. Don't forget the "v" prefix.
 
-6. Apply the production settings on top of the new commits using:
+6. Apply the production changes on top of the new version using:
 
     git stash apply
 
