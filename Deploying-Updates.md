@@ -55,15 +55,15 @@ The WVC custom server created in the "WebValueCharts.js" file and can be run usi
 
 **PM2** processes can be started using:
 
-   pm2 start {file_name}
+    pm2 start {file_name}
 
 stopped using:
 
-   pm2 stop {file_name}
+    pm2 stop {file_name}
 
 and active processes can be viewed using:
 
-   pm2 status
+    pm2 status
 
 
 #### Changes to Source Code Necessary for the Production Server:
