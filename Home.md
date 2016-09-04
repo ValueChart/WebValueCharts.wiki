@@ -36,7 +36,7 @@
 
 ## Development Guide
 
-- ### [Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
+- ### [Development Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Development-Tools)
 
 - ### [Installation and Setup] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
 
@@ -71,6 +71,8 @@
  - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#versioning)
 
  - #### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#the-production-server)
+
+- ### [List of Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
 - ### [Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes)
 
