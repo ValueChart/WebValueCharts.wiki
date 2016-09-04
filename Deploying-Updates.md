@@ -101,30 +101,30 @@ Both of the above changes must always be made before WVC will work in the produc
 
 2. Change directories from the your user directory to the application directory using:
 
-    cd ../public/WebValueCharts
+    ``cd ../public/WebValueCharts``
 
 3. Stop the previous WebValueCharts process using:
 
-   pm2 stop WebValueCharts
+    ``pm2 stop WebValueCharts``
 
 4. Stash the production changes (see above) using:
 
-    git stash
+     ``git stash``
 
 5. Retrieve the new version using:
 
-    git checkout tags/{version_number}
+    ``git checkout tags/{version_number}``
 
  where {version_number} is the number of the new version. Don't forget the "v" prefix.
 
 6. Apply the production changes on top of the new version using:
 
-    git stash apply
+     ``git stash apply``
 
 7. Compile the new version using:
 
-    tsc
+     ``tsc``
 
 8. Restart the WebValueCharts process using:
 
-    pm2 start WebValueCharts.js
+    ``pm2 start WebValueCharts.js``
