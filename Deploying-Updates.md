@@ -11,7 +11,7 @@ WVC uses semantic versioning. Semantic versioning is a simple numbering system t
 
 where the MAJOR is the version number incremented to record versions that complete important development milestones, MINOR is the version number incremented to versions that add functionality to the application but do not complete a milestone, and PATCH is the number incremented to record versions that fix issues or bugs in the application.   
 
-Please see this [page] (http://semver.org/) for a rigorous definition of semantic versioning.
+Please see [semver.org] (http://semver.org/) for a rigorous definition of semantic versioning.
 
 ### Creating new Versions
 
