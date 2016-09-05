@@ -39,7 +39,7 @@ See this [page] (https://github.com/shiyanhui/FileHeader) for more information.
 See this [page] (https://github.com/gornostal/Modific) for more information.
 
 
-## Window's Bash Implementation
+## Bash Command Line
 
 Developing WVC requires using a Bash-style command line. MacOS and Linux distributions both come with command lines that are more than sufficient, Terminal for MacOS, and Bash itself for Linux. Windows ships with **Command Prompt**, which is a MS-DOS-style command line. **Command Prompt will work for most, but not all, WVC development tasks. For instance, developers using a DOS style command line may have issues updating WVC' production server as it is an Ubuntu distribution of Linux. Therefore, it is recommended that Windows developers obtain a Bash-style command line. 
 
