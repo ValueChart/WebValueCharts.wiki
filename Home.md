@@ -74,7 +74,7 @@
 
 - ### [List of Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
-- ### [Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes)
+- ### [Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Development-Tricks-Common-Mistakes)
 
 - ### [Issue Tracking and Project Management] (https://github.com/ValueChart/WebValueCharts/wiki/Issue-Tracking-and-Project-Management)
 
