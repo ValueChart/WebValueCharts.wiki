@@ -66,11 +66,13 @@
 
     - [Writing Tests] (https://github.com/ValueChart/WebValueCharts/wiki/Testing#writing-tests)
 
-- ### [Deploying Updates] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates)
+- ### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server)
 
- - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#versioning)
+ - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#versioning)
 
- - #### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#the-production-server)
+ - #### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#production-configuration)
+
+ - #### [Deploying Updates to Production] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#deploying-updates-to-production)
 
 - ### [List of Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
