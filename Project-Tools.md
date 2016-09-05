@@ -71,5 +71,9 @@ More information about lite-server: [Lite-Server](https://github.com/johnpapa/li
 
 ### Testing Frameworks:
 
-Web ValueCharts uses **Mocha**, **Chai**, and **supertest**  Please see the dedicated [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing) for information about these tools.
+Web ValueCharts uses **Mocha**, **Chai**, and **supertest** for testing. Please see the dedicated [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing) for information about these tools.
+
+### Production Tools:
+
+Web ValueCharts uses **NGINX** for a reverse proxy server, and **Pm2** to Daemonize and manage NodeJS processes. Please see the dedicated [Production Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#production-configuration) section of the Production Server page for information about these tools.
 
