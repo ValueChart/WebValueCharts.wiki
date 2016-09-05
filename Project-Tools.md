@@ -71,5 +71,5 @@ More information about lite-server: [Lite-Server](https://github.com/johnpapa/li
 
 ### Testing Frameworks:
 
-Please see the dedicated [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing) page.
+Web ValueCharts uses **Mocha**, **Chai**, and **supertest**  Please see the dedicated [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing) for information about these tools.
 
