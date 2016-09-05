@@ -1,5 +1,5 @@
 
-The production copy of Web ValueCharts (WVC) is hosted on a server whose web address is [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/). This instance of WVC is publicly accessible to anyone who visits it, and is the only way to access and use the application outside of obtaining the source code and locally hosting it. This means that [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/) is the only non-development version of WVC publicly avaiable for use. It also means that it is very important the production instance is always working, bug free, and up to date. The two main concerns relating to keeping the production copy working is that releases are properly versioned, and that the server is properly updated.
+The production copy of Web ValueCharts (WVC) is hosted on a server whose web address is [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/). This instance of WVC is publicly accessible to anyone who visits it, and is the only way to access and use the application outside of obtaining the source code and locally hosting it. [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/) is the only non-development version of WVC publicly avaiable for use, meaning that it is very important it is always running, bug free, and up to date. The two main concerns relating to keeping the production copy working is that releases are properly versioned, and that the server is properly updated.
 
 ## Versioning
 
@@ -30,15 +30,11 @@ Creating a new version of WVC is can be done using the following procedure:
  5. Click the "Publish Release" button.
 
 
-## The Production Server
-
-It is important to understand how the production configuration of WVC before updating it to a new version. 
-
-### Production Configuration
+## Production Configuration
 
 The configuration of the production WVC involves two separate servers. A NGINX reverse proxy server listening on port 80 is used to direct HTTP requests from web clients to the private port 3000. The actual WVC server listens to port 3000 and handles the requests. Responses from the WVC server are returned to NGINX, which then redirects them to the web clients.
 
-#### NGINX
+### NGINX
 
 Using NGINX has the key advantages of allowing for control of how external requests to the server are handled. For example, requests to different domains can be directed to different servers listening on internal ports. This kind of flexibility would not be possible if the WVC' custom server was set to listen on port 80 as it would then be responsible for handling all HTTP requests. Additionally, NGINX is extremely fast because it uses an event-drive architecture similar to NodeJS. The result is that the production application remains fast and is much more flexible than otherwise possible.
 
@@ -49,7 +45,7 @@ The NGINX reverse proxy should always be running on the development server. If i
     sudo service nginx restart
 
 
-#### PM2
+### PM2
 
 The WVC custom server created in the "WebValueCharts.js" file and can be run using NodeJS. However, this will run the server in the current terminal window rather than as a service. It could be run in the background using the "&" suffix, but this difficult to manage and restart. Instead, the production server uses **PM2**. **PM2** is a process manager for NodeJS processes that makes it easy to daemonize (turn into a service) NodeJS processes. It makes allows daemonized processes to be managed without difficulty and without sorting through the set of active processes. 
 
@@ -66,7 +62,7 @@ and active processes can be viewed using:
     pm2 status
 
 
-#### Changes to Source Code Necessary for the Production Server:
+### Changes to Source Code Necessary for the Production Server
 
 There are two aspects of the development source code of WVC that must be changed in order for the application to work properly on the production server. These changes are:
 
@@ -95,7 +91,7 @@ This change simply sets to the application to listen to port 3000 of the interna
 Both of the above changes must always be made before WVC will work in the production environment.
 
 
-### Update Procedure
+## Deploying Updates to Production
 
 1. SSH into the production server. 
 
