@@ -70,7 +70,7 @@
 
  - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#versioning)
 
- - #### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#production-configuration)
+ - #### [Production Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#production-configuration)
 
  - #### [Deploying Updates to Production] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#deploying-updates-to-production)
 
