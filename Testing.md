@@ -27,7 +27,7 @@ Please see the [Chai Documentation] (http://chaijs.com/) for more information, a
 
 ### supertest
 
-**supertest** is a high level library for testing NodeJS http servers. The project uses it for testing the WVC server endpoints because it is simple, and because both the Angular 2 HTTP request methods and the standard Web API for making HTTP requests are unavailable when testing in the NodeJS environment. **supertest** also integrates fluently with **Chai's** assertions and with **Mocha's** promise system for asynchronous tests.
+**supertest** is a high level library for testing NodeJS HTTP servers. The project uses it for testing the WVC server endpoints because it is simple, and because both the Angular 2 HTTP request methods and the standard Web API for making HTTP requests are unavailable when testing in the NodeJS environment. **supertest** also integrates fluently with **Chai's** assertions and with **Mocha's** promise system for asynchronous tests.
 
 Please see the [supertest documentation] (https://github.com/visionmedia/supertest) for more information, and the Users.test.ts file for a commented example of how to use **supertest with **Chai** and **Mocha**
 
