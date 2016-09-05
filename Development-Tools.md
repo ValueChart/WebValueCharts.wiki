@@ -11,7 +11,7 @@ Instructions on how to obtain Package Control can be found [here] (https://packa
 
 ### Recommended Sublime Packages
 
-All the following plugins can be install easily using Package Control by:
+All the following plugins can be installed using Package Control by:
 
  1. Hitting: CTRL + Shift + P
  2. Typing "install" into the command palate
