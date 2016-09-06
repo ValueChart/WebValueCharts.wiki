@@ -23,19 +23,38 @@ Detailed introductions to important Angular features can be found at Angular's [
 
 Finally, an excellent resource for writing Angular component templates is the [Directive Cheat Sheet] (https://angular.io/docs/ts/latest/guide/cheatsheet.html).
 
-## Libraries
-
 ### SystemJS
 
-TODO
+SystemJS is a module loader for client-side applications that allows source files and dependencies to be loaded dynamically when needed. It can load any module format and supports both ES6 and NodeJS syntax.  WVC uses SystemJS to resolve the import and export statements that are standard TypeScript language conventions. WVC uses the "systemjs.config.js" to configure SystemJS and register package URLs. Please see the development guide page on [Modules and Package Resolution] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#modules-and-package-resolution) for information on how SystemJS is used to resolve WVC dependencies in the browser.  
+
+The documentation for SystemJS can be found at its [Github Page] (https://github.com/systemjs/systemjs).
+
+
+## Libraries
 
 ### RxJS
 
-TODO
+RxJS, or Reactive-Extensions, is a JavaScript library that implements the observable pattern in order to accomplish asynchronous tasks. It is designed to replace event and promise based libraries with functional-style data streams. RxJS is a peer dependency of Angular 2, which uses the library to simplify asynchronous XHR requests. Because of this, WVC mostly uses RxJS observables in the context of HTTP requests, although they are also used to implement ValueChart validation for the creation workflow. 
+
+The documentation for RxJS can be found at its [Github Page] (https://github.com/Reactive-Extensions/RxJS).
 
 ### d3
 
-TODO
+#### Description
+
+d3 is a data driven library for creating and manipulating DOM elements. It allows arbitrary data to be used to create, transform, and style SVG elements, and also provides high level constructs such as scales, custom event emitters, drag-and-drop events, and animations. The basic unit of d3 is the selection, which is a collection of SVG elements that are bound to data. The data behind a selection is used to position, style and transform the SVG elements in that selection. This makes d3 extremely suitable for implementing visualizations in a web application setting because it provides a natural mechanism for data to define the application's DOM.
+
+#### Usage
+
+WVC uses selections to create and manipulate all of the SVG elements that makeup WVC' visualizations in specific ".renderer" files, and the drag-and-drop it provides is behind many of those visualizations' interactions. ".interactions" files are responsible for implementing these interactions. Additionally, d3 is used frequently across the application for accessing and manipulating specific DOM elements as required.
+
+#### Resources 
+
+The d3 API reference can be found at d3's [Github Wiki] (https://github.com/d3/d3/blob/master/API.md).
+
+The tutorials provided by d3 can be can also be found on the Github Wiki [here] (https://github.com/d3/d3/wiki/Tutorials).
+
+This list of [d3 examples] (https://github.com/d3/d3/wiki/Gallery) is useful for determining how to accomplish specific functions with d3.
 
 ### JQuery
 
