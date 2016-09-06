@@ -37,18 +37,32 @@ TODO
 
 #### NPM
 
-**NPM** is the package manager for NodeJS. NPM is installed along with most distributions of NodeJS (Ubuntu being the marked exception). NodeJS is available for download here. The installation will place NPM and NodeJS in the PATH variable automatically. WVC uses npm to manage development dependencies as well as server dependencies. **NPM** is also used for WVC' Angular 2 dependency because the framework is not available via Bower. This is most likely due to the fact that Angular 2 is still in development. 
-
+**NPM** is the package manager for NodeJS, and is bundled with most distributions (Ubuntu being the marked exception). WVC uses **NPM** to manage its server-side dependencies, which are mainly composed of ExpressJS its various middleware packages. **NPM** is also used for the project dependency on Angular 2, and for NodeJS based development tools like **lite-server** (see below). **NPM** uses the "package.json" file as a manifest for tracking packages in use by the project. Dependencies in this file are explicitly listed in two categories: regular dependencies, and development dependencies. Regular dependencies are dependencies that are required for the application to run in production, while development dependencies are only needed for development instances of WVC. 
 
 Useful NPM commands:
-
  
-- npm install (dependency package name) --save (save as standard dependency) or --save-dev (save as dev dependency) or -g (install globally, usually in your user directory somewhere)
-- npm update 
-- npm start (refer to building and running the project)
+To install all dependencies listed in the "package.json" file:
 
-More information about npm can be found here: [npm](https://www.npmjs.com/)
+    npm install
 
+To install a specific package:
+
+    npm install {package_name} --save (save as regular dependency) or --save-dev (save as dev dependency) or -g (install globally)
+
+where {package_name} is the name of the package to be installed. Globally installed packages will not be registered in WVC' "package.json" file. Instead, they will be installed in a global directory and added to the PATH variable. Utilities, like the TypeScript compiler or Bower, are usually installed globally.
+
+To update all packages listed in the "Package.json" file:
+
+    npm update 
+
+To start the application by running the nodeJS server defined in WebValueCharts.js:
+
+    npm start (refer to building and running the project)
+
+See [Hosting the Client and Server] https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client-and-the-server for more information about this command.
+
+
+More information about **NPM** can be found here: [npm](https://www.npmjs.com/)
 
 
 #### Bower
