@@ -1,14 +1,4 @@
 
-## Web Development Tricks
-
-### Attaching Variables to the Window
-
-TODO
-
-### Console Logs
-
-TODO
-
 ## List of Common Errors and their Solutions:
 
 ### Unexpected token <
