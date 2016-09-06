@@ -8,17 +8,20 @@ TypeScript is an bjected-oriented, strongly typed superset of JavaScript that is
 
 The TypeScript compiler is what compiles TypeScript into JavaScript files that browsers can execute. TypeScript files compiled one-to-one into JavaScript files with no minification by default. Compiled files are in "strict" JavaScript (see [Strict Mode] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)) and are optimized for speed. Comments from the TypeScript source files can be retained in the compiled files if desired. The TypeScript compiler also produces .js.map files. .js.map files specify mappings between JavaScript files and their TypeScript sources and are used by browsers to display a project's source files instead of its compiled files the developer tools resource list. The WVC' repository does not contain any compiled files (.js or .js.map) and no compiled files should ever be committed. Build artifacts do not belong in a repository.
 
-The TypeScript compiler is configured by the tsconfig.json file in the main directory of the project. There are several important settings in the file, including "noImplicitAny". This setting causes TypeScript compiler to enforce type declarations for all variables. Errors will be thrown if the compile encounters any variables whose types are implicitly set to "any". The only exception to "noImplicitAny" is if the compiler can deduce a variable's type based on previous statements, although even in then it is good practice to explicitly state types. 
 
-To run the TypeScript compiler and compile the entire project use the command: 
+The TypeScript compiler is configured by the tsconfig.json file in the main directory of the project. There are several important settings in the file, including "noImplicitAny". This setting causes the TypeScript compiler to enforce type declarations for all variables. Errors will be thrown if the compile encounters any variables whose types are implicitly set to "any". The only exception to "noImplicitAny" is if the compiler can deduce a variable's type based on previous statements, although even in then it is good practice to explicitly state types. 
+
+Compiling the entire WVC project can be accomplished using the command: 
 
     tsc
 
 Note that using the command "tsc" to compile all of the project's TypeScript source files only works because there is a tsconfig.json file in the base directory. 
 
-To compile a specific file use the command:
+A specific file can be compiled alone using the command:
 
     tsc {filename}
+
+Please see the [Compilation] https://github.com/ValueChart/WebValueCharts/wiki/Compilation) page for information specifically about compiling WVC.
 
 Please see the official TypeScript [website] (http://www.typescriptlang.org/) for more information about the language and compiler.
 
