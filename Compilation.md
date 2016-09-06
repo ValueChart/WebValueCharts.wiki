@@ -64,7 +64,11 @@ Errors finding packages that occur in the browser always indicate issues with Sy
 
 ## Compiling the Project
 
-Compiling all of WVC's TypeScript files can be done using the single command:
+The TypeScript compiler must be globally installed before it can be used. This can be done using NPM with the following:
+
+    npm install typescript -g
+
+Compiling all of WVC's TypeScript files can then be done using the single command:
 
     tsc
 
