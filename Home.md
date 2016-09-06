@@ -86,6 +86,4 @@
 
 ## Expanding and Improving the Project
 
-- ### [Existing Issues] (https://github.com/ValueChart/WebValueCharts/wiki/Existing-Issues)
-
 - ### [Requested Features] (https://github.com/ValueChart/WebValueCharts/wiki/Requested-Features)
