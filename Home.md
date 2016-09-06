@@ -34,6 +34,8 @@
 
  - #### [XML Formats] (https://github.com/ValueChart/WebValueCharts/wiki/XML-Formats)
 
+----
+
 ## Development Guide
 
 - ### [Quick Start] (https://github.com/ValueChart/WebValueCharts/wiki/Quick-Start)
@@ -80,10 +82,8 @@
 
 - ### [Common Errors] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Errors)
 
+----
 
+## Miscellaneous
 
-
-
-## Expanding and Improving the Project
-
-- ### [Requested Features] (https://github.com/ValueChart/WebValueCharts/wiki/Requested-Features)
+### [Requested Features] (https://github.com/ValueChart/WebValueCharts/wiki/Requested-Features)
