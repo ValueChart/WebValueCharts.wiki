@@ -25,10 +25,8 @@
 
       - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
 
-      - [Routes and Resources] (https://github.com/ValueChart/WebValueCharts/wiki/Routes-and-Resources)
+      - [Existing Routes and Resources] (https://github.com/ValueChart/WebValueCharts/wiki/Routes-and-Resources)
  
-      - [Database] (https://github.com/ValueChart/WebValueCharts/wiki/Database)
-
  - #### [XML Formats] (https://github.com/ValueChart/WebValueCharts/wiki/XML-Formats)
 
 - ### [Installation and Setup] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
