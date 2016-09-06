@@ -1,4 +1,4 @@
-## Tools Used By the Web ValueCharts (WVC)
+## List of Tools Used by Web ValueCharts (WVC)
 
 ### Languages:
 
