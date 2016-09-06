@@ -14,6 +14,13 @@ Then, the test suite can be run with **Mocha** using the following command:
 
 This will first compile WVC source and test files, and then execute the tests. The test results are displayed in the terminal window when testing is complete.
 
+What "npm test" actually does is execute the following commands in order:
+
+    tesc
+    node test.js
+
+where "test.js" is the config file is used to automatically discover and run all JavaScript files in the "test/" directory.
+
 
 ## Writing Tests
 
