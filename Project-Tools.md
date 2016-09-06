@@ -1,18 +1,28 @@
-## Tools Used By the Project
+## Tools Used By the Web ValueCharts (WVC)
 
 ### Languages:
 
 #### TypeScript
 
-The TypeScript compiler is what compiles TypeScript files into JavaScript files that browsers can execute. The compiler is configured by the tsconfig.json file in the main directory of the project. There are several important settings in the file, including "noImplicitAny". This setting is currently set to true in our configuration file, meaning that the TypeScript compiler will throw errors when it encounters typeless variables. This is a controversial setting in the community, but it does enforce better coding standards. The TypeScript compiler also produces .js.map files. These files hold information about JavaScript files that can be used to un-minify and un-build them. We are not committing either the .js.map files, nor the .js files that are produced by the compiler to this repository. This is in alignment with the rule that build artifacts should not be versioned.
+TypeScript is an bjected-oriented, strongly typed superset of JavaScript that is transpiled into JavaScript. TypeScript is actively developed by Microsoft, and is intended to solve many of the development and project management issues created by JavaScripts flaws. TypeScript does not replace JavaScript; it cannot be run by browser's JavaScript engines, which means it must always be compiled to JavaScript before execution. This relationship between TypeScript and JavaScript resembles that between Java and Java bytecode, where JavaScript acts as the instruction set for web browsers just as bytecode does for the Java Virtual Machine. So, instead of replacing JavaScript entirely, TypeScript becomes a higher level language **written** by developers to improve productivity. TypeScript's object-oriented paradigm, strong typing, and compile time error-checking are all intended to enhance productivity and aid refactoring.
 
-To run the TypeScript compiler over the whole project: (From the main directory) tsc
+The TypeScript compiler is what compiles TypeScript into JavaScript files that browsers can execute. TypeScript files compiled one-to-one into JavaScript files with no minification by default. Compiled files are in "strict" JavaScript (see [Strict Mode] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)) and are optimized for speed. Comments from the TypeScript source files can be retained in the compiled files if desired. The TypeScript compiler also produces .js.map files. .js.map files specify mappings between JavaScript files and their TypeScript sources and are used by browsers to display a project's source files instead of its compiled files the developer tools resource list. The WVC' repository does not contain any compiled files (.js or .js.map) and no compiled files should ever be committed. Build artifacts do not belong in a repository.
 
-To compile a specific file: tsc {filename}
+The TypeScript compiler is configured by the tsconfig.json file in the main directory of the project. There are several important settings in the file, including "noImplicitAny". This setting causes TypeScript compiler to enforce type declarations for all variables. Errors will be thrown if the compile encounters any variables whose types are implicitly set to "any". The only exception to "noImplicitAny" is if the compiler can deduce a variable's type based on previous statements, although even in then it is good practice to explicitly state types. 
 
-Note that using the simple command "tsc" to compile the whole project only works because we have a tsconfig.json file in the base directory. 
+To run the TypeScript compiler and compile the entire project use the command: 
 
-More information about the TypeScript Compiler: [tsc](https://www.typescriptlang.org/docs/handbook/compiler-options.html)
+    tsc
+
+Note that using the command "tsc" to compile all of the project's TypeScript source files only works because there is a tsconfig.json file in the base directory. 
+
+To compile a specific file use the command:
+
+    tsc {filename}
+
+Please see the official TypeScript [website] (http://www.typescriptlang.org/) for more information about the language and compiler.
+
+
 ### Version Control Systems:
 
 #### Git
@@ -71,9 +81,9 @@ More information about lite-server: [Lite-Server](https://github.com/johnpapa/li
 
 ### Testing Frameworks:
 
-Web ValueCharts uses **Mocha**, **Chai**, and **supertest** for testing. Please see the dedicated [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing) for information about these tools.
+WVC uses **Mocha**, **Chai**, and **supertest** for testing. Please see the dedicated [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing) for information about these tools.
 
 ### Production Tools:
 
-Web ValueCharts uses **NGINX** for a reverse proxy server, and **Pm2** to Daemonize and manage NodeJS processes. Please see the dedicated [Production Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#production-configuration) section of the Production Server page for information about these tools.
+WVC uses **NGINX** for a reverse proxy server, and **Pm2** to Daemonize and manage NodeJS processes. Please see the dedicated [Production Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/The-Production-Server#production-configuration) section of the Production Server page for information about these tools.
 
