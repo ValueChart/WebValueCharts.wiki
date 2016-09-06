@@ -58,18 +58,18 @@ This list of [d3 examples] (https://github.com/d3/d3/wiki/Gallery) is useful for
 
 ### JQuery
 
-TODO
+JQuery is a common web Library used to programmatically select DOM elements. It differs from d3 in that it does not provide any functionality for manipulating large numbers of elements effectively. JQuery is a peer dependency of Toastr, and Bootstrap.
+
+The API documentation can be found at [JQuery's Website] (http://api.jquery.com/).
 
 ### Toastr
 
-TODO
+Toastr is a simple JavaScript library for creating and displaying toast notifications to users. Toast notifications are pop-ups displayed in the corner of a browser to unobtrusively indicate application changes. They are used by WVC across the application, especially where banner-style warnings cannot be easily displayed.
 
-## Plugins
+Documentation for Toastr can be found at its [Github Page] (https://github.com/CodeSeven/toastr).
 
 ### Bootstrap
 
-TODO
+Bootstrap is a CSS library for developing user interfaces. It provides a large collection CSS classes for common UI elements like buttons, headers, navigation bars, tables, etc. More complicated functionality is provided by a JavaScript plugin for JQuery. 
 
-### Browser Shims
-
-TODO
+More information about Bootstrap can be found at its [Website] (http://getbootstrap.com/).
