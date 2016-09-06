@@ -1,4 +1,4 @@
-The Web ValueCharts (WVC) client and server are both written in TypeScript. TypeScript is a object oriented, typed language that is compiles to JavaScript by the TypeScript compiler. TypeScript cannot be run be by browsers or NodeJS, meaning that the WVC source code must be compiled before the project can be deployed locally or in production. The static type and error checking that the TypeScript compiler does during compilation makes this extra step more than worth the added complexity. 
+The Web ValueCharts (WVC) client and server are both written in TypeScript. TypeScript is a object oriented, typed language that is compiled to JavaScript by the TypeScript compiler. TypeScript cannot be run be by browsers or NodeJS, meaning that the WVC source code must be compiled before the project can be deployed locally or in production. The static type and error checking that the TypeScript compiler does during compilation makes this extra step more than worth the added complexity. 
 
 Please see this [page] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#typescript) for more information about WVC's use of TypeScript.
 
