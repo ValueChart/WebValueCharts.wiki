@@ -2,12 +2,11 @@
 Web ValueCharts (WVC) is a complex project that relies on many development tools. The various pages of Development Guide contain in-depth explanations of these tools and how they should be used. However, this guide is intended for developers contributing to WVC and contain a wealth of detail that is unnecessary for those that want to setup the project quickly, or for evaluative purposes. What follows is a condensed guide to retrieving, compiling, and running WVC. Note that the following guide requires moderate proficiency with the command line.
 
 
-
-### Retrieving the Project
+## Quick Start Instructions:
 
 Open the **Bash** command line program. 
 
-#### 1. Obtaining the Source Code
+### 1. Obtaining the Source Code
 
 Obtain the WVC source code from the git repository using the following commands:
 
@@ -17,7 +16,7 @@ Obtain the WVC source code from the git repository using the following commands:
 where {parent_directory} is the system path the directory that is to be the parent of the local repository.
 
 
-#### 2. Obtaining the Dependencies
+### 2. Obtaining the Dependencies
 
 NodeJS must be installed before steps 2, 3, and 4 can be completed. It can be obtained from the [NodeJS website] (https://nodejs.org/en/).
 
