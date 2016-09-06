@@ -36,6 +36,8 @@
 
 ## Development Guide
 
+- ### [Quick Start] (https://github.com/ValueChart/WebValueCharts/wiki/Quick-Start)
+
 - ### [Development Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Development-Tools)
 
 - ### [Installation and Setup] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
