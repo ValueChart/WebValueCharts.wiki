@@ -21,7 +21,7 @@ Please see Angular's introductory [Guide] (https://angular.io/docs/ts/latest/gui
 
 Detailed introductions to important Angular features can be found at Angular's [developer guide] (https://angular.io/docs/ts/latest/guide/ngmodule.html).
 
-Finally, an excellent resource for writing Angular templates is Angular [cheat sheet] (https://angular.io/docs/ts/latest/guide/cheatsheet.html).
+Finally, an excellent resource for writing Angular templates is the Angular [cheat sheet] (https://angular.io/docs/ts/latest/guide/cheatsheet.html).
 
 ## Libraries
 
