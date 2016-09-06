@@ -1,14 +1,7 @@
 
 ### Project Structure
 
-#### The ValueChart and GroupValueChart Data Models:
-
-The UML diagrams of the data models can be seen in the shared Google Photos Album [here](https://goo.gl/photos/xxMhyS8w9uvZ5QVm6).
-
-Please see the in-progress Google document [here](https://docs.google.com/document/d/1xjCO1DEtAFv3aOU-BXmaz-w-SRU_BzMqsIfsw4yOrOk/edit) for more information about the data models and their design. This document also contains up-to-date UML diagrams of the models.
-
-
-#### The App Directory and It's Contents:
+#### The Project Directory
 
     app
      |--index.html
@@ -47,13 +40,11 @@ Please see the in-progress Google document [here](https://docs.google.com/docume
   2. d3: aka Data Drive Documents, d3 is a library for generating SVG based on data sets.
   3. jquery: One of the most important libraries in web development, JQuery provides selectors and functions to navigating and manipulating the DOM. Used by ~60% of websites today.
 
-
 #### test/
 
 - The test directory is intended to contain all testing code for the application. This includes unit tests, and end-to-end tests. 
 - test/model/ contains the unit tests for the model classes in app/resources/model. These tests are to insure that the data model is implemented properly and should be very thorough. 
 - test/services/ contains the unit tests for the Angular services in app/resources/services. 
-
 
 #### node_modules/ and typings/
 
@@ -62,7 +53,6 @@ Please see the in-progress Google document [here](https://docs.google.com/docume
   2. Regular dependencies that we will rely on both in development and production. A good example is Angular 2.0's various packages that are in node_modules/ (mainly because bower does not have a registry for Angular 2.0), and will be needed for any production builds.
 
  - typings/ contains TypeScript typing files (.d.ts extensions) that are required for the TypeScript compiler to properly compile our project and it's dependencies. Typing files should be thought of as TypeScript declarations for JavaScript packages that are required for the compiler to not through type checking and variable declaration warnings. Only typing files for JavaScript libraries that we depend on which **do not** have typing files provided with their distribution are kept in typings. Angular 2.0 provides all of the necessary typing files with their distribution, so there are no angular typing files in typings/
-
 
 #### Configuration Files
 
@@ -76,3 +66,26 @@ Please see the in-progress Google document [here](https://docs.google.com/docume
 - bs-config.js is a configuration file for lite-server. It is needed to fix an issue where lite-server does not correctly identify app/index.html as the index file of the application.
 - karma.conf.js configures Karma, which is the test runner that the application is using. kara.conf.js specifies the locations of the test files that are to be run, and lists the frameworks this tests should be run with, the pre-processors we are using, and any extra tools we might want (like code coverage, etc).
 - webpack.config.js configures WebPack. The configuration in this file is unlikely to change as it simply specifies the types of files that should be packaged (.js, .ts, etc), and how to package them ([ts-loader](https://github.com/TypeStrong/ts-loader)).
+
+
+## File Types
+
+## Components
+
+## Templates
+
+## Services
+
+## Directives
+
+## Renderers
+
+## Interactions
+
+## Types
+
+## Utilities
+
+## Routes
+
+## Tests
