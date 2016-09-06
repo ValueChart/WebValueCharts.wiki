@@ -11,7 +11,6 @@ Typings are special declaration files that provide module, and type definitions 
 
 Because the WVC project is of a significant size and has a large number of JavaScript dependencies, it uses a specific tool to manage its typings files called **Typings**. **Typings** is a NodeJS based tool that facilitates discovering and installing typings files for specific packages. It uses the manifest file named "typings.json" to track the typings files required by a project. 
 
-Please see this [page] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#typings) for more information about **Typings**.
 
 ### Installing the Typings Tool
 
