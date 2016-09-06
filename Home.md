@@ -1,38 +1,35 @@
-## Project Description
-
-### Application
-
-- #### [Project Structure] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure)
-
-- #### Client
-
- - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
-
- - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
-
- - [Model Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
-
- - [Application Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Application-Classes)
-
-- #### Server
-
- - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
-
- - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
-
- - [Routes and Resources] (https://github.com/ValueChart/WebValueCharts/wiki/Routes-and-Resources)
- 
- - [Database] (https://github.com/ValueChart/WebValueCharts/wiki/Database)
-
-- #### [XML Formats] (https://github.com/ValueChart/WebValueCharts/wiki/XML-Formats)
-
-----
 
 ## Development Guide
 
 - ### [Quick Start] (https://github.com/ValueChart/WebValueCharts/wiki/Quick-Start)
 
 - ### [Development Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Development-Tools)
+
+- ### Application
+
+ - #### [Project Structure] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure)
+
+ - #### Client
+
+     - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
+
+     - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
+
+     - [Model Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
+
+     - [Application Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Application-Classes)
+
+ - #### Server
+
+      - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
+
+      - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
+
+      - [Routes and Resources] (https://github.com/ValueChart/WebValueCharts/wiki/Routes-and-Resources)
+ 
+      - [Database] (https://github.com/ValueChart/WebValueCharts/wiki/Database)
+
+ - #### [XML Formats] (https://github.com/ValueChart/WebValueCharts/wiki/XML-Formats)
 
 - ### [Installation and Setup] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
 
