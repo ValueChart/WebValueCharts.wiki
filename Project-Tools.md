@@ -4,7 +4,7 @@
 
 #### TypeScript
 
-TypeScript is an bjected-oriented, strongly typed superset of JavaScript that is transpiled into JavaScript. TypeScript is actively developed by Microsoft, and is intended to solve many of the development and project management issues created by JavaScripts flaws. TypeScript does not replace JavaScript; it cannot be run by browser's JavaScript engines, which means it must always be compiled to JavaScript before execution. This relationship between TypeScript and JavaScript resembles that between Java and Java bytecode, where JavaScript acts as the instruction set for web browsers just as bytecode does for the Java Virtual Machine. So, instead of replacing JavaScript entirely, TypeScript becomes a higher level language **written** by developers to improve productivity. TypeScript's object-oriented paradigm, strong typing, and compile time error-checking are all intended to enhance productivity and aid refactoring.
+TypeScript is an objected-oriented, strongly typed superset of JavaScript that is transpiled into JavaScript. TypeScript is actively developed by Microsoft, and is intended to solve many of the development and project management issues created by JavaScripts flaws. TypeScript does not replace JavaScript; it cannot be run by browser's JavaScript engines, which means it must always be compiled to JavaScript before execution. This relationship between TypeScript and JavaScript resembles that between Java and Java bytecode, where JavaScript acts as the instruction set for web browsers just as bytecode does for the Java Virtual Machine. So, instead of replacing JavaScript entirely, TypeScript becomes a higher level language **written** by developers to improve productivity. TypeScript's object-oriented paradigm, strong typing, and compile time error-checking are all intended to enhance productivity and aid refactoring.
 
 The TypeScript compiler is what compiles TypeScript into JavaScript files that browsers can execute. TypeScript files compiled one-to-one into JavaScript files with no minification by default. Compiled files are in "strict" JavaScript (see [Strict Mode] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)) and are optimized for speed. Comments from the TypeScript source files can be retained in the compiled files if desired. The TypeScript compiler also produces .js.map files. .js.map files specify mappings between JavaScript files and their TypeScript sources and are used by browsers to display a project's source files instead of its compiled files the developer tools resource list. The WVC' repository does not contain any compiled files (.js or .js.map) and no compiled files should ever be committed. Build artifacts do not belong in a repository.
 
@@ -35,23 +35,14 @@ TODO
 
 ### Dependency Managers:
 
+#### NPM
 
-#### Bower
-
-Bower makes installing, tracking, and updating large numbers of dependencies easy. It primarily used to manage dependencies for one-page web applications that are being developed using frameworks, libraries, plugins, and other open source resources. Note that we are not using Bower to manage our Angular 2.0 dependencies because (owing to Angular 2.0's beta status) there is no official Angular 2.0 Bower package. Dependencies managed by bower are installed in the bower_components/ directory by default, but this overridden in our project (by the .bowerrc file) so that they are stored in app/vendors.
-
-Common bower commands: 
-- bower install (dependency package name) --save (save as standard dependency) or --save-dev (save as dev dependency)
-- bower update 
-
-More information about bower can be found here: [Bower](http://bower.io/)
+**NPM** is the package manager for NodeJS. NPM is installed along with most distributions of NodeJS (Ubuntu being the marked exception). NodeJS is available for download here. The installation will place NPM and NodeJS in the PATH variable automatically. WVC uses npm to manage development dependencies as well as server dependencies. **NPM** is also used for WVC' Angular 2 dependency because the framework is not available via Bower. This is most likely due to the fact that Angular 2 is still in development. 
 
 
-#### npm
+Useful NPM commands:
 
-npm is very similar to Bower, but is more powerful and larger. npm is a utility that comes with NodeJS, and is Node's package manager. We are using npm to manage our development dependencies (like our lightweight development server, lite-server), and the TypeScript compiler (tsc). We are also using npm to manage dependencies like Angular 2.0, which are both development and production dependencies. npm will also be used to manage our server dependencies in the form of node modules if we decide to use NodeJS for our back-end. Dependencies managed by npm are stored in the node_modules/ folder.
-
-Common npm commands: 
+ 
 - npm install (dependency package name) --save (save as standard dependency) or --save-dev (save as dev dependency) or -g (install globally, usually in your user directory somewhere)
 - npm update 
 - npm start (refer to building and running the project)
@@ -59,17 +50,48 @@ Common npm commands:
 More information about npm can be found here: [npm](https://www.npmjs.com/)
 
 
+
+#### Bower
+
+**Bower** makes installing, tracking, and updating large numbers of JavaScript dependencies easy, and specifically intended to aid in developing one-page applications. WVC uses **Bower** to manage its client dependencies. **Bower** is not used to manage WVC' Angular 2.0 dependency because (owing to Angular 2.0's beta status) there is no official Angular 2 **Bower** package. Dependencies managed by **Bower** are installed in the "bower_components/" directory by default, but this overridden in WVC by the ".bowerrc" file so that they are stored in "app/vendors". Bower uses the "bower.json" file as a manifest to track **Bower** packages used by the project. 
+
+Useful Bower commands: 
+
+To install all packages registered in the "bower.json" file:
+
+    bower install
+
+To install a specific package:
+
+    bower install {package_name} --save (save as standard dependency) or --save-dev (save as dev dependency)
+
+To update all installed packages:
+
+    bower update 
+
+More information about bower can be found here: [Bower](http://bower.io/)
+
 #### Typings
 
-**Typings** is a tool for locating, retrieving, and managing TypeScript typings files to JavaScript packages. Please see the [Typings] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings-files) section of the Compilation page for information about TypeScript typings files and the **Typings** tool.
+**Typings** is a tool for locating, retrieving, and managing TypeScript typings files to JavaScript packages. Please see the [Typings] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings-files) section of the Compilation page for information about TypeScript typings files and the **Typings** tool. It uses the manifest file "typings.json" to track typings files installed by a project. 
 
-Common Typings Commands:
+Useful Typings Commands:
 
-A new typings file can be installed using the command:
+To install all typings registered in "typings.json":
 
-    typings install {source}~{filename} --save --global
+    typings install
 
-A JavaScript packge
+To search for typings files for a JavaScript package:
+
+    typings search {package_name}
+
+where {package_name} is the name of JavaScript package. 
+
+A typings file can be installed using the command:
+
+    typings install {repository_name}~{typings_name} --save --global  
+
+where {repository_name} is the name of repository the typings file is stored in, and {typings_name} is the name of the typings file.
 
 More information about Typings can be found here: [Typings](https://github.com/typings/typings)
 
