@@ -61,13 +61,15 @@ More information about npm can be found here: [npm](https://www.npmjs.com/)
 
 #### Typings
 
-Typings is simple tool for managing TypeScript typing files. Typings makes retrieving typing files for libraries and packages easy, and it keeps a record of the typing files that the project depends on in its configuration file, typings.json. Files retrieved by Typings are stored in the typings/ directory. Typing files are retrieved by Typings from certain repositories, such as DefinitelyTyped. When installing typings using Typings, you must specify the source that the file is found in before the filename as: source~filename. Most typings files must be retrieved by Typings as global files, via the option --global. Note that in old versions of Typings global was referred to as ambient, and much of the usage online still uses this syntax.
+**Typings** is a tool for locating, retrieving, and managing TypeScript typings files to JavaScript packages. Please see the [Typings] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings-files) section of the Compilation page for information about TypeScript typings files and the **Typings** tool.
 
 Common Typings Commands:
 
-To install a new typing file: typings install {source}~{filename} --save --global
+A new typings file can be installed using the command:
 
-to search for a typing file in all sources: typings search {searchTerm}
+    typings install {source}~{filename} --save --global
+
+A JavaScript packge
 
 More information about Typings can be found here: [Typings](https://github.com/typings/typings)
 
@@ -75,11 +77,11 @@ More information about Typings can be found here: [Typings](https://github.com/t
 
 #### Lite-Server
 
-Lite-Server is a NodeJS development server that wraps around BrowserSync. BrowserSync is another development server that allows for live-reloading of modified files, among other things. However, it does not work well with one-page applications where routing is handled on the client side since it always queries the server when the URL changes and does not return index.html by default. Lite-Server keeps the great features of Browser-sync and adds support for single-page applications by configuring BrowserSync and adding a wrapper around it. The bs-config.js file contains configuration information for lite-server (mostly to allow it to find app/index.html as it searches for the index file in the project base file by default).
+**Lite-Server** is a NodeJS development server based on BrowserSync. BrowserSync is a development server that allows for live-reloading of modified files, and has support for complex testing workflows. BrowserSync does not work well with applications that use client-side routing because it always queries the server in response to URL changes and is not configured to return the index.html file by default. Lite-Server wrapps-around Browsync to add support for client-side routing. The bs-config.js file contains WVC' configuration for lite-server.
 
-Lite-Server has been configured to run with the command npm start in the package.json file, but it can also be run with the command lite. Note that for this to work you have to install lite-server globally so that it is in your path, while you don't have to do this for npm start which will automatically look in the node_modules directory for an executable. Since Lite-Server is a NodeJS server, you must have the NodeJS runtime installed on your machine for it to work.
+WVC uses **Lite-server** for hosting the application's client-side during development. Please see the [Locally Hosting the Application] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client) page for more information.
 
-More information about lite-server: [Lite-Server](https://github.com/johnpapa/lite-server)
+More information about lite-server can be found at the official [Github page](https://github.com/johnpapa/lite-server).
 
 
 ### Testing Frameworks:
