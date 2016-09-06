@@ -4,7 +4,7 @@
 
 #### Description
 
-Angular 2 is a framework for building single-page web applications in TypeScript, JavaScript, or Dart. It provides a complete suite of tools for creating front-ends, which includes client-side routing, XHR methods, template generation, two-way data binding between templates and application code, and testing support. Angular is also extremely fast and compares well with to less extensive competitors such as **React** and **BackboneJS**.
+Angular 2 is a framework for building single-page web applications in TypeScript, JavaScript, or Dart. It provides a complete suite of tools for creating front-ends, which includes client-side routing, XHR methods, template generation, two-way data binding between templates and application code, and testing support. Angular is also extremely fast and outperforms less extensive competitors such as **React** and **BackboneJS**.
 
 Angular 2 has an opinionated approach to organizing code and allows developers to use three main “containers” to organize their applications. **Services** are used to contain business logic and program state and can be dependency injected as application-wide singletons or used as instances. **Components** implement and contain controller logic for UI components and are responsible for the template generation and two-way data binding mentioned above. Finally, **directives** contain logic for programmatically manipulating the DOM and adding custom functionality to HTML. These organizational constructs are excellent more as a result of how opinionated they are than any innate utility; web development projects are difficult to organize and consistent framework guidance is extremely useful. 
 
