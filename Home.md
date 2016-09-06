@@ -76,7 +76,7 @@
 
 - ### [List of Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
-- ### [Development Tricks Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Development-Tricks-Common-Mistakes)
+- ### [Development Tricks and Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Development-Tricks-and-Common-Mistakes)
 
 
 
