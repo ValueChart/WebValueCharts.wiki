@@ -30,7 +30,44 @@ Please see the official TypeScript [website] (http://www.typescriptlang.org/) fo
 
 #### Git
 
-TODO
+Git is the version control system used by WVC. Git follows the distributed model, meaning that every developer working on a project has their own working repository that is a copy of the central repository. WVC' central repository is stored on Github at [github.com/ValueChart/WebValueCharts] (https://github.com/ValueChart/WebValueCharts).
+
+An excellent set of tutorials for learning to use Git can be found at this [Atlassian page] (https://github.com/ValueChart/WebValueCharts).
+
+Git is complicated version control system and can be used in many ways. WVC uses a simple workflow for Git that can be outline in the following rules:
+
+1. Working commits should always be pushed to the main branch.
+2. Broken commits that require attention from other developers should be pushed to a **temporary** branch.
+3. Temporary branches should be deleted when they are no longer needed.
+4. Commits should small, and relate to a single topic.
+5. Merge commits should be avoided. Always use the rebase algorithm for pulling changes to avoid unnecessary merge commits.
+
+
+Useful Git Commands:
+
+To create a local clone of the central repository:
+
+    git clone https://github.com/ValueChart/WebValueCharts.git
+
+To retrieve commits from the central repository using the rebase algorithm:
+
+    git pull --rebase
+
+To stage a file for committing:
+
+    git add {file_name}
+
+where {file_name} is the name of the file to be staged.
+
+To stage all changes for tracked and untracked files at once:
+
+    git add -A
+
+to stage all changes for tracked files at once:
+
+    git add --update
+
+See the [Git Homepage] (https://github.com/) for more information.
 
 
 ### Dependency Managers:
@@ -49,7 +86,7 @@ To install a specific package:
 
     npm install {package_name} --save (save as regular dependency) or --save-dev (save as dev dependency) or -g (install globally)
 
-where {package_name} is the name of the package to be installed. Globally installed packages will not be registered in WVC' "package.json" file. Instead, they will be installed in a global directory and added to the PATH variable. Utilities, like the TypeScript compiler or Bower, are usually installed globally.
+where {package_name} is the name of the package to be installed. Globally installed packages will not be registered in WVC' "package.json" file. Instead, they will be installed in a global directory and added to the PATH variable. Utilities like the TypeScript compiler or Bower that must be used from the command line are usually installed globally.
 
 To update all packages listed in the "Package.json" file:
 
