@@ -17,11 +17,11 @@ Web ValueCharts' (WVC) client is built using Angular 2. The entire front-end of 
 
 #### Resources
 
-Please see Angular's introductory [Guide] (https://angular.io/docs/ts/latest/guide/) for an excellent overview of the framework.
+Please see Angular's [Introductory Guide] (https://angular.io/docs/ts/latest/guide/) for an excellent overview of the framework.
 
-Detailed introductions to important Angular features can be found at Angular's [developer guide] (https://angular.io/docs/ts/latest/guide/ngmodule.html).
+Detailed introductions to important Angular features can be found at Angular's [Developer Guide] (https://angular.io/docs/ts/latest/guide/ngmodule.html).
 
-Finally, an excellent resource for writing Angular component templates is the directive [cheat sheet] (https://angular.io/docs/ts/latest/guide/cheatsheet.html).
+Finally, an excellent resource for writing Angular component templates is the [Directive Cheat Sheet] (https://angular.io/docs/ts/latest/guide/cheatsheet.html).
 
 ## Libraries
 
