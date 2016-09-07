@@ -101,6 +101,6 @@ Filename suffixes are used throughout WVC to indicate files' contents. The follo
 - .service 	- A service class. Services act as both utility classes as well as state containers.
 - .renderer	- A renderer service class. Renderers are a special kind of service that use d3 to construct and render visualizations.
 - .interaction	- An interaction service class. Interactions are a special kind of service that implement a visualization interaction.
-- .routes	- A route definition file. This define resource routes for the backend or a application routes for the front-end depending on the context.
+- .routes	- A route definition file. This defines resource routes for the server or client-side routes via Angular routing depending on the context.
 - .test		- A test file. 
 
