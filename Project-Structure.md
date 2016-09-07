@@ -3,23 +3,23 @@
 
 The root directory of Web ValueCharts (WVC) contains five additional directories and many files. Three of the directories are self explanatory: "client/" contains the source files for the client application, "server" contains the source code for WVC' custom server, and "test/" contains files for testing for both the client and server. The last two directories, "node_modules/" and "typings", are used by NPM and Typings respectively to hold the dependencies they manage. The files in the root directory are less clear. The majority are used to configure various tools, with only "index.html" and "WebValueCharts.ts" being actual application source files. What follows is an annotated list of the root directory's contents. 
 
-    WebValueCharts	        - The application's root directory.
+    WebValueCharts		- The application's root directory.
       client/	        - The directory that contains source files for the client-side application.
       server/	        - The directory that contains source files for the server-side application.
       test/  			- The directory that contains all of WVC' tests. 
       node_modules/  	- The directory that contains WVC' NPM dependencies.
-      typings/  			- The directory that contains WVC' Typings dependencies.
+      typings/  		- The directory that contains WVC' Typings dependencies.
       .bowerrc			- The config file for Bower. It sets the "client/vendors/"" to be Bower's install target. 
-      .gitignore			- The config file that sets which source files Git should automatically ignore.
+      .gitignore		- The config file that sets which source files Git should automatically ignore.
       README.md			- The README file for Github. The contents are displayed on the WVC repository page.
       WebValueCharts.ts	- The main file for WVC' custom server. 
-      bower.json			- The manifest file for Bower.
+      bower.json		- The manifest file for Bower.
       bs-config.js 		- A config file for the client-only server. 
-      index.html			- The index file for the client-side that is sent to users' browsers to start the application.
+      index.html		- The index file for the client-side that is sent to users' browsers to start the application.
       package.json		- The manifest file for NPM.
-      systemjs.config.js	- The configuration file for SystemJS.
+      systemjs.config.js- The configuration file for SystemJS.
       test.js 			- A JS file for running tests. It uses a blob pattern to discover all JS files in "test/".
-      tsconfig.json 		- The config file for the TypeScript compiler.
+      tsconfig.json 	- The config file for the TypeScript compiler.
       typings.json		- The manifest file for Typings.
 
 
