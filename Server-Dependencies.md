@@ -18,7 +18,7 @@ Web ValueCharts (WVC) uses ExpressJS to construct its lightweight server-side ap
 
 A useful guide for learning ExpressJS can be found at its [website] (https://expressjs.com/en/guide/routing.html).
 
-The extremely useful ExpressJS API reference can be found at [expressjs.com/en/4x/api.html] (https://expressjs.com/en/4x/api.html).
+The extremely useful ExpressJS API reference can be found at the same [website's API page] (https://expressjs.com/en/4x/api.html).
 
 ## Libraries
 
