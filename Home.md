@@ -17,8 +17,6 @@
 
      - [Model Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
 
-     - [Application Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Application-Classes)
-
  - #### Server
 
       - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
