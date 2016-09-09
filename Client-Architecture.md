@@ -1,8 +1,32 @@
 
+## Overview of Architecture
+
+The general framework of the WVC client is straightforward. It is composed of Components, Services, which are either data containers or utilities, and Directives.
+
+### Components
+
+Component classes are used to implement the application's UI. Most component classes implement a single page, although some components do implement smaller UI elements. A good example of this type of component is the ExportValueChartComponent. Each Component has a template, which provides the HTML to make up their UI element, and an integral controller to handle all user interactions with the UI element. The controller is actually the body of the component class, while the template is HTML snippet or file to which the component is linked. Components form the **View** and **Contoller** roles of the application simultaneously. 
+
+### Services
+
+There are two important types of services used by the application. These are data services, and utility services.  
+
+#### Data Services
+
+Important application data is stored by the client in singleton classes called data services. Components can access these classes to retrieve or alter important application state as required. These scope of these services depends upon where they are declared in the application making it possible for them to be global or local state containers depending on what is required. There are two main global data services: CurrentUserDataService, which stores and exposes information about the current application user; and ValueChartService, which stores and exposes information about the current ValueChart. A very important local data service is the RendererDataService, which formats and stores ValueChart data for renderer classes. 
+
+#### Utility Services
+
+Other services are used to provide utilities to the entire application. These services are referred to as utility services. Like data services, the scope of utility services depends on where they are declared. A good example of a utility service is ValueChartHttpService, which provides HTTP methods for interacting with ValueChart resources on the server. The main purpose of utility services is to promote code reuse.   
+
+### Directives
+
+Directives are classes used to to generate UI elements programmatically. The only directives used by WVC are ValueChartDirective and ScoreFunctionDirective. ValueChartDirective creates the ValueChart visualization, and ScoreFunctionDirective creates score function plots. See below for more information about ValueChartDirective and how it works.
+
 
 ## Modules 
 
-The architecture of the Web ValueCharts (WVC) client application is based on modules. Modules are made up of Angular components and directives and services, although only the components and directives are registered in the module declaration file. Modules can be arranged in a hierarchy where high-level modules import low-level modules to accomplish specific tasks. A module should accomplish a single goal and should only include files that contribute to this goal. WVC' client is organized into three modules: the App module, the Create module, and the Utilities module. 
+The architecture of the Web ValueCharts (WVC) client application is based on modules. Modules are groupings of components, directives and services, although only components and directives are actually registered in a module's declaration file. Modules can be arranged in a hierarchy where high-level modules import low-level modules to accomplish specific tasks. A module should accomplish a single goal and should only include files that contribute to this goal. WVC' client is organized into three modules: the App module, the Create module, and the Utilities module. 
 
 ### The App Module
 
