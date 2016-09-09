@@ -125,8 +125,6 @@ Angular 2 does not allow the same Component or Directive class to be declared an
 
 ## ValueChartDirective
 
-### Data Services
-
 ### Change Detection
 
 ### Renderers
