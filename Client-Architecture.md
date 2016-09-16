@@ -118,9 +118,17 @@ Angular 2 does not allow the same Component or Directive class to be declared an
 
 ## Client-side Routing
 
+Navigation in WVC is URL driven, and a WVC' URL contains all the information required by the application to display the correct page to a user. This is possible because WVC charts uses a practice called deep linking. Deep linking is a strategy in which every page of a website is assigned a unique URL that is an extension of the root URL. URLs then become containers of application state; the current URL always identifies what page should be displayed. Assigning these URLs allows users to directly navigate to a website's various pages, and provides a convenient method for handling application-driven navigation. 
+
+WVC achieves deep linking using Angular 2's routing module. The routing module allows routers, which are objects that map URLs to Angular Components, to be created. A "router-outlet" element can then be placed in a root component and the router will automatically inject the proper component into the outlet element depending on the current URL. Once an application has a main router, internal navigation can be accomplished using special "a" elements called router-links, or programmatically driven using instances of the global "Router" object. WVC has two different routers: the main router, and the creation router.
+
 ### Main Router
 
+The Main router is actually the App module's router. It is defined in "app.routes.ts" and registered in the App module's declaration file, "app.module.ts". It provides mappings of components to URL routes for every page-level component in the App module. It does not provide mappings for any components in the Create module. The Main router is where the authentication guard is registered to every URL except that of the RegisterComponent. 
+
 ### Creation Router
+
+The Create router is the router for the Create module. It is a component specific router rather than an application router, meaning that its main purpose is to define a route for a single component and then additional routes for children of that component. It is not intended to manage routes for an entire application; it only manages routes for a single component. With this in mind, the Create router is used to assign a route to the CreateValueChartComponent and sub-routes to each creation step component. The "router-outlet" element for the Create router is in the template for CreateValueChartComponent. This is what allows the CreateValueChartComponent to display the correct creation step component depending on the current URL. The Create router is defined in "create.routes.ts", and registered to the Create module in "Create.module.ts".
 
 
 ## ValueChartDirective
