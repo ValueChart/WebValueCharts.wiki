@@ -1,10 +1,9 @@
-## Project Description
 
-- ### [Background] (https://github.com/ValueChart/WebValueCharts/wiki/Background)
+## Development Guide
 
- - #### [Theory and Definition of Terms](https://github.com/ValueChart/WebValueCharts/wiki/Background#theory-and-definition-of-terms)
+- ### [Quick Start] (https://github.com/ValueChart/WebValueCharts/wiki/Quick-Start)
 
- - #### [Previous ValueCharts Applications] (https://github.com/ValueChart/WebValueCharts/wiki/Background#previous-valuecharts-applications)
+- ### [Development Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Development-Tools)
 
 - ### Application
 
@@ -12,31 +11,21 @@
 
  - #### Client
 
-    - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
+     - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
 
-    - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
+     - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
 
-    - [Model Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
-
-    - [Application Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Application-Classes)
+     - [Model Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
 
  - #### Server
 
-    - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
+      - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
 
-    - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
+      - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
 
-    - [Authentication] (https://github.com/ValueChart/WebValueCharts/wiki/Authentication)
-
-    - [Routes and Resources] (https://github.com/ValueChart/WebValueCharts/wiki/Routes-and-Resources)
+      - [Existing Routes and Resources] (https://github.com/ValueChart/WebValueCharts/wiki/Routes-and-Resources)
  
-    - [Database] (https://github.com/ValueChart/WebValueCharts/wiki/Database)
-
  - #### [XML Formats] (https://github.com/ValueChart/WebValueCharts/wiki/XML-Formats)
-
-## Development Guide
-
-- ### [Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
 - ### [Installation and Setup] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
 
@@ -66,21 +55,20 @@
 
     - [Writing Tests] (https://github.com/ValueChart/WebValueCharts/wiki/Testing#writing-tests)
 
-- ### [Deploying Updates] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates)
+- ### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/Production-Server)
 
- - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#versioning)
+ - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#versioning)
 
- - #### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/Deploying-Updates#the-production-server)
+ - #### [Production Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#production-configuration)
 
-- ### [Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes)
+ - #### [Deploying Updates to Production] (https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#deploying-updates-to-production)
 
-- ### [Issue Tracking and Project Management] (https://github.com/ValueChart/WebValueCharts/wiki/Issue-Tracking-and-Project-Management)
+- ### [List of Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
+- ### [Common Errors] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Errors)
 
+----
 
+## Miscellaneous
 
-## Expanding and Improving the Project
-
-- ### [Existing Issues] (https://github.com/ValueChart/WebValueCharts/wiki/Existing-Issues)
-
-- ### [Requested Features] (https://github.com/ValueChart/WebValueCharts/wiki/Requested-Features)
+### [Requested Features] (https://github.com/ValueChart/WebValueCharts/wiki/Requested-Features)
