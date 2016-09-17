@@ -113,7 +113,7 @@ Both of the above changes must always be made before WVC will work in the produc
 
 6. Retrieve the updates to the WVC repository using:
 
-     ``git push``
+     ``git pull``
 
 7. Set the application to be at the new version using:
 
