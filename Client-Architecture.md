@@ -129,13 +129,3 @@ The Main router is actually the App module's router. It is defined in "app.route
 ### Creation Router
 
 The Create router is the router for the Create module. It is a component specific router rather than an application router, meaning that its main purpose is to define a route for a single component and then additional routes for children of that component. It is not intended to manage routes for an entire application; it only manages routes for a single component. With this in mind, the Create router is used to assign a route to the CreateValueChartComponent and sub-routes to each creation step component. The "router-outlet" element for the Create router is in the template for CreateValueChartComponent. This is what allows the CreateValueChartComponent to display the correct creation step component depending on the current URL. The Create router is defined in "create.routes.ts", and registered to the Create module in "Create.module.ts".
-
-
-## ValueChartDirective
-
-### Change Detection
-
-### Renderers
-
-### Interactions
-
