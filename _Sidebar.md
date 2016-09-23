@@ -22,11 +22,7 @@
       - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
 
       - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
-
-      - [Existing Routes and Resources] (https://github.com/ValueChart/WebValueCharts/wiki/Routes-and-Resources)
  
- - #### [XML Formats] (https://github.com/ValueChart/WebValueCharts/wiki/XML-Formats)
-
 - ### [Installation and Setup] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
 
  - #### [Cloning the Repository] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#cloning-the-repository)
