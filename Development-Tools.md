@@ -1,9 +1,9 @@
 
-There are a great number of development tools for intended specifically for web development. They range from text editors to full IDE's, allow different levels of customization, and can be free or paid. Unfortunately, powerful tools are of little use for web development because JavaScript's weak typing makes static analysis and automatic refactoring almost impossible. One of the best results of using TypeScript as the main development language of Web ValueCharts (WVC) is that resolves such issues by enforcing strong typing and OOP style programming. What follows is a short list of tools recommended for developers working on WVC' typescript code base.
+There are a great number of development tools for intended specifically for web development. They range from text editors to full IDE's, allow different levels of customization, and can be free or paid. Unfortunately, powerful tools are of little use for web development because JavaScript's weak typing makes static analysis and automatic refactoring almost impossible. One of the best results of using TypeScript as the main development language of Web ValueCharts (WVC) is that it enforces strong typing and OOP style programming. What follows is a short list of tools recommended for developers working on WVC' typescript code base.
 
 ## Sublime Text:
 
-Sublime Text is a powerful and customizable text editor that can be used to write code and markup. It has excellent indexing and search features, multi-line editing, and is cross platform. Sublime also has a plugin that adds a package manager, which allows community made plugins to be added to Sublime Text as desired. The large size of the Sublime Text community and the vast number of available packages are really what make Sublime the best editor available. Sublime Text licenses are not free, but an unlimited evaluation period is allowed. The full version can of the editor can be used during this evaluation period at the cost of an occasional reminder to purchase a licence. 
+Sublime Text is a powerful and customizable text editor that can be used to write code and markup. It has excellent indexing and search features, multi-line editing, and is cross platform. Sublime also has a 3rd-party package manager, which allows community made plugins to be added to Sublime Text as desired. The large size of the Sublime Text community and the vast number of available packages make Sublime the best editor available. Sublime Text licenses are not free, but an unlimited evaluation period is allowed. The full version can of the editor can be used during this evaluation period at the cost of an occasional reminder to purchase a licence. 
 
 Sublime Text can be obtained from [here] (https://www.sublimetext.com/3)
 
@@ -21,7 +21,7 @@ All the following plugins can be installed using Package Control by:
 
 ### TypeScript
 
-The creators of TypeScript, Microsoft, have built an excellent package for Sublime Text that gives it many IDE style features. It adds automatic formatting for TypeScript files, project wide renaming, reference and definition finding, intelligent auto-suggestion for method and class names, method signatures pop-ups, error linting (which includes import statements), and TypeScript compilation from within the editor. Overall, it is an absolutely necessary package for doing anyone doing TypeScript development with Sublime Text that lets developers take advantage of the languages features.
+The creators of TypeScript have built a package for Sublime Text that gives it many IDE style features. It adds automatic formatting for TypeScript files, project wide renaming, reference and definition finding, intelligent auto-suggestion for method and class names, method signatures pop-ups, error linting (which includes import statements), and TypeScript compilation from within the editor. 
 
 See this [page] (https://github.com/Microsoft/TypeScript-Sublime-Plugin) for more information about the TypeScript package.
 
@@ -71,7 +71,7 @@ Browser choice should also be influenced by level of compliance to the HTML stan
 
 ### Edge and Safari
 
-**Edge** and **Safari** are both poor choices for a development browser. They are not as HTML5 compliant than **Chrome** and **Firefox**, with **Safari** being especially poor in this respect. Both browser's are a bad development targets because their market share is small when compared to that of **Chrome** and **Firefox**.
+**Edge** and **Safari** are both poor choices for a development browser. They are not as HTML5 compliant as **Chrome** and **Firefox**, with **Safari** being especially poor in this respect. Both browser's are a bad development targets because their market share is small when compared to that of **Chrome** and **Firefox**.
 
 
 
