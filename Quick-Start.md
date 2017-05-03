@@ -1,5 +1,5 @@
 
-Web ValueCharts (WVC) is a complex project that relies on many development tools. The various pages of Development Guide contain in-depth explanations of these tools and how they should be used. However, this guide is intended for developers contributing to WVC and contain a wealth of detail that is unnecessary for those that want to setup the project quickly, or for evaluative purposes. What follows is a condensed guide to retrieving, compiling, and running WVC. Note that the following guide requires moderate proficiency with the command line.
+Web ValueCharts (WVC) is a complex project that relies on many development tools. The various pages of Development Guide contain in-depth explanations of these tools and how they should be used. However, this guide is intended for developers contributing to WVC and contains detail that is unnecessary for those that want to setup the project quickly for evaluative purposes. What follows is a condensed guide to retrieving, compiling, and running WVC. Note that the following guide requires moderate proficiency with the command line.
 
 
 ## Quick Start Instructions:
@@ -22,15 +22,11 @@ NodeJS must be installed before steps 2, 3, and 4 can be completed. It can be ob
 
 Once NodeJS is installed, the WVC dependencies can be obtained using the following commands:
 
-    npm install typings -g
-    npm install bower -g
     npm install
-    bower install
-
 
 ### 3. Compiling
 
-The TypeScript compiler must be installed before the project's source code can be installed using the following command:
+The TypeScript compiler must be installed before the project's source code can be compiled. Do this using the following command:
 
     npm install typescript -g
 
@@ -46,4 +42,4 @@ The local server can be started using:
 
     npm start
 
-Open a browser and navigate to [localhost:3000/] (http://localhost:3000/) to use the locally hosted application. 
+Open a browser and navigate to [localhost:3000/] (http://localhost:3000/) to view the locally hosted application. 
