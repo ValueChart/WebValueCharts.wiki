@@ -51,22 +51,21 @@ This will automatically create the "node_modules" directory under the project's 
 
 The "npm install typings -g" command only has to be executed during first-time setup. Running after this will simply re-install the typings package. It must be executed before "npm install" because the WVC package.json file is configured to run the command "typings install" after "npm install" finishes. The typings tool is outside of the scope of installation and setup. More information about it can be found in [Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#typings) and [Compilation] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings).
 
-### Bower
+### Gulp
 
-**Bower** is a dependency manager specifically intended for building web clients. WVC uses Bower to manager client side dependencies only. Bower installs dependencies to the "bower_components" directory by default, but this is overridden by the .bowerrc config file to use the "client/vendors" directory instead. Unfortunately, the Angular 2 framework, although a client dependency, is currently not available via Bower because it is still in development. It is the only client dependency managed by NPM.
+Gulp is a build tool written in NodeJS and based on streams. It is used by WVC to automate key project tasks including:
 
-Please see this [page] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#bower) for more information about Bower.
+- project compilation
+- testing
+  - client unit tests
+  - client end-to-end tests
+  - server tests
+- starting local servers/hosting the project.
 
-#### Getting Bower
+The file 'gulpfile.js' in the project's main directory implements gulp "tasks", which are the abstraction used by gulp. You must install the gulp command line tools to execute these tasks manually. To do this:
 
-Bower can be installed as a global package using NPM. This is done with the command:
+    npm install gulp-cli -g
 
-    npm install bower -g
+Do 'gulp <task name>' to execute a gulp task.
 
-NPM should automatically place bower in the PATH variable when it is installed globally.
-
-#### Installing Bower Dependencies
-
-Bower dependencies can be installed using the command:
-
-    bower install
+See gulp's [homepage](http://gulpjs.com/) for more information.
