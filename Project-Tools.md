@@ -132,8 +132,9 @@ Do 'gulp {task name}' to execute a gulp task. WVC has a number of tasks. The are
     gulp test:unit            - Run the project's client-side unit tests (compiles all code).
     gulp unit                 - Run the project's client-side unit tests (only compiles tests).
     gulp test:e2e             - Run the project's client-side end-to-end tests (compiles all code; starts a server).
-    gulp unit                 - Run the project's client-side end-to-end tests (only compiles tests; expects a local server to be running).
+    gulp e2e                  - Run the project's client-side end-to-end tests (only compiles tests; expects a local server to be running).
     gulp test:server          - Run the project's server-side tests (compiles all code; starts a server).
+    gulp server               - Run the project's server-side tests (only compiles tests; expects a local server to be running).
     gulp test                 - Run all of the project tests (compiles all code; starts a server).
 
 See gulp's [homepage](http://gulpjs.com/) for more information.
