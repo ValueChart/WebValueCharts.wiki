@@ -15,6 +15,10 @@ Compiling the entire WVC project can be accomplished using the command:
 
     tsc
 
+or, if the **gulp** command line tools have been installed, with
+
+    gulp compile
+
 Note that using the command "tsc" to compile all of the project's TypeScript source files only works because there is a tsconfig.json file in the base directory. 
 
 A specific file can be compiled alone using the command:
@@ -101,60 +105,41 @@ See [Hosting the Client and Server] https://github.com/ValueChart/WebValueCharts
 
 More information about **NPM** can be found here: [npm](https://www.npmjs.com/)
 
-
-#### Bower
-
-**Bower** makes installing, tracking, and updating large numbers of JavaScript dependencies easy, and specifically intended to aid in developing one-page applications. WVC uses **Bower** to manage its client dependencies. **Bower** is not used to manage WVC' Angular 2.0 dependency because (owing to Angular 2.0's beta status) there is no official Angular 2 **Bower** package. Dependencies managed by **Bower** are installed in the "bower_components/" directory by default, but this overridden in WVC by the ".bowerrc" file so that they are stored in "app/vendors". Bower uses the "bower.json" file as a manifest to track **Bower** packages used by the project. 
-
-Useful Bower commands: 
-
-To install all packages registered in the "bower.json" file:
-
-    bower install
-
-To install a specific package:
-
-    bower install {package_name} --save (save as standard dependency) or --save-dev (save as dev dependency)
-
-To update all installed packages:
-
-    bower update 
-
-More information about bower can be found here: [Bower](http://bower.io/)
-
-#### Typings
-
-**Typings** is a tool for locating, retrieving, and managing TypeScript typings files to JavaScript packages. Please see the [Typings] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings-files) section of the Compilation page for information about TypeScript typings files and the **Typings** tool. It uses the manifest file "typings.json" to track typings files installed by a project. 
-
-Useful Typings Commands:
-
-To install all typings registered in "typings.json":
-
-    typings install
-
-To search for typings files for a JavaScript package:
-
-    typings search {package_name}
-
-where {package_name} is the name of JavaScript package. 
-
-A typings file can be installed using the command:
-
-    typings install {repository_name}~{typings_name} --save --global  
-
-where {repository_name} is the name of repository the typings file is stored in, and {typings_name} is the name of the typings file.
-
-More information about Typings can be found here: [Typings](https://github.com/typings/typings)
-
 ### Build and Workflow Tools
 
-#### Lite-Server
+#### Gulp
 
-**Lite-Server** is a NodeJS development server based on BrowserSync. BrowserSync is a development server that allows for live-reloading of modified files, and has support for complex testing workflows. BrowserSync does not work well with applications that use client-side routing because it always queries the server in response to URL changes and is not configured to return the index.html file by default. Lite-Server wrapps-around Browsync to add support for client-side routing. The bs-config.js file contains WVC' configuration for lite-server.
+Gulp is a build tool written in NodeJS and based on streams. It is used by WVC to automate key project tasks including:
 
-WVC uses **Lite-server** for hosting the application's client-side during development. Please see the [Locally Hosting the Application] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client) page for more information.
+- project compilation
+- testing
+  - client unit tests
+  - client end-to-end tests
+  - server tests
+- starting local servers/hosting the project.
 
-More information about lite-server can be found at the official [Github page](https://github.com/johnpapa/lite-server).
+The file 'gulpfile.js' in the project's main directory implements gulp "tasks", which are the abstraction used by gulp. You must install the gulp command line tools to execute these tasks manually. To do this:
+
+    npm install gulp-cli -g
+
+Do 'gulp {task name}' to execute a gulp task. WVC has a number of tasks. The are summarized as follows:
+
+    gulp compile:tests        - compile the project's TypeScript tests into JavaScript.
+    gulp compile:source       - compile the project's TypeScript source code into JavaScript.
+    gulp compile              - Compile the entire project into JavaScript.
+    gulp start                - Start a local server with incremental compilation and change injection.
+    gulp                      - ^^ as above
+    gulp test:unit            - Run the project's client-side unit tests (compiles all code).
+    gulp unit                 - Run the project's client-side unit tests (only compiles tests).
+    gulp test:e2e             - Run the project's client-side end-to-end tests (compiles all code; starts a server).
+    gulp unit                 - Run the project's client-side end-to-end tests (only compiles tests; expects a local server to be running).
+    gulp test:server          - Run the project's server-side tests (compiles all code; starts a server).
+    gulp test                 - Run all of the project tests (compiles all code; starts a server).
+
+See gulp's [homepage](http://gulpjs.com/) for more information.
+
+#### Karma
+
 
 
 ### Testing Frameworks:
