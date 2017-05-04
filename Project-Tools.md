@@ -140,11 +140,21 @@ See gulp's [homepage](http://gulpjs.com/) for more information.
 
 #### Karma
 
+Karma is a test launcher that executes unit tests in a browser. Karma is a platform for testing, not a testing framework in of itself, and it is compatible with many popular testing frameworks. Since Karma is developed by an offshoot of the Angular team, it integrates (using some shims) with Angular 2.0. 
 
+The "karma.conf.js" file in the base directory configures Karma. 
+
+The "karma-test-shim.js" file in the base directory is a shim that allows Karma to use SystemJS to load dependencies and test files while executing tests in the browser.
+
+The "systemjs-angular-loader.js" file in the base directory is another shim that enables SystemJS to work with Karma.
+
+It is useful to note here that Karma is composed of a central package and many smaller plugins. WVC uses karma, karma-mocha, karma-chai, karma-chrome-launcher, and karma-htmlfile-reporter as plugins so that we may use these frameworks/libraries along with Karma. These plugins require that the project be co-dependent on their full versions as well, which is why the package.json manifest also lists Mocha, and Chai as development dependencies. To use Karma with additional browsers, including the headless browser PhantomJS, additional plugins must be installed and then configured in karma.conf.js.
+
+See Karma's [main page](https://karma-runner.github.io/1.0/index.html) for more information.
 
 ### Testing Frameworks:
 
-WVC uses **Mocha**, **Chai**, and **supertest** for testing. Please see the dedicated [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing) for information about these tools.
+WVC uses **Mocha**, **Chai**, and **supertest** for unit testing. It uses Protractor for end-to-end testing. Please see the dedicated [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing) for information about these tools.
 
 ### Production Tools:
 
