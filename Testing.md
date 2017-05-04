@@ -1,30 +1,63 @@
-JavaScript and TypeScript are difficult languages to test because they are usually executed by browsers and, in the case of TypeScript, need to be compiled before execution. The task of testing JavaScript and TypeScript is further complicated by the fact that most JavaScript frameworks and TypeScript make use of features that are in ES6, but have not yet been adopted by browsers. A simple solution is to execute tests in the NodeJS environment using a NodeJS compatible testing framework. Web ValueCharts (WVC) uses **Mocha** for this purpose. The drawback of using NodeJS is that standard Web APIs are not available for use in any tests.
+JavaScript and TypeScript are difficult languages to test because they are usually executed by browsers and, in the case of TypeScript, need to be compiled before execution. The task of testing JavaScript and TypeScript is further complicated by the fact that most JavaScript frameworks and the TypeScript language make use of features that are in ES6, but have not yet been implemented by browsers. 
+
+WVC has three different kinds of tests:
+- client-side unit tests
+- client-side end-to-end tests
+- server-side unit tests 
+
+The client-side unit test are executed in the browser by Karma and the client-side end-to-end tests are executed in the browser by Protractor. The server-side unit tests are NodeJS based and executed as a NodeJS script. This is necessary because cross-site request restrictions do not (easily) allow requests to be made across different domains - something that is necessary to run server-side tests in the browser.
+
+All three sets of tests are implemented using the Mocha framework and Chai assertions.
 
 ## Running the Test Suite
 
-The existing test suite can be divided into two groups: model class tests, and server endpoint tests. Model class tests test the classes used as the basic ValueCharts data structures by WVC. It is of paramount importance that these classes are functioning as intended because they fulfill a central role in the correct operation of the application. All model classes currently have thorough tests, which should be continued throughout the project's life. Similarly, server endpoints fulfill a key role in WVC, and the server endpoint tests insure that they are working properly. They are also hard to test for proper operation through simple usage, which is fixed by writing explicit and thorough tests. 
+The client-side unit test suite can be divided into two groups: model class tests, and utility tests. Model class tests test the classes used as the basic ValueCharts data structures by WVC. It is of paramount importance that these classes are functioning as intended because they fulfill a central role in the correct operation of the application. All model classes currently have thorough tests, which should be continued throughout the project's life. Similarly, utilities fulfill a key role in WVC, and must be checked for correctness.
 
-The WVC server must be started locally prior to running the test suite for the server endpoint tests to work. The local host cannot be the client only server; it must be ValueCharts custom server. It is not absolutely necessary to start the local server, but every endpoint test will without it running. The server can be started using the command:
+The WVC server must be started locally prior to running the server-side unit tests or the client-side end-to-end tests. There are three ways to accomplish this:
 
-    npm start
+### Method 1
 
-Then, the test suite can be run with **Mocha** using the following command:
+1. Start the server manually:
 
-    npm test
+       npm start            (or 'gulp start')
 
-This will first compile WVC source and test files, and then execute the tests. The test results are displayed in the terminal window when testing is complete.
+2. Run the tests individually (all three of the following commands will compile ONLY the test files):
 
-What "npm test" actually does is execute the following commands in order:
+       gulp unit            Executes client-side unit tests.   
+       gulp e2e             Executes client-side end-to-end tests.
+       gulp server          Executes server-side end-to-end tests.
 
-    tesc
-    node test.js
 
-where "test.js" is the config file is used to automatically discover and run all JavaScript files in the "test/" directory.
+### Method 2
 
+1. Run the test suites individually.
+
+       gulp test:unit      Executes client-side unit tests.
+       gulp test:e2e       Executes client-side end-to-end tests.
+       gulp test:server    Executes client-side unit tests. 
+
+Each of these commands will compile the entire project and start a local server if necessary. It is important that a local server is NOT already running when executing these commands:
+
+### Method 3
+
+1. Execute all of WVC' tests at once.
+
+       gulp test
+
+This command will compile the entire project (tests + source code), start a local server, and then execute all three sets of tests.
+
+#### Test Results
+
+HTML test reports are placed in the "/test/reports" directory.
 
 ## Writing Tests
 
-All of WVC's tests are written in TypeScript. The tests are written using two libraries: **Chai** and **supertest**. 
+All of WVC's tests are written in TypeScript. The tests are written using three libraries: **Chai**, **Chai-as-promised**, **supertest**, and **Protractor**. 
+
+**Chai** is used across all three sets of tests. **supertest** is exclusively used to for testing server endpoints. **Protractor** is exclusively used for end-to-end testing on the client-side. 
+
+**Chai-as-promised** is a small extension of **Chai** that provides support for promises. It is used (mostly) for end-to-end testing along with **protractor**.
+
 
 ### Chai
 
@@ -38,6 +71,10 @@ Please see the [Chai Documentation] (http://chaijs.com/) for more information, a
 
 Please see the [supertest documentation] (https://github.com/visionmedia/supertest) for more information, and the Users.test.ts file for a commented example of how to use **supertest with **Chai** and **Mocha**
 
+### Protractor
+
+Forthcoming.
+
 ### Using BDD Style
 
 WVC's tests are written in the Behavior Driven Development style. BDD prescribes that tests be written to test expected behavior only. This means that good BDD style tests are implementation independent. Implementation independence is important as it allows tests to be written once and work forever, unless the expected behaviour of code changes. However, if expected behavior changes, tests would need to be updated regardless of their style. Using BDD also means that the tests can be read and used as a description of how code should behave. This is extremely useful, especially when applied to complicated, high level classes.
@@ -46,8 +83,4 @@ Both **Mocha** and **Chai** support BDD style tests. **Mocha's** usage of specif
 
 Please see the [expect/should documentation] (http://chaijs.com/api/bdd/) for more information about using **Chai** in this style. 
 
-
-### Writing End-to-End Tests
-
-WVC currently has no end-to-end tests. End-to-end tests insure that a web application works as expected **in** the browser by simulating user inputs. Common user interactions with WVC like logging in, creating a ValueChart, joining a ValueChart, and deleting an existing ValueChart can be tested in this manner. Writing a large body of end-to-end tests that cover the most common and important usages of WVC would provide developers with the ability to regression test before committing and deploying new version of the application, reducing the accidental creation of bugs/breakin issues. Unfortunately, native Angular 2 support for end-to-end testing is forthcoming, but not yet released. An important future task for the WVC project will be to write a comprehensive end-to-end test suite when the Angular 2's native testing tools are completed.
 
