@@ -150,7 +150,7 @@ The "systemjs-angular-loader.js" file in the base directory is another shim that
 
 It is useful to note here that Karma is composed of a central package and many smaller plugins. WVC uses karma, karma-mocha, karma-chai, karma-chrome-launcher, and karma-htmlfile-reporter as plugins so that we may use these frameworks/libraries along with Karma. These plugins require that the project be co-dependent on their full versions as well, which is why the package.json manifest also lists Mocha, and Chai as development dependencies. To use Karma with additional browsers, including the headless browser PhantomJS, additional plugins must be installed and then configured in karma.conf.js.
 
-See Karma's [main page](https://karma-runner.github.io/1.0/index.html) for more information.
+See Karma's [homepage](https://karma-runner.github.io/1.0/index.html) for more information.
 
 ### Testing Frameworks:
 
