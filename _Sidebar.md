@@ -1,70 +1,70 @@
 
 ## Development Guide
 
-- ### [Quick Start] (https://github.com/ValueChart/WebValueCharts/wiki/Quick-Start)
+- ### [Quick Start](https://github.com/ValueChart/WebValueCharts/wiki/Quick-Start)
 
-- ### [Development Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Development-Tools)
+- ### [Development Tools](https://github.com/ValueChart/WebValueCharts/wiki/Development-Tools)
 
 - ### Application
 
- - #### [Project Structure] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure)
+ - #### [Project Structure](https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure)
 
  - #### Client
 
-     - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
+     - [Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
 
-     - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
+     - [Architecture](https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
 
-     - [Model Classes] (https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
+     - [Model Classes](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
 
  - #### Server
 
-      - [Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
+      - [Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
 
-      - [Architecture] (https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
+      - [Architecture](https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
  
-- ### [Installation and Setup] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
+- ### [Installation and Setup](https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
 
- - #### [Cloning the Repository] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#cloning-the-repository)
+ - #### [Cloning the Repository](https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#cloning-the-repository)
  
- - #### [Installing Dependencies] (https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#installing-dependencies)
+ - #### [Installing Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#installing-dependencies)
 
 - ### Running the Project
 
- - #### [Compilation] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation)
+ - #### [Compilation](https://github.com/ValueChart/WebValueCharts/wiki/Compilation)
 
-    - [Typings Files] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings-files)
+    - [Typings Files](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#typings-files)
 
-    - [Modules and Package Resolution] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#modules-and-package-resolution)
+    - [Modules and Package Resolution](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#modules-and-package-resolution)
 
-    - [Compiling the Project] (https://github.com/ValueChart/WebValueCharts/wiki/Compilation#compiling-the-project)
+    - [Compiling the Project](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#compiling-the-project)
 
- - #### [Locally Hosting the Application] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
+ - #### [Locally Hosting the Application](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
 
-    - [Hosting the Client] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client)
+    - [Hosting the Client](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client)
 
-    - [Hosting the Client and the Server] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client-and-the-server)
+    - [Hosting the Client and the Server](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client-and-the-server)
 
- - #### [Testing] (https://github.com/ValueChart/WebValueCharts/wiki/Testing)
+ - #### [Testing](https://github.com/ValueChart/WebValueCharts/wiki/Testing)
 
-    - [Running the Test Suite] (https://github.com/ValueChart/WebValueCharts/wiki/Testing#running-the-test-suite)
+    - [Running the Test Suite](https://github.com/ValueChart/WebValueCharts/wiki/Testing#running-the-test-suite)
 
-    - [Writing Tests] (https://github.com/ValueChart/WebValueCharts/wiki/Testing#writing-tests)
+    - [Writing Tests](https://github.com/ValueChart/WebValueCharts/wiki/Testing#writing-tests)
 
-- ### [The Production Server] (https://github.com/ValueChart/WebValueCharts/wiki/Production-Server)
+- ### [The Production Server](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server)
 
- - #### [Versioning] (https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#versioning)
+ - #### [Versioning](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#versioning)
 
- - #### [Production Configuration] (https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#production-configuration)
+ - #### [Production Configuration](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#production-configuration)
 
- - #### [Deploying Updates to Production] (https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#deploying-updates-to-production)
+ - #### [Deploying Updates to Production](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#deploying-updates-to-production)
 
-- ### [List of Project Tools] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
+- ### [List of Project Tools](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
-- ### [Common Errors] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Errors)
+- ### [Common Errors](https://github.com/ValueChart/WebValueCharts/wiki/Common-Errors)
 
 ----
 
 ## Miscellaneous
 
-### [Requested Features] (https://github.com/ValueChart/WebValueCharts/wiki/Requested-Features)
+### [Requested Features](https://github.com/ValueChart/WebValueCharts/wiki/Requested-Features)
