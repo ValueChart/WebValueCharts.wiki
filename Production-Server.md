@@ -1,5 +1,5 @@
 
-The production copy of Web ValueCharts (WVC) is hosted on a server whose web address is [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/). This instance of WVC is publicly accessible to anyone who visits it, and is the only way to access and use the application outside of obtaining the source code and locally hosting it. [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/) is the only non-development version of WVC publicly avaiable for use, meaning that it is very important it is always running, bug free, and up to date. The two main concerns relating to keeping the production copy working is that releases are properly versioned, and that the server is properly updated.
+The production copy of Web ValueCharts (WVC) is hosted on a server whose web address is [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/). This instance of WVC is publicly accessible to anyone who visits it, and is the only way to access and use the application outside of obtaining the source code and locally hosting it. [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/) is the only non-development version of WVC publicly available for use, meaning that it is very important it is always running, bug free, and up to date. The two main concerns relating to keeping the production copy working is that releases are properly versioned, and that the server is properly updated.
 
 ## Versioning
 
@@ -74,9 +74,22 @@ to
 
 ``<base href="http://valuecharts.cs.ubc.ca">``
 
-The reason behind this change is simple. The href attribute of the base tag in the "index.html" must always be the base URL that the application is accessed from for Angular 2's routing to work properly. During development, when WVC is only being hosted locally, the base URL that the application is accessed from is always "http://localhost:3000". However, this base URL changes to "http://valuecharts.cs.ubc.ca" in the production evironment. Therefore, the href attribute of the base tag must be updated to the production URL so that client-side routing will work on the production instance.
+The reason behind this change is simple. The href attribute of the base tag in the "index.html" must always be the base URL that the application is accessed from for Angular 2's routing to work properly. During development, when WVC is only being hosted locally, the base URL that the application is accessed from is always "http://localhost:3000". However, the URL changes to "http://valuecharts.cs.ubc.ca" in the production environment. Therefore, the href attribute of the base tag must be updated to the production URL so that client-side routing will work on the production instance.
 
-2. The line of code in the "WebValueCharts.ts" file that actually starts the server must be changed from
+2. The lines
+
+<!--  Configure SystemJS -->  
+
+		<script src="systemjs.config.js"></script>
+		<script>
+			System.import('client').catch(function(err){ console.error(err); });
+		</script>
+
+in index.html should be deleted and a new ``script`` tag must be added after the ``body`` tag:
+
+	<script src="client/build.js"><script>
+
+3. The line of code in the "WebValueCharts.ts" file that actually starts the server must be changed from
 
 ``webValueCharts.listen(3000);``
 
@@ -90,12 +103,19 @@ This change simply sets to the application to listen to port 3000 of the interna
 
 Both of the above changes must always be made before WVC will work in the production environment.
 
+## Compiling for Production
+
+The project can only be deployed to the production environment when it has been compiled and bundled using the angular ahead-of-time (aoh) compiler and **Rollup**. This can be done with the command
+
+	npm run build
+
+This will generate ``client/build.js``, which is the built project bundle. However, 
 
 ## Deploying Updates to Production
 
 1. SSH into the production server. 
 
-2. Change directories from the your user directory to the application directory using:
+2. Change directories from your user directory to the application directory using:
 
     ``cd ../public/WebValueCharts``
 
@@ -129,6 +149,10 @@ Both of the above changes must always be made before WVC will work in the produc
 
      ``tsc``
 
-10. Restart the WebValueCharts process using:
+10. Generate the production build using:
+
+     ``npm run build``
+
+11. Restart the WebValueCharts process using:
 
     ``pm2 start WebValueCharts.js``
