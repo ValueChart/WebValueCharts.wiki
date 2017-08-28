@@ -6,7 +6,7 @@ A ValueChart visualization is created and displayed when an instance of the ```V
 
 ### Rendering via the Renderer Pipeline
 
-Rendering refers to creating, styling, and positioning the SVG elements that make up a ValueChart visualization. A ValueChart must be rendered when it is created for the first time, when a user's preferences change, or when so-called [structural changes](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline#Note-on-Structural-Changes) occur. 
+Rendering refers to creating, styling, and positioning the SVG elements that make up a ValueChart visualization. A ValueChart must be rendered when it is created for the first time, when a user's preferences change, or when so-called [structural changes](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline#note-on-structural-changes) occur. 
 
 
 The Renderer Pipeline has the basic form:
