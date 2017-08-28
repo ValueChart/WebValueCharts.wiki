@@ -57,7 +57,7 @@ WVC uses express-ws to create the Host WebSocket connection used for hosting Val
 
 The documentation for express-ws can be found at its [Github Page](https://github.com/HenningM/express-ws). 
 
-The documentation for ws is also useful in understanding how express-ws works and be found at the ws [Documentation Page] (https://github.com/websockets/ws/blob/master/doc/ws.md).
+The documentation for ws is also useful in understanding how express-ws works and be found at the ws [Documentation Page](https://github.com/websockets/ws/blob/master/doc/ws.md).
 
 The Mozzila Developer Network has very useful web pages on the [Web API for WebSockets](https://developer.mozilla.org/en/docs/Web/API/WebSocket) and on [Using WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications).
 
