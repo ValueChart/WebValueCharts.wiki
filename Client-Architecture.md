@@ -72,7 +72,7 @@ The ```app``` module is WVC' top level module. Its purpose module is to implemen
 	Host ValueCharts					     - HostService
 	Submit Preferences to ValueCharts		             - HostService
 
-### ValueChart Creation
+#### ValueChart Creation
 
 The ```app``` module is also responsible for ValueChart creation using what is called the creation/create workflow. The creation workflow is a series of stages that a user must go through to create a new ValueChart. The ```app``` module uses a router to map these stages to URLs, allowing specific stages to be accessed by navigating to the corresponding route. The stages of ValueChart creation implemented by the are as follows:
 
