@@ -34,7 +34,7 @@ The documentation for SystemJS can be found at its [Github Page](https://github.
 
 ### RxJS
 
-RxJS, or Reactive-Extensions, is a JavaScript library that implements the observable pattern in order to accomplish asynchronous tasks. It is designed to replace event and promise based libraries with functional-style data streams. RxJS is a peer dependency of Angular 2, which uses the library to simplify asynchronous XHR requests. WVC uses RxJS observables to handle HTTP requests, trigger validation in the Create workflow, and as the basis of the (Renderer Pipeline)[https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline].
+RxJS, or Reactive-Extensions, is a JavaScript library that implements the observable pattern in order to accomplish asynchronous tasks. It is designed to replace event and promise based libraries with functional-style data streams. RxJS is a peer dependency of Angular 2, which uses the library to simplify asynchronous XHR requests. WVC uses RxJS observables to handle HTTP requests, trigger validation in the Create workflow, and as the basis of the [Renderer Pipeline](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline).
 
 The documentation for RxJS can be found at its [Github Page](https://github.com/Reactive-Extensions/RxJS).
 
@@ -78,4 +78,4 @@ More information about Bootstrap can be found at its [Website](http://getbootstr
 
 Lodash is a modular JavaScript utility library. It is best thought of as a kind of standard library for JavaScript that provides extremely useful functions for objects, arrays, and primitives. WVC often uses Lodash for its performant implementation of deep comparisons (```_.isEqual()```) and object cloning (```_.clone()``` and ```_.cloneDeep()```).
 
-See the (API Documentation)[https://lodash.com/docs/4.17.4] for more information.
+See the [API Documentation](https://lodash.com/docs/4.17.4) for more information.
