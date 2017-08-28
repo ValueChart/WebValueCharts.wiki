@@ -18,28 +18,18 @@ where {parent_directory} is the system path the directory that is to be the pare
 
 ### 2. Obtaining the Dependencies
 
-NodeJS must be installed before steps 2, 3, and 4 can be completed. It can be obtained from the [NodeJS website] (https://nodejs.org/en/).
+NodeJS must be installed before steps 2, 3, and 4 can be completed. It can be obtained from the [NodeJS website](https://nodejs.org/en/).
 
 Once NodeJS is installed, the WVC dependencies can be obtained using the following commands:
 
     npm install
 
-### 3. Compiling
+### 3. Compiling and Running Web ValueCharts:
 
-The TypeScript compiler must be installed before the project's source code can be compiled. Do this using the following command:
-
-    npm install typescript -g
-
-Then use the following command to compile the project:
-
-    tsc
-
-Compiling should produce no errors.
-
-### 4. Running Web ValueCharts
-
-The local server can be started using:
+WVC uses a build system called Gulp to automate important development tasks. For simplicity, most important gulp tasks have easy-to-execute npm aliases. Compiling and hosting the project can be accomplished with the command:
 
     npm start
 
-Open a browser and navigate to [localhost:3000/] (http://localhost:3000/) to view the locally hosted application. 
+(This is the same command as ```gulp start```, which requires that the gulp command line utilities are installed)
+
+Open a browser and navigate to [localhost:3000/](http://localhost:3000/) to view the locally hosted application. 
