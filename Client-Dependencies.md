@@ -73,3 +73,9 @@ Documentation for Toastr can be found at its [Github Page] (https://github.com/C
 Bootstrap is a CSS library for developing user interfaces. It provides a large collection CSS classes for common UI elements like buttons, headers, navigation bars, tables, etc. More complicated functionality is provided by a JavaScript plugin for JQuery. 
 
 More information about Bootstrap can be found at its [Website] (http://getbootstrap.com/).
+
+### Lodash ( ```_``` )
+
+Lodash is a modular JavaScript utility library. It is best thought of as a kind of standard library for JavaScript that provides extremely useful functions for objects, arrays, and primitives. WVC often uses Lodash for its performant implementation of deep comparisons (```_.isEqual()```) and object cloning (```_.clone()``` and ```_.cloneDeep()```).
+
+See the (API Documentation)[https://lodash.com/docs/4.17.4] for more information.
