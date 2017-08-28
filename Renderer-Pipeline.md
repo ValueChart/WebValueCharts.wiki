@@ -46,6 +46,7 @@ The Renderer Pipeline is implemented using RxJS Subjects. RxJS Subjects provide 
 
 A fundamental implementation detail of RxJS subjects is that every subscribing function receives its own copy of the emitted event. This is called multi-casting. Multi-casting is useful in functional style programming where the goal is avoid side effects. However, using the RendererDataUtility to to generate rowData and labelData is expensive. To prevent generating this data many times, attach the RendererDataUtility ```map``` functions to the RendererUpdates subject and then subscribe to it with another, intermediary subject. This intermediary subject then has RendererConfigUtility ```maps``` attached to it. It is also the subject that the Renderer classes subscribe to. This design pattern is called single-casting and insures that the RendererDataUtility ```map``` is only called once while the RendererConfigUtility ```map``` is called separately for each Renderer class.
 
+### Asides
 
 #### Note on Structural Changes
 A structural change is one that requires creating or destroying SVG elements for the visualization to render correctly. The following is an incomplete list of structural changes:
