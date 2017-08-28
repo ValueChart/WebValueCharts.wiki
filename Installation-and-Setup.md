@@ -5,7 +5,7 @@ Setting up the Web ValueCharts (WVC) project for development is a two stage proc
 
 The WVC repository must be cloned to obtain the project's source code. Because the project's central repository is on GitHub, WVC uses the **Git** version control system (VCS) by necessity. Git is a free, command line VCS that uses the distributed repository model. GUI applications for Git exist, but they will not be addressed in this development guide. Git's usage of a distributed model means that every individual working on a project using Git must have their own working copy of the central repository. Obtaining a working copy of the central repository (often referred to as the origin) is done by cloning. Cloning locally duplicates an existing repository, complete with its entire commit history and contents. Changes that individuals make to the project in the course of development can be "committed" to the cloned repository in order to create a snapshot of current source code. However, these changes will not be available to other developers because they do not affect the central repository. Local commits can be "pushed" to the central repository in order to make them available to all other developers. A local repository must have the same commit history as the origin in order to push commits. If an origin has commits the local repository is lacking, they can be obtained by "pulling" from the central repository.
 
-Please see this [page] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#git) for more information about Git.
+Please see this [page](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#git) for more information about Git.
 
 ### Getting Git
 
@@ -36,9 +36,9 @@ Please see this [page](https://github.com/ValueChart/WebValueCharts/wiki/Project
 
 #### Getting NPM
 
-NPM is installed automatically along with most distributions of NodeJS (Ubuntu being the marked exception). NodeJS is required to host WebValueCharts in both development and production locations (see [Locally Hosting the Application] (https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client-and-the-server)) meaning this is not an issue. NodeJS is available for download [here] (https://nodejs.org/en/). The installation should automatically place NPM and NodeJS in the PATH variable. 
+NPM is installed automatically along with most distributions of NodeJS (Ubuntu being the marked exception). NodeJS is required to host WebValueCharts in both development and production locations (see [Locally Hosting the Application](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client-and-the-server)) meaning this is not an issue. NodeJS is available for download [here](https://nodejs.org/en/). The installation should automatically place NPM and NodeJS in the PATH variable. 
 
-Aside for MacOS users: NPM can have permissions issues when running on MacOS machines. An excellent guide to fixing these issues is provided by NPM [here] (https://docs.npmjs.com/getting-started/fixing-npm-permissions). 
+Aside for MacOS users: NPM can have permissions issues when running on MacOS machines. An excellent guide to fixing these issues is provided by NPM [here](https://docs.npmjs.com/getting-started/fixing-npm-permissions). 
 
 #### Installing Dependencies
 
