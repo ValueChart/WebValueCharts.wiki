@@ -20,9 +20,9 @@ WVC uses ExpressJS to construct its lightweight server-side application. Similar
 
 #### Resources
 
-A useful guide for learning ExpressJS can be found at its [website] (https://expressjs.com/en/guide/routing.html).
+A useful guide for learning ExpressJS can be found at its [website](https://expressjs.com/en/guide/routing.html).
 
-The extremely useful ExpressJS API reference can be found at the same [website's API page] (https://expressjs.com/en/4x/api.html).
+The extremely useful ExpressJS API reference can be found at the same [website's API page](https://expressjs.com/en/4x/api.html).
 
 ## Libraries
 
@@ -40,13 +40,13 @@ WVC uses Passport's local strategy to implement its own log in/out authenticatio
 
 #### Resources
 
-The documentation for Passport is misleading and generally poor, especially for developers that are unfamiliar with web development. It can be found at the [Passport website] (http://passportjs.org/docs/configure). Referring to "Auth.ts" and "WebValueCharts.ts" while reading the documentation is strongly recommended in order to understand how the library is **actually** applied.
+The documentation for Passport is misleading and generally poor, especially for developers that are unfamiliar with web development. It can be found at the [Passport website](http://passportjs.org/docs/configure). Referring to "Auth.ts" and "WebValueCharts.ts" while reading the documentation is strongly recommended in order to understand how the library is **actually** applied.
 
 ### express-ws
 
 #### Description
 
-express-ws is an ExpressJS middleware implementation of the WebSocket protocol. The WebSocket protocol is a web protocol for a full duplex, persistent connection between a server and a client. express-ws defines a new HTTP method called **ws** that it attaches directly to the ExpressJS application instance. This allows for WebSocket routes be easily defined in the same manner as other HTTP routes and maintains style coherence across the application unlike using another implementation of the WebSocket protocol. express-ws is based on the highly successful [ws] (https://github.com/websockets/ws).
+express-ws is an ExpressJS middleware implementation of the WebSocket protocol. The WebSocket protocol is a web protocol for a full duplex, persistent connection between a server and a client. express-ws defines a new HTTP method called **ws** that it attaches directly to the ExpressJS application instance. This allows for WebSocket routes be easily defined in the same manner as other HTTP routes and maintains style coherence across the application unlike using another implementation of the WebSocket protocol. express-ws is based on the highly successful [ws](https://github.com/websockets/ws).
 
 #### Usage
 
@@ -55,16 +55,16 @@ WVC uses express-ws to create the Host WebSocket connection used for hosting Val
 
 #### Resources
 
-The documentation for express-ws can be found at its [Github Page] (https://github.com/HenningM/express-ws). 
+The documentation for express-ws can be found at its [Github Page](https://github.com/HenningM/express-ws). 
 
 The documentation for ws is also useful in understanding how express-ws works and be found at the ws [Documentation Page] (https://github.com/websockets/ws/blob/master/doc/ws.md).
 
-The Mozzila Developer Network has very useful web pages on the [Web API for WebSockets] (https://developer.mozilla.org/en/docs/Web/API/WebSocket) and on [Using WebSockets] (https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications).
+The Mozzila Developer Network has very useful web pages on the [Web API for WebSockets](https://developer.mozilla.org/en/docs/Web/API/WebSocket) and on [Using WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications).
 
 ### Monk
 
 Monk is a simplifying layer around the MongoDB API for NodeJS. It provides command buffering, uses modern promise-based callbacks, and connects to MongoDB servers with a single statement. WVC uses Monk for all its database queries.
 
-The documentation for Monk can be found at [here] (https://automattic.github.io/monk/index.html). 
+The documentation for Monk can be found at [here](https://automattic.github.io/monk/index.html). 
 
-Developers will find that the documentation for MongoDB's API is often required when working with Monk because it really is just a simplifying layer. The MongoDB documentation can be found at [MongoDB's Github Page] (http://mongodb.github.io/node-mongodb-native/2.0/api/index.html)
+Developers will find that the documentation for MongoDB's API is often required when working with Monk because it really is just a simplifying layer. The MongoDB documentation can be found at [MongoDB's Github Page](http://mongodb.github.io/node-mongodb-native/2.0/api/index.html)
