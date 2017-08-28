@@ -101,7 +101,11 @@ Each of the stages above has a component class associated with it. These compone
 
 ### The ```ValueChartVis``` Module
 
-The ```ValueChartVis``` module implements the actual ValueChart and Group ValueChart visualizations. The following is a mapping of functionality provided by the ```ValueChartVis``` module to the implementing classes:
+The ```ValueChartVis``` module implements the actual ValueChart and Group ValueChart visualizations. The ```ValueChartDirective``` is responsible for displaying both visualizations and can be embedded directly in HTML like any other Angular directive. It uses a set of Renderer classes to render the different areas of the visualizations, and a set of Interaction classes to make the visualization interactive. The ```ChangeDetectionService``` is used to detect changes to the ```ValueChartDirective's``` inputs; the visualizations are re-rendered when changes are found. See the [Renderer Pipeline](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline) for more details on how rendering works.
+
+The ```ValueChartVis``` module also implements a standalone visualization for ScoreFunctions using the ```ScoreFunctionDirective```.
+
+The following is a mapping of functionality provided by the ```ValueChartVis``` module to the implementing classes:
  
         Visualizations                                                  Directive CLass
 
