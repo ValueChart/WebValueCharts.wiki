@@ -1,0 +1,33 @@
+## Overview of the Renderer Pipeline
+
+The renderer pipeline is the series of actions that happen when the ValueChart visualization is rendered. The ValueChart Visualization is encapsulated in the ```ValueChartVis``` module. Accordingly, the renderer pipeline is also encapsulated in the ValueChartVis module and does **not** interact directly with any classes ```app``` module. Indirect interactions are possible through RxJS subjects (discussed below).
+
+A ValueChart visualization is created and displayed when an instance of the ```ValueChartDirective``` class is instantiated. The most common way to do this is to place the <ValueChart></ValueChart> HTML element (really an Angular template directive) in a Component's template file. The ValueChart visualization created by the ```ValueChartDirective``` will then be displayed when a user navigates to the component. Many classes are involved in creating and displaying the visualization. The ValueChartDirective utilizes the Utility classes to process raw ValueChart data and generate configurations for the Renderer classes, the Renderer classes to actually create and display the visualization, and the Interaction classes to implement interactions with the visualization. The process the ```ValueChartDirective``` uses to control all theses classes is the Renderer Pipeline.
+
+### Rendering via the Renderer Pipeline
+
+Rendering refers to the creating, styling, and positioning the SVG elements that make up a ValueChart visualization. A ValueChart must be rendered when it is created for the first time, when a user's preferences change, or when so-called [structural changes](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline#Note-on-Structural-Changes) occur. 
+
+
+
+
+
+
+
+
+
+
+
+#### Note on Structural Changes
+A structural change is one that requires creating or destroying SVG elements for the visualization to render correctly. The following is an incomplete list of structural changes:
+
+- A user is added to the list of users to display;
+- A user is removed from the list of users to display;
+- An alternative is removed from or added to a ValueChart;
+- An objective is removed from or added to a ValueChart;
+- An objective's type is changed or its domain is modified.
+- The order of objectives is changed;
+
+#### Note on usersToDisplay v.s. valueChart.users
+
+In order to implement hiding/showing a subset of the users in a ValueChart, the list of users that are displayed in a ValueChart's visualization is **not** the same as the list of users in the ValueChart unless the ValueChart is individual (i.e. it is only allowed to have one user). Care must be taken to insure that usersToDisplay and valueChart.users do not share the same memory reference.
