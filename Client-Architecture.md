@@ -43,9 +43,9 @@ The ```app``` module is WVC' top level module. Its purpose module is to implemen
 	my account page						     - AccountComponent
 	ValueChart viewing page					     - ValueChartViewerComponent
 	export ValueChart button				     - ExportValueChartComponent
-        ValueChart View Configuration                            - ViewOptionsComponent
-        ValuChart Interaction Configuration                      - InteractionOptionsComponent
-        ValueChart detail box                                    - DetailBoxComponent
+    ValueChart View Configuration                                - ViewOptionsComponent
+    ValuChart Interaction Configuration                          - InteractionOptionsComponent
+    ValueChart detail box                                        - DetailBoxComponent
 	score function plot page				     - ScoreFunctionViewerComponent
 
 	Application Data Containers					Service Class
