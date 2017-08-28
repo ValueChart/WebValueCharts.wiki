@@ -9,9 +9,24 @@ A ValueChart visualization is created and displayed when an instance of the ```V
 Rendering refers to the creating, styling, and positioning the SVG elements that make up a ValueChart visualization. A ValueChart must be rendered when it is created for the first time, when a user's preferences change, or when so-called [structural changes](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline#Note-on-Structural-Changes) occur. 
 
 
+The Renderer Pipeline has the basic form:
 
-
-
+    The ValueChartDirective Determines that a Render is Required
+                               |
+                               V
+    Basic Information Such as the Visualization bounds (height and width), ValueChart, usersToDisplay (see below)
+    Visualization View Options, Visualization Interaction Options, and Visualization base SVG element is compiled
+    into a RendererUpdate object.
+                               |
+                               V
+    The RendererDataUtility processes the RendererUpdate object, transforming the ValueChart and usersToDisplay
+    into formats (rowData, labelData, scoreFunctionData, etc) suitable for use with d3. The formatted data is attached
+    to the RendererUpdate object.
+                               |
+                               V
+    The RendererConfigUtility generates a separate RendererConfig object for each of the three main renderer classes:
+    ObjectiveChartRenderer, SummaryChartRenderer, and LabelRenderer. These RendererConfig objects determine the size
+    and position of each Objective Chart, Summary Chart, and Label area respectively. 
 
 
 
