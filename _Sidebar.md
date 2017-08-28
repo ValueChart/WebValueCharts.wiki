@@ -15,6 +15,8 @@
 
      - [Architecture](https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
 
+     - [Renderer Pipeline](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline)
+
      - [Model Classes](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
 
  - #### Server
