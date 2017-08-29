@@ -35,7 +35,7 @@
 
  - #### [Compilation](https://github.com/ValueChart/WebValueCharts/wiki/Compilation)
 
-    - [Type Files](https://github.com/ValueChart/WebValueCharts/wiki/Compilation##type-files)
+    - [Type Files](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#type-files)
 
     - [Modules and Package Resolution](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#modules-and-package-resolution)
 
