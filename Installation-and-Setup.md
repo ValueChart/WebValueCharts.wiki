@@ -63,6 +63,6 @@ The file 'gulpfile.js' in the project's main directory implements gulp "tasks", 
 
     npm install gulp-cli -g
 
-Do 'gulp {task name}' to execute a gulp task.
+Do 'gulp {task name}' to execute a gulp task. See `gulpfile.js` for the list of implemented gulp tasks and descriptive inline comments. 
 
 See gulp's [homepage](http://gulpjs.com/) for more information.
