@@ -1,13 +1,13 @@
 The Web ValueCharts (WVC) client and server are both written in TypeScript. TypeScript is a object-oriented, typed language that is compiled to JavaScript by the TypeScript compiler. TypeScript cannot be run be by browsers or NodeJS, meaning that the WVC source code must be compiled before the project can be deployed locally or in production. The static type and error checking that the TypeScript compiler does during compilation makes this extra step more than worth the added complexity. 
 
-Please see this [page] (https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#typescript) for more information about WVC's use of TypeScript.
+Please see this [page](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools#typescript) for more information about WVC's use of TypeScript.
 
 
 ## Type Files
 
 While WVC is written in TypeScript, the vast majority of libraries, frameworks, and plugins for web development are written in JavaScript. These JavaScript libraries integrate into compiled TypeScript, but they pose a problem for the compiler during its static analysis of the source code. The TypeScript compiler is unable to analyze imported JavaScript libraries or their usage in the WVC source code because they lack type declarations. The solution to this is type files. Type files also solve package resolution issues for the TypeScript compiler (see below). 
 
-Types are special declaration files that provide module, and type definitions for existing JavaScript packages so that they can be type checked properly by the TypeScript compiler. Type files always use the .d.ts extension and are automatically discovered by the compiler during compilation. A significant number of type files have been created by the TypeScript community in order to facilitate adoption of language. A large collection of type files is created and curated by the github page called [Definitely Typed] (https://github.com/DefinitelyTyped/DefinitelyTyped). WVC exclusively uses types from the DefinitelyTyped repository.
+Types are special declaration files that provide module, and type definitions for existing JavaScript packages so that they can be type checked properly by the TypeScript compiler. Type files always use the .d.ts extension and are automatically discovered by the compiler during compilation. A significant number of type files have been created by the TypeScript community in order to facilitate adoption of language. A large collection of type files is created and curated by the github page called [Definitely Typed](https://github.com/DefinitelyTyped/DefinitelyTyped). WVC exclusively uses types from the DefinitelyTyped repository.
 
 Because the WVC project is of a significant size and has a large number of JavaScript dependencies, it uses **NPM** to manage type files. Type files are stored in 'node_modules/@types' and their entries in the 'package.json' manifest are prefixed by '@type/'. Type files are automatically obtained along with the rest of the project's dependencies when executing 'npm install'.
 
@@ -39,7 +39,7 @@ SystemJS automatically handles WVC's source file imports by resolving the relati
 
 Resolving libraries and other packages using SystemJS is more complicated and requires that they be registered in the "systemjs.config.js" file. Registration associates a package name, which must be the same as the module name used by TypeScript, with a file path and optionally an index file. This registration must be done for SystemJS to correctly import the package at runtime. This is the main different between TypeScript and SystemJS' package resolution methods. The TypeScript compiler can find a package when a global module definition exists while SystemJS requires that the actual source files exist and that they have been registered.
 
-Errors finding packages that occur in the browser always indicate issues with SystemJS. Please see the [Common Mistakes] (https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes) page for more information about errors that are caused by SystemJS failing to resolve libraries or files.  
+Errors finding packages that occur in the browser always indicate issues with SystemJS. Please see the [Common Mistakes](https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes) page for more information about errors that are caused by SystemJS failing to resolve libraries or files.  
 
 
 ## Compiling the Project
@@ -66,4 +66,4 @@ It is also possible to compile the project using **gulp**. Three gulp tasks have
 
 The WVC project has a tsconfig.json file that defines the TypeScript compiler's settings. It sets which of the project directories are to be compiled and which are to be left alone, defines what level of error checking the compiler should do, and defines how to convert certain TypeScript language features into JavaScript. An important setting in this file is "noImplicitAny". "noImplicitAny" causes the TypeScript compiler to throw errors when it encounters typeless variables if it is enabled. This is a controversial setting in the community, but it does enforce better coding standards and is currently enabled by WVC.
 
-See the [TypeScript Compiler Documentation] (http://www.typescriptlang.org/docs/handbook/tsconfig-json.html) for more information about configuring the TypeScript compiler.
+See the [TypeScript Compiler Documentation](http://www.typescriptlang.org/docs/handbook/tsconfig-json.html) for more information about configuring the TypeScript compiler.
