@@ -55,11 +55,11 @@
 
 - ### [The Production Server](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server)
 
- - #### [Versioning](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#versioning)
+  - #### [Versioning](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#versioning)
 
- - #### [Production Configuration](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#production-configuration)
+  - #### [Production Configuration](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#production-configuration)
 
- - #### [Deploying Updates to Production](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#deploying-updates-to-production)
+  - #### [Deploying Updates to Production](https://github.com/ValueChart/WebValueCharts/wiki/Production-Server#deploying-updates-to-production)
 
 - ### [List of Project Tools](https://github.com/ValueChart/WebValueCharts/wiki/Project-Tools)
 
