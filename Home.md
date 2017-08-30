@@ -66,7 +66,3 @@
 - ### [Common Errors](https://github.com/ValueChart/WebValueCharts/wiki/Common-Errors)
 
 ----
-
-## Miscellaneous
-
-### [Requested Features](https://github.com/ValueChart/WebValueCharts/wiki/Requested-Features)
