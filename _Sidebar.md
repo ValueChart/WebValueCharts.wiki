@@ -19,6 +19,8 @@
 
      - [Model Classes](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
 
+     - [ValueChart XML Files](https://github.com/ValueChart/WebValueCharts/wiki/ValueChart-XML-Files)
+
  - #### Server
 
       - [Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
