@@ -19,6 +19,8 @@
 
      - [Model Classes](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
 
+     - [ValueChart XML Files](https://github.com/ValueChart/WebValueCharts/wiki/ValueChart-XML-Files)
+
  - #### Server
 
       - [Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
@@ -40,6 +42,8 @@
     - [Modules and Package Resolution](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#modules-and-package-resolution)
 
     - [Compiling the Project](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#compiling-the-project)
+
+    - [Building the Client for Production](https://github.com/ValueChart/WebValueCharts/wiki/Building-the-Client-for-Production)
 
  - #### [Locally Hosting the Application](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
 
