@@ -41,6 +41,8 @@
 
     - [Compiling the Project](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#compiling-the-project)
 
+    - [Building the Client for Production](https://github.com/ValueChart/WebValueCharts/wiki/Building-the-Client-for-Production)
+
  - #### [Locally Hosting the Application](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
 
  - #### [Testing](https://github.com/ValueChart/WebValueCharts/wiki/Testing)
