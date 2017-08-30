@@ -79,7 +79,7 @@ The WVC XML Format replicates the structure of the ValueChart model classes as c
 
 #### List of Tags and their Attributes:
 
-- `<ValueCharts>`
+- `<ValueCharts>`: corresponds to the [ValueChart](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#valuechart) class.
   - `name`: The name of the ValueChart.
   - `creator`: The username of the user that created the ValueChart. Should correspond to an actual user since this determines administration privileges.
   - `version`: The XML format version. Should always be "2.0" for WVC XML format.
@@ -91,11 +91,11 @@ The WVC XML Format replicates the structure of the ValueChart model classes as c
   - No attributes.
 - `<Objectives>`
   - No attributes.
-- `<Objective>`
+- `<Objective>`: corresponds to the [Objective](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#objective-interface) interface.
   - `name`: the objective's name.
   - `type`: the objective type: "abstract" or "primitive". Only an abstract objective may have additional objectives as children. A primitive objective must have a domain tag as a direct child.
   - `color`: the objective's color. For primitive objectives only.
-- `<Domain>`
+- `<Domain>`: corresponds to the [Domain](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#domain-interface) interface.
   - `type`: the type of the domain. Must be "continuous", "categorical", or "interval".
   - `ordered`: for categorical domains only; indicates whether or not the categories have an ordering.
   - `unit`: the unit attributed to domain elements. Only for continuous domains.
@@ -107,24 +107,24 @@ The WVC XML Format replicates the structure of the ValueChart model classes as c
   - Defines the default score function for an objective. See ScoreFunction, which is functionally the same.
 - `<Alternatives>`
   - No tags. 
-- `<Alternative>`
+- `<Alternative>`: corresponds to the [Alternative](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#alternative) class.
   - `name`: the name of the alternative.
 - `<AlternativeValue>`
   - `objective`: the objective associated with this AlternativeValue. Must match the name attribute of a primitive objective.
   - `value`: the value from the objective's domain that this realized by the alternative.
 - `<Users>`
   - No attributes.
-- `<User>`
+- `<User>`:: corresponds to the [User](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#user) class.
   - `name`: the user's username. Should match an application level username.
   - `color`: the color assigned to the user. This is used to color the user's bars in the ValueChart visualization.
-- `<Weights>`
+- `<Weights>`: corresponds to the [WeightMap](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#weightmap) class.
   - No attributes. Should have exactly as many children tags as there are primitive objectives.
 - `<Weight>`
   - `objective`: the objective this weight is for. Must match the name attribute of a primitive objective.
   - `value`: the weight assigned to the associated objective.
-- `<ScoreFunctions>`
+- `<ScoreFunctions>`: corresponds to the [ScoreFunctionMap](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#scorefunctionmap) class.
   - No attributes. Should have exactly as many children tags as there are primitive objectives.
-- `<ScoreFunction>`
+- `<ScoreFunction>`: corresponds to the [ScoreFunction](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#scorefunction) class.
   - `objective`: the objective this score function is for.
   - `type`: the type of the score function. Must be "discrete" if the associate objective has a categorical or interval domain; "continuous" otherwise.
 - `<Score>`
