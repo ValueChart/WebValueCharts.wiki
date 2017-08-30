@@ -124,7 +124,7 @@ The WVC XML Format replicates the structure of the ValueChart model classes as c
   - `value`: the weight assigned to the associated objective.
 - `<ScoreFunctions>`: corresponds to the [ScoreFunctionMap](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#scorefunctionmap) class.
   - No attributes. Should have exactly as many children tags as there are primitive objectives.
-- `<ScoreFunction>`: corresponds to the [ScoreFunction](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#scorefunction) class.
+- `<ScoreFunction>`: corresponds to the [ScoreFunction](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes#scorefunction-abstract) class.
   - `objective`: the objective this score function is for.
   - `type`: the type of the score function. Must be "discrete" if the associate objective has a categorical or interval domain; "continuous" otherwise.
 - `<Score>`
