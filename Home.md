@@ -7,35 +7,35 @@
 
 - ### Application
 
- - #### [Project Structure](https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure)
+   - #### [Project Structure](https://github.com/ValueChart/WebValueCharts/wiki/Project-Structure)
 
- - #### Client
+   - #### Client
 
-     - [Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
+       - [Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Client-Dependencies)
 
-     - [Architecture](https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
+       - [Architecture](https://github.com/ValueChart/WebValueCharts/wiki/Client-Architecture)
 
-     - [Renderer Pipeline](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline)
+       - [Renderer Pipeline](https://github.com/ValueChart/WebValueCharts/wiki/Renderer-Pipeline)
 
-     - [Model Classes](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
+       - [Model Classes](https://github.com/ValueChart/WebValueCharts/wiki/Model-Classes)
 
-     - [ValueChart XML Files](https://github.com/ValueChart/WebValueCharts/wiki/ValueChart-XML-Files)
+       - [ValueChart XML Files](https://github.com/ValueChart/WebValueCharts/wiki/ValueChart-XML-Files)
 
- - #### Server
+   - #### Server
 
-      - [Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
+       - [Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Server-Dependencies)
 
-      - [Architecture](https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
+       - [Architecture](https://github.com/ValueChart/WebValueCharts/wiki/Server-Architecture)
  
 - ### [Installation and Setup](https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup)
 
- - #### [Cloning the Repository](https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#cloning-the-repository)
+  - #### [Cloning the Repository](https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#cloning-the-repository)
  
- - #### [Installing Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#installing-dependencies)
+  - #### [Installing Dependencies](https://github.com/ValueChart/WebValueCharts/wiki/Installation-and-Setup#installing-dependencies)
 
 - ### Running the Project
 
- - #### [Compilation](https://github.com/ValueChart/WebValueCharts/wiki/Compilation)
+  - #### [Compilation](https://github.com/ValueChart/WebValueCharts/wiki/Compilation)
 
     - [Type Files](https://github.com/ValueChart/WebValueCharts/wiki/Compilation#type-files)
 
@@ -45,9 +45,9 @@
 
     - [Building the Client for Production](https://github.com/ValueChart/WebValueCharts/wiki/Building-the-Client-for-Production)
 
- - #### [Locally Hosting the Application](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
+  - #### [Locally Hosting the Application](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
 
- - #### [Testing](https://github.com/ValueChart/WebValueCharts/wiki/Testing)
+  - #### [Testing](https://github.com/ValueChart/WebValueCharts/wiki/Testing)
 
     - [Running the Test Suite](https://github.com/ValueChart/WebValueCharts/wiki/Testing#running-the-test-suite)
 
