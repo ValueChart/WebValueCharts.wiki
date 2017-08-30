@@ -187,8 +187,25 @@ Then, the ahead-of-time compiler can be run with:
 
     ngc -p tsconfig-aot.json
 
-Running the ahead-of-time compiler will create and populate the ```aot``` directory in the project's base directory. `aot` contains the pre-compiled Angular components. Now these pre-compiled components must be bundled along with the client dependencies to finish the build process building.
+Running the ahead-of-time compiler will create and populate the ```aot``` directory in the project's base directory. `aot` contains the pre-compiled Angular components. 
+
+See [Angular.io](https://angular.io/guide/aot-compiler) a much more detailed discussion of Angular's ahead-of-time compilation.
 
 ### Bundling the Pre-Compiled Application
 
+Once the `aot` directory is created and populated with pre-compiled Components, the next step is to bundle the client code together the its dependencies into a single file. This file is `client\build.js`. It is now useful to note that change 2. in the list of production changes above modifies the `index.html` file to serve build.js. This is as opposed to using SystemJS to dynamically manage file requests like development version of `index.html` does. 
+
+**Rollup** is the tool used to bundle the client code together into a single file. Rollup is complex, but better documented than other module bundlers like **WebPack**. See (rollupjs.org)[https://rollupjs.org/] detailed information about the tool. What follows is brief discussion of the details relevant to WVC.
+
+The Rollup configuration file is called ```rollup-config.js``` and lives in the main project directory. The configuration file defines the entry point for the build: `main.production.js`. The bundler starts at this file and follows import statements to discover all the source and dependency files that must be included in the bundle. The bundler performs an action called tree shaking while it does this. Tree shaking is when code (either in source files or dependencies) that is not used by the application is removed from the bundle to decrease its size. Rollup is generally good at discovering what exported methods, classes, etc. WVC uses. However, it does fail in some cases. In these cases it is necessary to include the required exports by name in ```rollup-config.js```. So far, WVC has only had to do this for **Lodash**.
+
+#### Running Rollup
+
+Starting from the main project directory, the client side can be bundled using Rollup with the command:
+
+    rollup -c rollup-config.js
+
+It is most common to execute the above command only after running the ahead-of-time compiler. For convenience, a NPM alias that does this has been created. Simply execute:
+
+    npm run build
 
