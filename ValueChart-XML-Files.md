@@ -77,3 +77,58 @@ The WVC XML Format replicates the structure of the ValueChart model classes as c
        </Users>
     </ValueCharts>
 
+#### List of Tags and their Attributes:
+
+- `<ValueCharts>`
+  - `name`: The name of the ValueChart.
+  - `creator`: The username of the user that created the ValueChart. Should correspond to an actual user since this determines administration privileges.
+  - `version`: The XML format version. Should always be "2.0" for WVC XML format.
+  - `type`: specifies the type of the ValueChart: "group" or "individual". 
+  - `password`: the password used to join the ValueChart.
+- `<Description>`
+  - No attributes. Not that the description tag must **always** be a direct child of the element it provides a description for.
+- `<ChartStructure>`
+  - No attributes.
+- `<Objectives>`
+  - No attributes.
+- `<Objective>`
+  - `name`: the objective's name.
+  - `type`: the objective type: "abstract" or "primitive". Only an abstract objective may have additional objectives as children. A primitive objective must have a domain tag as a direct child.
+  - `color`: the objective's color. For primitive objectives only.
+- `<Domain>`
+  - `type`: the type of the domain. Must be "continuous", "categorical", or "interval".
+  - `ordered`: for categorical domains only; indicates whether or not the categories have an ordering.
+  - `unit`: the unit attributed to domain elements. Only for continuous domains.
+  - `min`: the minimum domain value. Only for continuous domains.
+  - `max`: the maximum domain value. Only for discrete domains.
+- `<Category>`
+  - No attributes. A categorical domain must have at least one category tag as a direct child. Category tags define the elements of a categorical objective's domain.
+- `<DefaultScoreFunction>`
+  - Defines the default score function for an objective. See ScoreFunction, which is functionally the same.
+- `<Alternatives>`
+  - No tags. 
+- `<Alternative>`
+  - `name`: the name of the alternative.
+- `<AlternativeValue>`
+  - `objective`: the objective associated with this AlternativeValue. Must match the name attribute of a primitive objective.
+  - `value`: the value from the objective's domain that this realized by the alternative.
+- `<Users>`
+  - No attributes.
+- `<User>`
+  - `name`: the user's username. Should match an application level username.
+  - `color`: the color assigned to the user. This is used to color the user's bars in the ValueChart visualization.
+- `<Weights>`
+  - No attributes. Should have exactly as many children tags as there are primitive objectives.
+- `<Weight>`
+  - `objective`: the objective this weight is for. Must match the name attribute of a primitive objective.
+  - `value`: the weight assigned to the associated objective.
+- `<ScoreFunctions>`
+  - No attributes. Should have exactly as many children tags as there are primitive objectives.
+- `<ScoreFunction>`
+  - `objective`: the objective this score function is for.
+  - `type`: the type of the score function. Must be "discrete" if the associate objective has a categorical or interval domain; "continuous" otherwise.
+- `<Score>`
+  - `domain-element`: an element of the corresponding (to the score function that is) objective's domain.
+  - `value`: the score assigned to the domain element.
+
+ 
