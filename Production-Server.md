@@ -1,5 +1,5 @@
 
-The production copy of Web ValueCharts (WVC) is hosted on a server whose web address is [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/). This instance of WVC is publicly accessible to anyone who visits it, and is the only way to access and use the application outside of obtaining the source code and locally hosting it. [valuecharts.cs.ubc.ca] (http://valuecharts.cs.ubc.ca/) is the only non-development version of WVC publicly available for use, meaning that it is very important it is always running, bug free, and up to date. The two main concerns relating to keeping the production copy working is that releases are properly versioned, and that the server is properly updated.
+The production copy of Web ValueCharts (WVC) is hosted on a server whose web address is [valuecharts.cs.ubc.ca](http://valuecharts.cs.ubc.ca/). This instance of WVC is publicly accessible to anyone who visits it, and is the only way to access and use the application outside of obtaining the source code and locally hosting it. [valuecharts.cs.ubc.ca](http://valuecharts.cs.ubc.ca/) is the only non-development version of WVC publicly available for use, meaning that it is very important it is always running, bug free, and up to date. The two main concerns relating to keeping the production copy working is that releases are properly versioned, and that the server is properly updated.
 
 ## Versioning
 
@@ -11,7 +11,7 @@ WVC uses semantic versioning. Semantic versioning is a simple numbering system t
 
 where the MAJOR is the version number incremented to record versions that complete important development milestones, MINOR is the version number incremented to versions that add functionality to the application but do not complete a milestone, and PATCH is the number incremented to record versions that fix issues or bugs in the application.   
 
-Please see [semver.org] (http://semver.org/) for a rigorous definition of semantic versioning.
+Please see [semver.org](http://semver.org/) for a rigorous definition of semantic versioning.
 
 ### Creating new Versions
 
@@ -19,7 +19,7 @@ A new version of WVC should be created according to the semantic version scheme 
 
 Creating a new version of WVC is can be done using the following procedure:
 
- 1. Navigate to the releases page of the WVC project by following this [link] (https://github.com/ValueChart/WebValueCharts/releases) or by:
+ 1. Navigate to the releases page of the WVC project by following this [link](https://github.com/ValueChart/WebValueCharts/releases) or by:
   - Navigate the WVC github page.
   - Click the releases button on the home page.
  2. Click the "Draft a New Release" button.
@@ -64,7 +64,7 @@ and active processes can be viewed using:
 
 ### Changes to Source Code Necessary for the Production Server
 
-There are two aspects of the development source code of WVC that must be changed in order for the application to work properly on the production server. These changes are:
+There are three aspects of the development source code of WVC that must be changed in order for the application to work properly on the production server. These changes are:
 
 1. The base tag in the "index.html file" must be changed from
 
@@ -105,11 +105,11 @@ Both of the above changes must always be made before WVC will work in the produc
 
 ## Compiling for Production
 
-The project can only be deployed to the production environment when it has been compiled and bundled using the angular ahead-of-time (aoh) compiler and **Rollup**. This can be done with the command
+The client-side of the project can only be deployed to the production environment when it has been compiled and bundled using the angular ahead-of-time (aoh) compiler and **Rollup**. This can be done with the command
 
 	npm run build
 
-This will generate ``client/build.js``, which is the built project bundle. However, 
+This will generate ``client/build.js``, which is the built project bundle. However, it is possible to encounter issues with compiling and bundling the client on the server if the server's NodeJS version is not up to date. In such a situation, it is often easier to run npm run build on your own machine and then to secure copy the build file to the server using `scp`. See below for more information about the ahead-of-time compiler and Rollup.
 
 ## Deploying Updates to Production
 
@@ -156,3 +156,21 @@ This will generate ``client/build.js``, which is the built project bundle. Howev
 11. Restart the WebValueCharts process using:
 
     ``pm2 start WebValueCharts.js``
+
+## The Angular ahead-of-time Compiler
+
+One of the less obvious aspects of the Angular framework is that Angular Components must be compiled. This compilation is **not** the same as compiling the TypeScript source files for the components into JavaScript. Rather, this compilation is how Angular merges a Component's _Class_ with its HTML _Template_ to create the actual markup file that is displayed to users. By default, Angular does this compilation just before displaying the application to a user and it does it locally. What this means that the application files are sent to every user, and compiled in their browser before showing the application. Angular calls this just-in-time compilation for obvious reasons. The advantage of just-time-compilation is that it is configured by default and requires to no effort to use. The large disadvantage is that it is **really** slow, which makes loading the application slow. A basic tenant of web design is that users hate long loading times.
+
+The obvious solution to long in-browser compile times is to compile the Angular Components before hosting the application. The pre-compiled Components are then delivered to users and the just-in-time compiler is never used. For similarly obvious reasons, Angular calls this ahead-of-time compilation. Ahead-of-time and just-in-time compilation are actually done by the exact same compiler - just their tooling and configuration are different. Although Angular never seems to mention this fact, ahead-of-time compilation is actually stricter than the just-in-time compilation. Furthermore, just-in-time compilation will "survive" many errors that cause ahead-of-time compilation to crash. What follows is an inexhaustive list of these errors:
+
+#### ahead-of-time Compiler Errors:
+- Accessing a non-public field in a Component Class from that Component's template. 
+  - The template is considered external, so the field must be made public.
+- Accessing a field on some Class instance when the field has not been declared by the Class.
+  - This is especially true for templates, where these errors are silent w.r.t the TypeScript Compiler.
+- Calling a method on some Class instance when the method has not been declared by the Class.
+  - Same as directly above.
+
+Furthermore, almost any TypeScript compiler error will cause the ahead-of-time compilation to fail. This is unlike the TypeScript compiler itself which is designed to compile as best it can despite errors.
+
+
