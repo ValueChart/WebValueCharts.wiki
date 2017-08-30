@@ -43,10 +43,6 @@
 
  - #### [Locally Hosting the Application](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application)
 
-    - [Hosting the Client](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client)
-
-    - [Hosting the Client and the Server](https://github.com/ValueChart/WebValueCharts/wiki/Locally-Hosting-the-Application#hosting-the-client-and-the-server)
-
  - #### [Testing](https://github.com/ValueChart/WebValueCharts/wiki/Testing)
 
     - [Running the Test Suite](https://github.com/ValueChart/WebValueCharts/wiki/Testing#running-the-test-suite)
