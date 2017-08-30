@@ -157,7 +157,9 @@ This will generate ``client/build.js``, which is the built project bundle. Howev
 
     ``pm2 start WebValueCharts.js``
 
-## The Angular ahead-of-time Compiler
+## Building the Client Side for Production
+
+### ahead-of-time Compilation
 
 One of the less obvious aspects of the Angular framework is that Angular Components must be compiled. This compilation is **not** the same as compiling the TypeScript source files for the components into JavaScript. Rather, this compilation is how Angular merges a Component's _Class_ with its HTML _Template_ to create the actual markup file that is displayed to users. By default, Angular does this compilation just before displaying the application to a user and it does it locally. What this means that the application files are sent to every user, and compiled in their browser before showing the application. Angular calls this just-in-time compilation for obvious reasons. The advantage of just-time-compilation is that it is configured by default and requires to no effort to use. The large disadvantage is that it is **really** slow, which makes loading the application slow. A basic tenant of web design is that users hate long loading times.
 
@@ -172,5 +174,21 @@ The obvious solution to long in-browser compile times is to compile the Angular 
   - Same as directly above.
 
 Furthermore, almost any TypeScript compiler error will cause the ahead-of-time compilation to fail. This is unlike the TypeScript compiler itself which is designed to compile as best it can despite errors.
+
+### Running the ahead-of-time Compiler
+
+The ahead-of-time compiler is configured using a modified TypeScript config file called `tsconfig-aot.json`. The config file specifies the application entry points, which are `main.production.ts` and the app module definition file, `app.module.ts`. `main.production.ts` is a special main file that bootstraps the application especially so-as to work with ahead-of-time compilation. 
+
+The Angular command line tools must be installed to run the ahead-of-time compiler. Do this with:
+
+    npm install @angular/compiler-cli @angular/platform-server --save
+
+Then, the ahead-of-time compiler can be run with:
+
+    ngc -p tsconfig-aot.json
+
+Running the ahead-of-time compiler will create and populate the ```aot``` directory in the project's base directory. `aot` contains the pre-compiled Angular components. Now these pre-compiled components must be bundled along with the client dependencies to finish the build process building.
+
+### Bundling the Pre-Compiled Application
 
 
