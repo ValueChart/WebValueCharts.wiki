@@ -26,6 +26,8 @@ See [ExpressJS - Routing](https://expressjs.com/en/guide/routing.html) for a det
 
 WVC uses a **MongoDB** database, which is non-relational and stores documents as JSON objects. Storing documents in JSON is extremely convenient for a NodeJS server since JSON is essentially native JavaScript. It is also convenient for WVC' TypeScript client.
 
+Please note that connecting to the MongoDB production instance from a personal machine requires adding your IP address to the server firewall's whitelist under the appropriate port. This prevents users from running the application locally and then interacting with the production database. 
+
 See the [docs](https://docs.mongodb.com/?_ga=2.186938280.1210127050.1504136721-2085487021.1504136721) for more information about MongoDB.
 
 
