@@ -66,7 +66,7 @@ and active processes can be viewed using:
 
 The production server interfaces with a MongoDB database running on the same machine. This is where all the user account data and ValueChart data are stored. It is necessary to ensure that the database is running at all times. If the website is running but users cannot login or view any charts, try restarting the database with:
 
-    ``sudo systemctl start mongod.service``
+    sudo systemctl start mongod.service
 
 ### Changes to Source Code Necessary for the Production Server
 
