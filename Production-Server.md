@@ -47,7 +47,7 @@ The NGINX reverse proxy should always be running on the development server. If i
 
 ### PM2
 
-The WVC custom server created in the "WebValueCharts.js" file and can be run using NodeJS. However, this will run the server in the current terminal window rather than as a service. It could be run in the background using the "&" suffix, but this difficult to manage and restart. Instead, the production server uses **PM2**. **PM2** is a process manager for NodeJS processes that makes it easy to daemonize (turn into a service) NodeJS processes. It makes allows daemonized processes to be managed without difficulty and without sorting through the set of active processes. 
+The WVC custom server created in the "WebValueCharts.js" file and can be run using NodeJS. However, this will run the server in the current terminal window rather than as a service. It could be run in the background using the "&" suffix, but this difficult to manage and restart. Instead, the production server uses **PM2**. **PM2** is a process manager for NodeJS processes that makes it easy to daemonize (turn into a service) NodeJS processes. It allows daemonized processes to be managed without difficulty and without sorting through the set of active processes. 
 
 **PM2** processes can be started using:
 
@@ -61,6 +61,12 @@ and active processes can be viewed using:
 
     pm2 status
 
+
+### MongoDB
+
+The production server interfaces with a MongoDB database running on the same machine. This is where all the user account data and ValueChart data are stored. It is necessary to ensure that the database is running at all times. If the website is running but users cannot login or view any charts, try restarting the database with:
+
+    ``sudo systemctl start mongod.service``
 
 ### Changes to Source Code Necessary for the Production Server
 
@@ -158,8 +164,29 @@ This will generate ``client/build.js``, which is the built project bundle. Howev
     ``pm2 start WebValueCharts.js``
 
 
-### Troubleshooting the Server
+### Troubleshooting
 
-If valuecharts.cs.ubc.ca does not load, here are a few things to check:
+If the website does not load, make sure all the necessary processes are running by executing: 
 
-1.  
+    sudo netstat -peanut
+
+You should see a WebValueCharts process, two nginx processes (one on port 80 and one on port 2700), and one mongod process. If any of these is not running, use the appropriate command to restart it:
+
+    1. pm2 start WebValueCharts.js
+    
+    2. sudo service nginx restart
+
+    3. sudo systemctl status mongod.service
+
+If this does not work, it might mean that the machine IP address has changed, in which case you will need to update the IP address in the configuration file for the NGINX proxy server located at /etc/nginx/sites-available/default.
+
+**If the website loads but users cannot log in, make sure that the MongoDB database is running by executing the command:**
+
+    sudo systemctl status mongod.service
+
+If the status is not active, restart the database with:
+
+    sudo systemctl start mongod.service
+
+If this does not work, it might mean that the host machine crashed and left MongoDB in a bad state, in which case further repair is be needed. Contact Emily at ehindalong@gmail.com for details.
+
