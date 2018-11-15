@@ -164,7 +164,7 @@ This will generate ``client/build.js``, which is the built project bundle. Howev
     ``pm2 start WebValueCharts.js``
 
 
-### Troubleshooting
+## Troubleshooting
 
 If the website does not load, make sure all the necessary processes are running by executing: 
 
