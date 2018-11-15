@@ -156,3 +156,10 @@ This will generate ``client/build.js``, which is the built project bundle. Howev
 11. Restart the WebValueCharts process using:
 
     ``pm2 start WebValueCharts.js``
+
+
+### Troubleshooting the Server
+
+If valuecharts.cs.ubc.ca does not load, here are a few things to check:
+
+1.  
