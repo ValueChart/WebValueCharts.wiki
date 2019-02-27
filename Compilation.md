@@ -39,7 +39,7 @@ SystemJS automatically handles WVC's source file imports by resolving the relati
 
 Resolving libraries and other packages using SystemJS is more complicated and requires that they be registered in the "systemjs.config.js" file. Registration associates a package name, which must be the same as the module name used by TypeScript, with a file path and optionally an index file. This registration must be done for SystemJS to correctly import the package at runtime. This is the main different between TypeScript and SystemJS' package resolution methods. The TypeScript compiler can find a package when a global module definition exists while SystemJS requires that the actual source files exist and that they have been registered.
 
-Errors finding packages that occur in the browser always indicate issues with SystemJS. Please see the [Common Mistakes](https://github.com/ValueChart/WebValueCharts/wiki/Common-Mistakes) page for more information about errors that are caused by SystemJS failing to resolve libraries or files.  
+Errors finding packages that occur in the browser always indicate issues with SystemJS. Please see the [Common Mistakes](https://github.com/ValueChart/WebValueCharts/wiki/Common-Errors) page for more information about errors that are caused by SystemJS failing to resolve libraries or files.  
 
 
 ## Compiling the Project
